@@ -1,0 +1,82 @@
+{
+  "LUB-XMIX-C": {
+    "url": "https://www.iso.org/standard/71194.html",
+    "basis": "상태감시 항목의 선정과 추세 관리에 관한 일반 지침이며 특정 교반기 고장 원인 증명은 아님",
+    "verification": "public_background_only"
+  },
+  "LUB-XHEAT-C": {
+    "url": "https://web-material3.yokogawa.com/cb3c8c8bf1dbd4117fd79250ed83c1ff2a5ba8ae.kr.pdf",
+    "basis": "혼합 설비·온도 관리 관련 공개 공정 개요, 고장 데이터는 가상",
+    "verification": "public_background_only"
+  },
+  "LUB-XSTORE-C": {
+    "url": "https://www.plantservices.com/monitoring/machinery-lubrication/article/55301918/maintenance-mindset-how-air-and-water-contamination-undermine-industrial-lubrication-systems",
+    "basis": "윤활유 저장·오염과 장비 신뢰성의 일반적 연관성",
+    "verification": "public_background_only"
+  },
+  "LUB-XTRANS-C": {
+    "url": "https://www.stle.org/files/TLTArchives/2022/02_February/Lubrication_Fundamentals.aspx?WebsiteKey=a70334df-8659-42fd-a3bd-be406b5b83e5",
+    "basis": "유체 점도·공기 혼입·공동현상의 일반적 메커니즘",
+    "verification": "public_background_only"
+  },
+  "LUB-XDOSE-C": {
+    "url": "https://web-material3.yokogawa.com/cb3c8c8bf1dbd4117fd79250ed83c1ff2a5ba8ae.kr.pdf",
+    "basis": "윤활유 제조의 계량·배합 자동화 사례",
+    "verification": "public_background_only"
+  },
+  "LUB-XFILT-C": {
+    "url": "https://www.iso.org/standard/71194.html",
+    "basis": "상태감시에서 센서 성능과 계측 검증의 필요성 관련 일반 지침",
+    "verification": "public_background_only"
+  },
+  "LUB-XFILL-C": {
+    "url": "https://web-material3.yokogawa.com/cb3c8c8bf1dbd4117fd79250ed83c1ff2a5ba8ae.kr.pdf",
+    "basis": "충전·포장 설비가 포함된 제조 공정 개요",
+    "verification": "public_background_only"
+  },
+  "LUB-XQC-C": {
+    "url": "https://www.penninelubricants.co.uk/about-us/manufacturing-process/",
+    "basis": "배치 품질 검사 및 충전 전 승인 흐름",
+    "verification": "public_background_only"
+  },
+  "BAT-XMIX-C": {
+    "url": "https://www.ffb.fraunhofer.de/content/dam/ipt/forschungsfertigung-batteriezelle/Bilder/presse-medien/whitepaper-ramp-up/Whitepaper_Mastering%20Ramp-up%20of%20Battery%20Production.pdf",
+    "basis": "전극 혼합/도포 단계의 결함 기전 기술",
+    "verification": "public_background_only"
+  },
+  "BAT-XCOAT-C": {
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/batt.70481",
+    "basis": "코팅 핀홀·가스 포획 등 결함 원인 분류 (실제 운영값 아님)",
+    "verification": "public_background_only"
+  },
+  "BAT-XDRY-C": {
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/batt.70481",
+    "basis": "건조 스트레스, 바인더 이동, 코팅 균열 가설",
+    "verification": "public_background_only"
+  },
+  "BAT-XCAL-C": {
+    "url": "https://www.mdpi.com/2313-0105/10/3/76",
+    "basis": "압연 및 전극 두께와 관련된 공정 변수",
+    "verification": "public_background_only"
+  },
+  "BAT-XSLIT-C": {
+    "url": "https://www.sciencedirect.com/science/article/pii/S0378775325021019",
+    "basis": "절단면 버 및 전극 결함 사례의 일반적 메커니즘",
+    "verification": "public_background_only"
+  },
+  "BAT-XROOM-C": {
+    "url": "https://www.vdma.eu/documents/34570/35405938/Production_Process_of_a_Lithium-Ion_Battery_Cell_2026.pdf/72b475da-b7c6-3b59-1405-236ef0e9efeb?filename=Production_Process_of_a_Lithium-Ion_Battery_Cell_2026.pdf",
+    "basis": "전극·셀 조립의 건조 환경 중요성",
+    "verification": "public_background_only"
+  },
+  "BAT-XELEC-C": {
+    "url": "https://www.ffb.fraunhofer.de/content/dam/ipt/forschungsfertigung-batteriezelle/Dokumente/Whitepaper_The%20Power%20of%20Digitalization%20in%20Battery%20Cell%20Manufacturing.pdf",
+    "basis": "전해액 주입이 셀 조립 공정에 포함됨",
+    "verification": "public_background_only"
+  },
+  "BAT-XINSP-C": {
+    "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.202528142",
+    "basis": "배터리 제조에서 광학 검사 방식과 표면 품질 관련 기술 검토",
+    "verification": "public_background_only"
+  }
+}

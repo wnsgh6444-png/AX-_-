@@ -1,0 +1,199 @@
+{
+  "domain": "lubricants",
+  "status": "PROVISIONAL",
+  "mode": "로컬 RAG + Context 기반 Hybrid 재순위화",
+  "warnings": [
+    "가상 Mock 데이터에 기반한 연구용 분석입니다. 실제 설비의 승인된 기술자료가 아닙니다."
+  ],
+  "questions": [],
+  "candidates": [
+    {
+      "rank": 1,
+      "cause_id": "LUB-BLEND-A",
+      "cause": "원료 계량·투입비율 오류",
+      "score": 1.0,
+      "basis": [
+        "모의 투입 로그와 점도 변동 시점이 겹침"
+      ],
+      "checks": [
+        "배치 기록과 계량기 로그를 승인 화면에서 대조"
+      ],
+      "actions": [
+        "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+      ],
+      "safety": [
+        "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+        "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+      ],
+      "citations": [
+        {
+          "source_id": "MOCK-LUB-001-M",
+          "title": "[MOCK] LUB-BLEND A 가상 점검 안내",
+          "source": "MOCK/lubricants/MOCK-LUB-001-M (가상 자료·실제 제조사 SOP 아님)",
+          "verification": "synthetic",
+          "retrieval_score": 0.996,
+          "similarity_explanation": [
+            "텍스트/의미 벡터 유사도 0.989",
+            "설비 일치",
+            "공정 일치",
+            "Alarm 일치",
+            "구성 일치",
+            "제품군 일치",
+            "운전 Context 태그 유사도 1.00",
+            "동일 단위 측정값 유사도 1.00 (모의 값 비교)"
+          ]
+        },
+        {
+          "source_id": "MOCK-LUB-001-T",
+          "title": "[MOCK] LUB-BLEND A 가상 이력",
+          "source": "MOCK/lubricants/MOCK-LUB-001-T (가상 자료·실제 제조사 SOP 아님)",
+          "verification": "synthetic",
+          "retrieval_score": 0.996,
+          "similarity_explanation": [
+            "텍스트/의미 벡터 유사도 0.989",
+            "설비 일치",
+            "공정 일치",
+            "Alarm 일치",
+            "구성 일치",
+            "제품군 일치",
+            "운전 Context 태그 유사도 1.00",
+            "동일 단위 측정값 유사도 1.00 (모의 값 비교)"
+          ]
+        }
+      ],
+      "risk_level": "normal"
+    },
+    {
+      "rank": 2,
+      "cause_id": "LUB-BLEND-B",
+      "cause": "점도 시험 온도 보정·시험 절차 오류",
+      "score": 0.373,
+      "basis": [
+        "원료 투입은 일치하지만 시료 측정 조건이 다름"
+      ],
+      "checks": [
+        "시료 시험 온도·교정 상태·재시험 승인 기록 확인"
+      ],
+      "actions": [
+        "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+      ],
+      "safety": [
+        "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+        "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+      ],
+      "citations": [
+        {
+          "source_id": "MOCK-LUB-002-M",
+          "title": "[MOCK] LUB-BLEND B 가상 점검 안내",
+          "source": "MOCK/lubricants/MOCK-LUB-002-M (가상 자료·실제 제조사 SOP 아님)",
+          "verification": "synthetic",
+          "retrieval_score": 0.358,
+          "similarity_explanation": [
+            "텍스트/의미 벡터 유사도 0.622",
+            "설비 일치",
+            "공정 일치",
+            "Alarm 일치",
+            "구성 일치",
+            "제품군 일치",
+            "운전 Context 태그 유사도 0.00",
+            "동일 단위 측정값 유사도 0.49 (모의 값 비교)",
+            "Context 태그 충돌: 감점"
+          ]
+        },
+        {
+          "source_id": "MOCK-LUB-002-T",
+          "title": "[MOCK] LUB-BLEND B 가상 이력",
+          "source": "MOCK/lubricants/MOCK-LUB-002-T (가상 자료·실제 제조사 SOP 아님)",
+          "verification": "synthetic",
+          "retrieval_score": 0.358,
+          "similarity_explanation": [
+            "텍스트/의미 벡터 유사도 0.622",
+            "설비 일치",
+            "공정 일치",
+            "Alarm 일치",
+            "구성 일치",
+            "제품군 일치",
+            "운전 Context 태그 유사도 0.00",
+            "동일 단위 측정값 유사도 0.49 (모의 값 비교)",
+            "Context 태그 충돌: 감점"
+          ]
+        }
+      ],
+      "risk_level": "normal"
+    }
+  ],
+  "retrieved_sources": [
+    {
+      "source_id": "MOCK-LUB-001-M",
+      "title": "[MOCK] LUB-BLEND A 가상 점검 안내",
+      "source": "MOCK/lubricants/MOCK-LUB-001-M (가상 자료·실제 제조사 SOP 아님)",
+      "verification": "synthetic",
+      "retrieval_score": 0.996,
+      "similarity_explanation": [
+        "텍스트/의미 벡터 유사도 0.989",
+        "설비 일치",
+        "공정 일치",
+        "Alarm 일치",
+        "구성 일치",
+        "제품군 일치",
+        "운전 Context 태그 유사도 1.00",
+        "동일 단위 측정값 유사도 1.00 (모의 값 비교)"
+      ]
+    },
+    {
+      "source_id": "MOCK-LUB-001-T",
+      "title": "[MOCK] LUB-BLEND A 가상 이력",
+      "source": "MOCK/lubricants/MOCK-LUB-001-T (가상 자료·실제 제조사 SOP 아님)",
+      "verification": "synthetic",
+      "retrieval_score": 0.996,
+      "similarity_explanation": [
+        "텍스트/의미 벡터 유사도 0.989",
+        "설비 일치",
+        "공정 일치",
+        "Alarm 일치",
+        "구성 일치",
+        "제품군 일치",
+        "운전 Context 태그 유사도 1.00",
+        "동일 단위 측정값 유사도 1.00 (모의 값 비교)"
+      ]
+    },
+    {
+      "source_id": "MOCK-LUB-002-M",
+      "title": "[MOCK] LUB-BLEND B 가상 점검 안내",
+      "source": "MOCK/lubricants/MOCK-LUB-002-M (가상 자료·실제 제조사 SOP 아님)",
+      "verification": "synthetic",
+      "retrieval_score": 0.358,
+      "similarity_explanation": [
+        "텍스트/의미 벡터 유사도 0.622",
+        "설비 일치",
+        "공정 일치",
+        "Alarm 일치",
+        "구성 일치",
+        "제품군 일치",
+        "운전 Context 태그 유사도 0.00",
+        "동일 단위 측정값 유사도 0.49 (모의 값 비교)",
+        "Context 태그 충돌: 감점"
+      ]
+    },
+    {
+      "source_id": "MOCK-LUB-002-T",
+      "title": "[MOCK] LUB-BLEND B 가상 이력",
+      "source": "MOCK/lubricants/MOCK-LUB-002-T (가상 자료·실제 제조사 SOP 아님)",
+      "verification": "synthetic",
+      "retrieval_score": 0.358,
+      "similarity_explanation": [
+        "텍스트/의미 벡터 유사도 0.622",
+        "설비 일치",
+        "공정 일치",
+        "Alarm 일치",
+        "구성 일치",
+        "제품군 일치",
+        "운전 Context 태그 유사도 0.00",
+        "동일 단위 측정값 유사도 0.49 (모의 값 비교)",
+        "Context 태그 충돌: 감점"
+      ]
+    }
+  ],
+  "elapsed_seconds": 0.0023,
+  "safety_notice": "이 결과는 진단 확정이나 작업 지시가 아닙니다. 승인된 현장 SOP·설비 매뉴얼과 자격 있는 담당자의 검토 및 작업 허가가 우선입니다."
+}

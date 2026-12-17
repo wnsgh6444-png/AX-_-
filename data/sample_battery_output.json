@@ -1,0 +1,183 @@
+{
+  "domain": "battery",
+  "status": "PROVISIONAL",
+  "mode": "로컬 RAG + Context 기반 Hybrid 재순위화",
+  "warnings": [
+    "가상 Mock 데이터에 기반한 연구용 분석입니다. 실제 설비의 승인된 기술자료가 아닙니다."
+  ],
+  "questions": [],
+  "candidates": [
+    {
+      "rank": 1,
+      "cause_id": "BAT-COAT-A",
+      "cause": "슬롯다이 공급 유량 불안정 가능성",
+      "score": 1.0,
+      "basis": [
+        "코팅 두께 변화와 공급압 기록의 시간축이 일치"
+      ],
+      "checks": [
+        "승인 HMI의 펌프 유량·공급압·두께 추세 비교"
+      ],
+      "actions": [
+        "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+      ],
+      "safety": [
+        "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+        "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+      ],
+      "citations": [
+        {
+          "source_id": "MOCK-BAT-013-M",
+          "title": "[MOCK] BAT-COAT A 가상 점검 안내",
+          "source": "MOCK/battery/MOCK-BAT-013-M (가상 자료·실제 제조사 SOP 아님)",
+          "verification": "synthetic",
+          "retrieval_score": 0.995,
+          "similarity_explanation": [
+            "텍스트/의미 벡터 유사도 0.987",
+            "설비 일치",
+            "공정 일치",
+            "Alarm 일치",
+            "운전 Context 태그 유사도 1.00",
+            "동일 단위 측정값 유사도 1.00 (모의 값 비교)"
+          ]
+        },
+        {
+          "source_id": "MOCK-BAT-013-T",
+          "title": "[MOCK] BAT-COAT A 가상 이력",
+          "source": "MOCK/battery/MOCK-BAT-013-T (가상 자료·실제 제조사 SOP 아님)",
+          "verification": "synthetic",
+          "retrieval_score": 0.995,
+          "similarity_explanation": [
+            "텍스트/의미 벡터 유사도 0.987",
+            "설비 일치",
+            "공정 일치",
+            "Alarm 일치",
+            "운전 Context 태그 유사도 1.00",
+            "동일 단위 측정값 유사도 1.00 (모의 값 비교)"
+          ]
+        }
+      ],
+      "risk_level": "normal"
+    },
+    {
+      "rank": 2,
+      "cause_id": "BAT-COAT-B",
+      "cause": "웹 장력 제어 이상 가능성",
+      "score": 0.348,
+      "basis": [
+        "유량 일정한데 텐션 변화와 폭 편차 발생"
+      ],
+      "checks": [
+        "텐션 트렌드·두께 맵을 승인 데이터에서 비교"
+      ],
+      "actions": [
+        "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+      ],
+      "safety": [
+        "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+        "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+      ],
+      "citations": [
+        {
+          "source_id": "MOCK-BAT-014-M",
+          "title": "[MOCK] BAT-COAT B 가상 점검 안내",
+          "source": "MOCK/battery/MOCK-BAT-014-M (가상 자료·실제 제조사 SOP 아님)",
+          "verification": "synthetic",
+          "retrieval_score": 0.333,
+          "similarity_explanation": [
+            "텍스트/의미 벡터 유사도 0.468",
+            "설비 일치",
+            "공정 일치",
+            "Alarm 일치",
+            "운전 Context 태그 유사도 0.00",
+            "동일 단위 측정값 유사도 0.96 (모의 값 비교)",
+            "Context 태그 충돌: 감점"
+          ]
+        },
+        {
+          "source_id": "MOCK-BAT-014-T",
+          "title": "[MOCK] BAT-COAT B 가상 이력",
+          "source": "MOCK/battery/MOCK-BAT-014-T (가상 자료·실제 제조사 SOP 아님)",
+          "verification": "synthetic",
+          "retrieval_score": 0.333,
+          "similarity_explanation": [
+            "텍스트/의미 벡터 유사도 0.468",
+            "설비 일치",
+            "공정 일치",
+            "Alarm 일치",
+            "운전 Context 태그 유사도 0.00",
+            "동일 단위 측정값 유사도 0.96 (모의 값 비교)",
+            "Context 태그 충돌: 감점"
+          ]
+        }
+      ],
+      "risk_level": "normal"
+    }
+  ],
+  "retrieved_sources": [
+    {
+      "source_id": "MOCK-BAT-013-M",
+      "title": "[MOCK] BAT-COAT A 가상 점검 안내",
+      "source": "MOCK/battery/MOCK-BAT-013-M (가상 자료·실제 제조사 SOP 아님)",
+      "verification": "synthetic",
+      "retrieval_score": 0.995,
+      "similarity_explanation": [
+        "텍스트/의미 벡터 유사도 0.987",
+        "설비 일치",
+        "공정 일치",
+        "Alarm 일치",
+        "운전 Context 태그 유사도 1.00",
+        "동일 단위 측정값 유사도 1.00 (모의 값 비교)"
+      ]
+    },
+    {
+      "source_id": "MOCK-BAT-013-T",
+      "title": "[MOCK] BAT-COAT A 가상 이력",
+      "source": "MOCK/battery/MOCK-BAT-013-T (가상 자료·실제 제조사 SOP 아님)",
+      "verification": "synthetic",
+      "retrieval_score": 0.995,
+      "similarity_explanation": [
+        "텍스트/의미 벡터 유사도 0.987",
+        "설비 일치",
+        "공정 일치",
+        "Alarm 일치",
+        "운전 Context 태그 유사도 1.00",
+        "동일 단위 측정값 유사도 1.00 (모의 값 비교)"
+      ]
+    },
+    {
+      "source_id": "MOCK-BAT-014-M",
+      "title": "[MOCK] BAT-COAT B 가상 점검 안내",
+      "source": "MOCK/battery/MOCK-BAT-014-M (가상 자료·실제 제조사 SOP 아님)",
+      "verification": "synthetic",
+      "retrieval_score": 0.333,
+      "similarity_explanation": [
+        "텍스트/의미 벡터 유사도 0.468",
+        "설비 일치",
+        "공정 일치",
+        "Alarm 일치",
+        "운전 Context 태그 유사도 0.00",
+        "동일 단위 측정값 유사도 0.96 (모의 값 비교)",
+        "Context 태그 충돌: 감점"
+      ]
+    },
+    {
+      "source_id": "MOCK-BAT-014-T",
+      "title": "[MOCK] BAT-COAT B 가상 이력",
+      "source": "MOCK/battery/MOCK-BAT-014-T (가상 자료·실제 제조사 SOP 아님)",
+      "verification": "synthetic",
+      "retrieval_score": 0.333,
+      "similarity_explanation": [
+        "텍스트/의미 벡터 유사도 0.468",
+        "설비 일치",
+        "공정 일치",
+        "Alarm 일치",
+        "운전 Context 태그 유사도 0.00",
+        "동일 단위 측정값 유사도 0.96 (모의 값 비교)",
+        "Context 태그 충돌: 감점"
+      ]
+    }
+  ],
+  "elapsed_seconds": 0.0014,
+  "safety_notice": "이 결과는 진단 확정이나 작업 지시가 아닙니다. 승인된 현장 SOP·설비 매뉴얼과 자격 있는 담당자의 검토 및 작업 허가가 우선입니다."
+}

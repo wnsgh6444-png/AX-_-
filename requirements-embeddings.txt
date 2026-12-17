@@ -1,0 +1,2 @@
+# Optional extra: offline/local semantic search only; no download is initiated by Agent.
+sentence-transformers>=3.0,<6

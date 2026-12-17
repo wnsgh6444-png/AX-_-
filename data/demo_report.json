@@ -1,0 +1,1050 @@
+{
+  "dataset_type": "가상 Mock 시나리오 기반 기능 검증: 실제 설비 성능 아님",
+  "knowledge_count": 80,
+  "evaluation_cases_not_indexed": true,
+  "mock_scenario_templates_shared_with_kb": true,
+  "llm_used": false,
+  "modes": [
+    "baseline",
+    "hybrid"
+  ],
+  "summary": {
+    "baseline": {
+      "evaluated_cases": 24,
+      "top1_accuracy": 0.5,
+      "top3_accuracy": 1.0,
+      "top1_wilson_95pct": [
+        0.3143,
+        0.6857
+      ],
+      "mrr_at_3": 0.75,
+      "avg_analysis_seconds": 0.0008,
+      "citation_coverage": 1,
+      "failure_counts": {
+        "DATA_GAP": 0,
+        "RETRIEVAL_FAILURE": 0,
+        "RETRIEVAL_OR_CANDIDATE_MISS": 0,
+        "RANKING_ERROR": 12
+      }
+    },
+    "hybrid": {
+      "evaluated_cases": 24,
+      "top1_accuracy": 1.0,
+      "top3_accuracy": 1.0,
+      "top1_wilson_95pct": [
+        0.862,
+        1
+      ],
+      "mrr_at_3": 1.0,
+      "avg_analysis_seconds": 0.0014,
+      "citation_coverage": 1,
+      "failure_counts": {
+        "DATA_GAP": 0,
+        "RETRIEVAL_FAILURE": 0,
+        "RETRIEVAL_OR_CANDIDATE_MISS": 0,
+        "RANKING_ERROR": 0
+      }
+    }
+  },
+  "per_domain": {
+    "lubricants": {
+      "baseline": {
+        "evaluated_cases": 12,
+        "top1_accuracy": 0.5,
+        "top3_accuracy": 1.0,
+        "top1_wilson_95pct": [
+          0.2538,
+          0.7462
+        ],
+        "mrr_at_3": 0.75,
+        "avg_analysis_seconds": 0.0008,
+        "citation_coverage": 1,
+        "failure_counts": {
+          "DATA_GAP": 0,
+          "RETRIEVAL_FAILURE": 0,
+          "RETRIEVAL_OR_CANDIDATE_MISS": 0,
+          "RANKING_ERROR": 6
+        }
+      },
+      "hybrid": {
+        "evaluated_cases": 12,
+        "top1_accuracy": 1.0,
+        "top3_accuracy": 1.0,
+        "top1_wilson_95pct": [
+          0.7575,
+          1
+        ],
+        "mrr_at_3": 1.0,
+        "avg_analysis_seconds": 0.0015,
+        "citation_coverage": 1,
+        "failure_counts": {
+          "DATA_GAP": 0,
+          "RETRIEVAL_FAILURE": 0,
+          "RETRIEVAL_OR_CANDIDATE_MISS": 0,
+          "RANKING_ERROR": 0
+        }
+      }
+    },
+    "battery": {
+      "baseline": {
+        "evaluated_cases": 12,
+        "top1_accuracy": 0.5,
+        "top3_accuracy": 1.0,
+        "top1_wilson_95pct": [
+          0.2538,
+          0.7462
+        ],
+        "mrr_at_3": 0.75,
+        "avg_analysis_seconds": 0.0007,
+        "citation_coverage": 1,
+        "failure_counts": {
+          "DATA_GAP": 0,
+          "RETRIEVAL_FAILURE": 0,
+          "RETRIEVAL_OR_CANDIDATE_MISS": 0,
+          "RANKING_ERROR": 6
+        }
+      },
+      "hybrid": {
+        "evaluated_cases": 12,
+        "top1_accuracy": 1.0,
+        "top3_accuracy": 1.0,
+        "top1_wilson_95pct": [
+          0.7575,
+          1
+        ],
+        "mrr_at_3": 1.0,
+        "avg_analysis_seconds": 0.0014,
+        "citation_coverage": 1,
+        "failure_counts": {
+          "DATA_GAP": 0,
+          "RETRIEVAL_FAILURE": 0,
+          "RETRIEVAL_OR_CANDIDATE_MISS": 0,
+          "RANKING_ERROR": 0
+        }
+      }
+    }
+  },
+  "details": [
+    {
+      "case_id": "E-LUB-001",
+      "domain": "lubricants",
+      "category": "LUB-BLEND",
+      "difficulty": "보통",
+      "truth_cause_id": "LUB-BLEND-A",
+      "baseline": {
+        "ranked_cause_ids": [
+          "LUB-BLEND-A",
+          "LUB-BLEND-B",
+          "LUB-TANK-B"
+        ],
+        "true_rank": 1,
+        "top1": 1,
+        "top3": 1,
+        "reciprocal_rank": 1.0,
+        "seconds": 0.0012,
+        "source_count": 14,
+        "citation_coverage": 1,
+        "failure_type": "NO_TOP1_ERROR",
+        "status": "PROVISIONAL"
+      },
+      "hybrid": {
+        "ranked_cause_ids": [
+          "LUB-BLEND-A",
+          "LUB-BLEND-B"
+        ],
+        "true_rank": 1,
+        "top1": 1,
+        "top3": 1,
+        "reciprocal_rank": 1.0,
+        "seconds": 0.002,
+        "source_count": 4,
+        "citation_coverage": 1,
+        "failure_type": "NO_TOP1_ERROR",
+        "status": "PROVISIONAL"
+      }
+    },
+    {
+      "case_id": "E-LUB-002",
+      "domain": "lubricants",
+      "category": "LUB-BLEND",
+      "difficulty": "보통",
+      "truth_cause_id": "LUB-BLEND-B",
+      "baseline": {
+        "ranked_cause_ids": [
+          "LUB-BLEND-A",
+          "LUB-BLEND-B",
+          "LUB-TANK-B"
+        ],
+        "true_rank": 2,
+        "top1": 0,
+        "top3": 1,
+        "reciprocal_rank": 0.5,
+        "seconds": 0.0008,
+        "source_count": 14,
+        "citation_coverage": 1,
+        "failure_type": "RANKING_ERROR",
+        "status": "PROVISIONAL"
+      },
+      "hybrid": {
+        "ranked_cause_ids": [
+          "LUB-BLEND-B",
+          "LUB-BLEND-A"
+        ],
+        "true_rank": 1,
+        "top1": 1,
+        "top3": 1,
+        "reciprocal_rank": 1.0,
+        "seconds": 0.0015,
+        "source_count": 4,
+        "citation_coverage": 1,
+        "failure_type": "NO_TOP1_ERROR",
+        "status": "PROVISIONAL"
+      }
+    },
+    {
+      "case_id": "E-LUB-003",
+      "domain": "lubricants",
+      "category": "LUB-FILTER",
+      "difficulty": "상",
+      "truth_cause_id": "LUB-FILTER-A",
+      "baseline": {
+        "ranked_cause_ids": [
+          "LUB-FILTER-A",
+          "LUB-FILTER-B",
+          "LUB-XFILT-C"
+        ],
+        "true_rank": 1,
+        "top1": 1,
+        "top3": 1,
+        "reciprocal_rank": 1.0,
+        "seconds": 0.0008,
+        "source_count": 10,
+        "citation_coverage": 1,
+        "failure_type": "NO_TOP1_ERROR",
+        "status": "PROVISIONAL"
+      },
+      "hybrid": {
+        "ranked_cause_ids": [
+          "LUB-FILTER-A",
+          "LUB-FILTER-B"
+        ],
+        "true_rank": 1,
+        "top1": 1,
+        "top3": 1,
+        "reciprocal_rank": 1.0,
+        "seconds": 0.0014,
+        "source_count": 4,
+        "citation_coverage": 1,
+        "failure_type": "NO_TOP1_ERROR",
+        "status": "PROVISIONAL"
+      }
+    },
+    {
+      "case_id": "E-LUB-004",
+      "domain": "lubricants",
+      "category": "LUB-FILTER",
+      "difficulty": "보통",
+      "truth_cause_id": "LUB-FILTER-B",
+      "baseline": {
+        "ranked_cause_ids": [
+          "LUB-FILTER-A",
+          "LUB-FILTER-B",
+          "LUB-XFILT-C"
+        ],
+        "true_rank": 2,
+        "top1": 0,
+        "top3": 1,
+        "reciprocal_rank": 0.5,
+        "seconds": 0.0007,
+        "source_count": 10,
+        "citation_coverage": 1,
+        "failure_type": "RANKING_ERROR",
+        "status": "PROVISIONAL"
+      },
+      "hybrid": {
+        "ranked_cause_ids": [
+          "LUB-FILTER-B",
+          "LUB-FILTER-A"
+        ],
+        "true_rank": 1,
+        "top1": 1,
+        "top3": 1,
+        "reciprocal_rank": 1.0,
+        "seconds": 0.0014,
+        "source_count": 4,
+        "citation_coverage": 1,
+        "failure_type": "NO_TOP1_ERROR",
+        "status": "PROVISIONAL"
+      }
+    },
+    {
+      "case_id": "E-LUB-005",
+      "domain": "lubricants",
+      "category": "LUB-FILL",
+      "difficulty": "보통",
+      "truth_cause_id": "LUB-FILL-A",
+      "baseline": {
+        "ranked_cause_ids": [
+          "LUB-FILL-B",
+          "LUB-FILL-A",
+          "LUB-XFILT-C"
+        ],
+        "true_rank": 2,
+        "top1": 0,
+        "top3": 1,
+        "reciprocal_rank": 0.5,
+        "seconds": 0.0008,
+        "source_count": 8,
+        "citation_coverage": 1,
+        "failure_type": "RANKING_ERROR",
+        "status": "PROVISIONAL"
+      },
+      "hybrid": {
+        "ranked_cause_ids": [
+          "LUB-FILL-A",
+          "LUB-FILL-B"
+        ],
+        "true_rank": 1,
+        "top1": 1,
+        "top3": 1,
+        "reciprocal_rank": 1.0,
+        "seconds": 0.0014,
+        "source_count": 4,
+        "citation_coverage": 1,
+        "failure_type": "NO_TOP1_ERROR",
+        "status": "PROVISIONAL"
+      }
+    },
+    {
+      "case_id": "E-LUB-006",
+      "domain": "lubricants",
+      "category": "LUB-FILL",
+      "difficulty": "상",
+      "truth_cause_id": "LUB-FILL-B",
+      "baseline": {
+        "ranked_cause_ids": [
+          "LUB-FILL-B",
+          "LUB-FILL-A",
+          "LUB-XFILT-C"
+        ],
+        "true_rank": 1,
+        "top1": 1,
+        "top3": 1,
+        "reciprocal_rank": 1.0,
+        "seconds": 0.0007,
+        "source_count": 8,
+        "citation_coverage": 1,
+        "failure_type": "NO_TOP1_ERROR",
+        "status": "PROVISIONAL"
+      },
+      "hybrid": {
+        "ranked_cause_ids": [
+          "LUB-FILL-B",
+          "LUB-FILL-A"
+        ],
+        "true_rank": 1,
+        "top1": 1,
+        "top3": 1,
+        "reciprocal_rank": 1.0,
+        "seconds": 0.0015,
+        "source_count": 4,
+        "citation_coverage": 1,
+        "failure_type": "NO_TOP1_ERROR",
+        "status": "PROVISIONAL"
+      }
+    },
+    {
+      "case_id": "E-LUB-007",
+      "domain": "lubricants",
+      "category": "LUB-TANK",
+      "difficulty": "보통",
+      "truth_cause_id": "LUB-TANK-A",
+      "baseline": {
+        "ranked_cause_ids": [
+          "LUB-TANK-B",
+          "LUB-TANK-A",
+          "LUB-PUMP-B"
+        ],
+        "true_rank": 2,
+        "top1": 0,
+        "top3": 1,
+        "reciprocal_rank": 0.5,
+        "seconds": 0.0007,
+        "source_count": 8,
+        "citation_coverage": 1,
+        "failure_type": "RANKING_ERROR",
+        "status": "PROVISIONAL"
+      },
+      "hybrid": {
+        "ranked_cause_ids": [
+          "LUB-TANK-A",
+          "LUB-TANK-B"
+        ],
+        "true_rank": 1,
+        "top1": 1,
+        "top3": 1,
+        "reciprocal_rank": 1.0,
+        "seconds": 0.0014,
+        "source_count": 4,
+        "citation_coverage": 1,
+        "failure_type": "NO_TOP1_ERROR",
+        "status": "PROVISIONAL"
+      }
+    },
+    {
+      "case_id": "E-LUB-008",
+      "domain": "lubricants",
+      "category": "LUB-TANK",
+      "difficulty": "보통",
+      "truth_cause_id": "LUB-TANK-B",
+      "baseline": {
+        "ranked_cause_ids": [
+          "LUB-TANK-B",
+          "LUB-TANK-A",
+          "LUB-PUMP-B"
+        ],
+        "true_rank": 1,
+        "top1": 1,
+        "top3": 1,
+        "reciprocal_rank": 1.0,
+        "seconds": 0.0007,
+        "source_count": 8,
+        "citation_coverage": 1,
+        "failure_type": "NO_TOP1_ERROR",
+        "status": "PROVISIONAL"
+      },
+      "hybrid": {
+        "ranked_cause_ids": [
+          "LUB-TANK-B",
+          "LUB-TANK-A"
+        ],
+        "true_rank": 1,
+        "top1": 1,
+        "top3": 1,
+        "reciprocal_rank": 1.0,
+        "seconds": 0.0013,
+        "source_count": 4,
+        "citation_coverage": 1,
+        "failure_type": "NO_TOP1_ERROR",
+        "status": "PROVISIONAL"
+      }
+    },
+    {
+      "case_id": "E-LUB-009",
+      "domain": "lubricants",
+      "category": "LUB-PUMP",
+      "difficulty": "상",
+      "truth_cause_id": "LUB-PUMP-A",
+      "baseline": {
+        "ranked_cause_ids": [
+          "LUB-PUMP-B",
+          "LUB-PUMP-A",
+          "LUB-XTRANS-C"
+        ],
+        "true_rank": 2,
+        "top1": 0,
+        "top3": 1,
+        "reciprocal_rank": 0.5,
+        "seconds": 0.0007,
+        "source_count": 6,
+        "citation_coverage": 1,
+        "failure_type": "RANKING_ERROR",
+        "status": "PROVISIONAL"
+      },
+      "hybrid": {
+        "ranked_cause_ids": [
+          "LUB-PUMP-A",
+          "LUB-PUMP-B"
+        ],
+        "true_rank": 1,
+        "top1": 1,
+        "top3": 1,
+        "reciprocal_rank": 1.0,
+        "seconds": 0.0013,
+        "source_count": 4,
+        "citation_coverage": 1,
+        "failure_type": "NO_TOP1_ERROR",
+        "status": "PROVISIONAL"
+      }
+    },
+    {
+      "case_id": "E-LUB-010",
+      "domain": "lubricants",
+      "category": "LUB-PUMP",
+      "difficulty": "보통",
+      "truth_cause_id": "LUB-PUMP-B",
+      "baseline": {
+        "ranked_cause_ids": [
+          "LUB-PUMP-B",
+          "LUB-PUMP-A",
+          "LUB-XTRANS-C"
+        ],
+        "true_rank": 1,
+        "top1": 1,
+        "top3": 1,
+        "reciprocal_rank": 1.0,
+        "seconds": 0.0009,
+        "source_count": 6,
+        "citation_coverage": 1,
+        "failure_type": "NO_TOP1_ERROR",
+        "status": "PROVISIONAL"
+      },
+      "hybrid": {
+        "ranked_cause_ids": [
+          "LUB-PUMP-B",
+          "LUB-PUMP-A"
+        ],
+        "true_rank": 1,
+        "top1": 1,
+        "top3": 1,
+        "reciprocal_rank": 1.0,
+        "seconds": 0.0016,
+        "source_count": 4,
+        "citation_coverage": 1,
+        "failure_type": "NO_TOP1_ERROR",
+        "status": "PROVISIONAL"
+      }
+    },
+    {
+      "case_id": "E-LUB-011",
+      "domain": "lubricants",
+      "category": "LUB-COLOR",
+      "difficulty": "보통",
+      "truth_cause_id": "LUB-COLOR-A",
+      "baseline": {
+        "ranked_cause_ids": [
+          "LUB-COLOR-A",
+          "LUB-COLOR-B",
+          "LUB-PUMP-B"
+        ],
+        "true_rank": 1,
+        "top1": 1,
+        "top3": 1,
+        "reciprocal_rank": 1.0,
+        "seconds": 0.0007,
+        "source_count": 6,
+        "citation_coverage": 1,
+        "failure_type": "NO_TOP1_ERROR",
+        "status": "PROVISIONAL"
+      },
+      "hybrid": {
+        "ranked_cause_ids": [
+          "LUB-COLOR-A",
+          "LUB-COLOR-B"
+        ],
+        "true_rank": 1,
+        "top1": 1,
+        "top3": 1,
+        "reciprocal_rank": 1.0,
+        "seconds": 0.0014,
+        "source_count": 4,
+        "citation_coverage": 1,
+        "failure_type": "NO_TOP1_ERROR",
+        "status": "PROVISIONAL"
+      }
+    },
+    {
+      "case_id": "E-LUB-012",
+      "domain": "lubricants",
+      "category": "LUB-COLOR",
+      "difficulty": "상",
+      "truth_cause_id": "LUB-COLOR-B",
+      "baseline": {
+        "ranked_cause_ids": [
+          "LUB-COLOR-A",
+          "LUB-COLOR-B",
+          "LUB-PUMP-B"
+        ],
+        "true_rank": 2,
+        "top1": 0,
+        "top3": 1,
+        "reciprocal_rank": 0.5,
+        "seconds": 0.0006,
+        "source_count": 6,
+        "citation_coverage": 1,
+        "failure_type": "RANKING_ERROR",
+        "status": "PROVISIONAL"
+      },
+      "hybrid": {
+        "ranked_cause_ids": [
+          "LUB-COLOR-B",
+          "LUB-COLOR-A"
+        ],
+        "true_rank": 1,
+        "top1": 1,
+        "top3": 1,
+        "reciprocal_rank": 1.0,
+        "seconds": 0.0014,
+        "source_count": 4,
+        "citation_coverage": 1,
+        "failure_type": "NO_TOP1_ERROR",
+        "status": "PROVISIONAL"
+      }
+    },
+    {
+      "case_id": "E-BAT-013",
+      "domain": "battery",
+      "category": "BAT-COAT",
+      "difficulty": "보통",
+      "truth_cause_id": "BAT-COAT-A",
+      "baseline": {
+        "ranked_cause_ids": [
+          "BAT-COAT-A",
+          "BAT-COAT-B",
+          "BAT-CAL-B"
+        ],
+        "true_rank": 1,
+        "top1": 1,
+        "top3": 1,
+        "reciprocal_rank": 1.0,
+        "seconds": 0.0009,
+        "source_count": 16,
+        "citation_coverage": 1,
+        "failure_type": "NO_TOP1_ERROR",
+        "status": "PROVISIONAL"
+      },
+      "hybrid": {
+        "ranked_cause_ids": [
+          "BAT-COAT-A",
+          "BAT-COAT-B"
+        ],
+        "true_rank": 1,
+        "top1": 1,
+        "top3": 1,
+        "reciprocal_rank": 1.0,
+        "seconds": 0.0013,
+        "source_count": 4,
+        "citation_coverage": 1,
+        "failure_type": "NO_TOP1_ERROR",
+        "status": "PROVISIONAL"
+      }
+    },
+    {
+      "case_id": "E-BAT-014",
+      "domain": "battery",
+      "category": "BAT-COAT",
+      "difficulty": "보통",
+      "truth_cause_id": "BAT-COAT-B",
+      "baseline": {
+        "ranked_cause_ids": [
+          "BAT-COAT-A",
+          "BAT-COAT-B",
+          "BAT-CAL-B"
+        ],
+        "true_rank": 2,
+        "top1": 0,
+        "top3": 1,
+        "reciprocal_rank": 0.5,
+        "seconds": 0.0007,
+        "source_count": 16,
+        "citation_coverage": 1,
+        "failure_type": "RANKING_ERROR",
+        "status": "PROVISIONAL"
+      },
+      "hybrid": {
+        "ranked_cause_ids": [
+          "BAT-COAT-B",
+          "BAT-COAT-A"
+        ],
+        "true_rank": 1,
+        "top1": 1,
+        "top3": 1,
+        "reciprocal_rank": 1.0,
+        "seconds": 0.0013,
+        "source_count": 4,
+        "citation_coverage": 1,
+        "failure_type": "NO_TOP1_ERROR",
+        "status": "PROVISIONAL"
+      }
+    },
+    {
+      "case_id": "E-BAT-015",
+      "domain": "battery",
+      "category": "BAT-DRY",
+      "difficulty": "상",
+      "truth_cause_id": "BAT-DRY-A",
+      "baseline": {
+        "ranked_cause_ids": [
+          "BAT-DRY-B",
+          "BAT-DRY-A",
+          "BAT-CAL-B"
+        ],
+        "true_rank": 2,
+        "top1": 0,
+        "top3": 1,
+        "reciprocal_rank": 0.5,
+        "seconds": 0.0007,
+        "source_count": 12,
+        "citation_coverage": 1,
+        "failure_type": "RANKING_ERROR",
+        "status": "PROVISIONAL"
+      },
+      "hybrid": {
+        "ranked_cause_ids": [
+          "BAT-DRY-A",
+          "BAT-DRY-B"
+        ],
+        "true_rank": 1,
+        "top1": 1,
+        "top3": 1,
+        "reciprocal_rank": 1.0,
+        "seconds": 0.0013,
+        "source_count": 4,
+        "citation_coverage": 1,
+        "failure_type": "NO_TOP1_ERROR",
+        "status": "PROVISIONAL"
+      }
+    },
+    {
+      "case_id": "E-BAT-016",
+      "domain": "battery",
+      "category": "BAT-DRY",
+      "difficulty": "보통",
+      "truth_cause_id": "BAT-DRY-B",
+      "baseline": {
+        "ranked_cause_ids": [
+          "BAT-DRY-B",
+          "BAT-DRY-A",
+          "BAT-CAL-B"
+        ],
+        "true_rank": 1,
+        "top1": 1,
+        "top3": 1,
+        "reciprocal_rank": 1.0,
+        "seconds": 0.0007,
+        "source_count": 12,
+        "citation_coverage": 1,
+        "failure_type": "NO_TOP1_ERROR",
+        "status": "PROVISIONAL"
+      },
+      "hybrid": {
+        "ranked_cause_ids": [
+          "BAT-DRY-B",
+          "BAT-DRY-A"
+        ],
+        "true_rank": 1,
+        "top1": 1,
+        "top3": 1,
+        "reciprocal_rank": 1.0,
+        "seconds": 0.0015,
+        "source_count": 4,
+        "citation_coverage": 1,
+        "failure_type": "NO_TOP1_ERROR",
+        "status": "PROVISIONAL"
+      }
+    },
+    {
+      "case_id": "E-BAT-017",
+      "domain": "battery",
+      "category": "BAT-CAL",
+      "difficulty": "보통",
+      "truth_cause_id": "BAT-CAL-A",
+      "baseline": {
+        "ranked_cause_ids": [
+          "BAT-CAL-B",
+          "BAT-CAL-A",
+          "BAT-COAT-A"
+        ],
+        "true_rank": 2,
+        "top1": 0,
+        "top3": 1,
+        "reciprocal_rank": 0.5,
+        "seconds": 0.0007,
+        "source_count": 16,
+        "citation_coverage": 1,
+        "failure_type": "RANKING_ERROR",
+        "status": "PROVISIONAL"
+      },
+      "hybrid": {
+        "ranked_cause_ids": [
+          "BAT-CAL-A",
+          "BAT-CAL-B"
+        ],
+        "true_rank": 1,
+        "top1": 1,
+        "top3": 1,
+        "reciprocal_rank": 1.0,
+        "seconds": 0.0021,
+        "source_count": 4,
+        "citation_coverage": 1,
+        "failure_type": "NO_TOP1_ERROR",
+        "status": "PROVISIONAL"
+      }
+    },
+    {
+      "case_id": "E-BAT-018",
+      "domain": "battery",
+      "category": "BAT-CAL",
+      "difficulty": "상",
+      "truth_cause_id": "BAT-CAL-B",
+      "baseline": {
+        "ranked_cause_ids": [
+          "BAT-CAL-B",
+          "BAT-CAL-A",
+          "BAT-COAT-A"
+        ],
+        "true_rank": 1,
+        "top1": 1,
+        "top3": 1,
+        "reciprocal_rank": 1.0,
+        "seconds": 0.0008,
+        "source_count": 16,
+        "citation_coverage": 1,
+        "failure_type": "NO_TOP1_ERROR",
+        "status": "PROVISIONAL"
+      },
+      "hybrid": {
+        "ranked_cause_ids": [
+          "BAT-CAL-B",
+          "BAT-CAL-A"
+        ],
+        "true_rank": 1,
+        "top1": 1,
+        "top3": 1,
+        "reciprocal_rank": 1.0,
+        "seconds": 0.0013,
+        "source_count": 4,
+        "citation_coverage": 1,
+        "failure_type": "NO_TOP1_ERROR",
+        "status": "PROVISIONAL"
+      }
+    },
+    {
+      "case_id": "E-BAT-019",
+      "domain": "battery",
+      "category": "BAT-WELD",
+      "difficulty": "보통",
+      "truth_cause_id": "BAT-WELD-A",
+      "baseline": {
+        "ranked_cause_ids": [
+          "BAT-WELD-A",
+          "BAT-WELD-B",
+          "BAT-FORM-A"
+        ],
+        "true_rank": 1,
+        "top1": 1,
+        "top3": 1,
+        "reciprocal_rank": 1.0,
+        "seconds": 0.0007,
+        "source_count": 6,
+        "citation_coverage": 1,
+        "failure_type": "NO_TOP1_ERROR",
+        "status": "PROVISIONAL"
+      },
+      "hybrid": {
+        "ranked_cause_ids": [
+          "BAT-WELD-A",
+          "BAT-WELD-B"
+        ],
+        "true_rank": 1,
+        "top1": 1,
+        "top3": 1,
+        "reciprocal_rank": 1.0,
+        "seconds": 0.0013,
+        "source_count": 4,
+        "citation_coverage": 1,
+        "failure_type": "NO_TOP1_ERROR",
+        "status": "PROVISIONAL"
+      }
+    },
+    {
+      "case_id": "E-BAT-020",
+      "domain": "battery",
+      "category": "BAT-WELD",
+      "difficulty": "보통",
+      "truth_cause_id": "BAT-WELD-B",
+      "baseline": {
+        "ranked_cause_ids": [
+          "BAT-WELD-A",
+          "BAT-WELD-B",
+          "BAT-FORM-A"
+        ],
+        "true_rank": 2,
+        "top1": 0,
+        "top3": 1,
+        "reciprocal_rank": 0.5,
+        "seconds": 0.0007,
+        "source_count": 6,
+        "citation_coverage": 1,
+        "failure_type": "RANKING_ERROR",
+        "status": "PROVISIONAL"
+      },
+      "hybrid": {
+        "ranked_cause_ids": [
+          "BAT-WELD-B",
+          "BAT-WELD-A"
+        ],
+        "true_rank": 1,
+        "top1": 1,
+        "top3": 1,
+        "reciprocal_rank": 1.0,
+        "seconds": 0.0013,
+        "source_count": 4,
+        "citation_coverage": 1,
+        "failure_type": "NO_TOP1_ERROR",
+        "status": "PROVISIONAL"
+      }
+    },
+    {
+      "case_id": "E-BAT-021",
+      "domain": "battery",
+      "category": "BAT-FORM",
+      "difficulty": "상",
+      "truth_cause_id": "BAT-FORM-A",
+      "baseline": {
+        "ranked_cause_ids": [
+          "BAT-FORM-A",
+          "BAT-FORM-B",
+          "BAT-WELD-B"
+        ],
+        "true_rank": 1,
+        "top1": 1,
+        "top3": 1,
+        "reciprocal_rank": 1.0,
+        "seconds": 0.0008,
+        "source_count": 8,
+        "citation_coverage": 1,
+        "failure_type": "NO_TOP1_ERROR",
+        "status": "PROVISIONAL"
+      },
+      "hybrid": {
+        "ranked_cause_ids": [
+          "BAT-FORM-A",
+          "BAT-FORM-B"
+        ],
+        "true_rank": 1,
+        "top1": 1,
+        "top3": 1,
+        "reciprocal_rank": 1.0,
+        "seconds": 0.0014,
+        "source_count": 4,
+        "citation_coverage": 1,
+        "failure_type": "NO_TOP1_ERROR",
+        "status": "PROVISIONAL"
+      }
+    },
+    {
+      "case_id": "E-BAT-022",
+      "domain": "battery",
+      "category": "BAT-FORM",
+      "difficulty": "보통",
+      "truth_cause_id": "BAT-FORM-B",
+      "baseline": {
+        "ranked_cause_ids": [
+          "BAT-FORM-A",
+          "BAT-FORM-B",
+          "BAT-WELD-B"
+        ],
+        "true_rank": 2,
+        "top1": 0,
+        "top3": 1,
+        "reciprocal_rank": 0.5,
+        "seconds": 0.0007,
+        "source_count": 8,
+        "citation_coverage": 1,
+        "failure_type": "RANKING_ERROR",
+        "status": "PROVISIONAL"
+      },
+      "hybrid": {
+        "ranked_cause_ids": [
+          "BAT-FORM-B",
+          "BAT-FORM-A"
+        ],
+        "true_rank": 1,
+        "top1": 1,
+        "top3": 1,
+        "reciprocal_rank": 1.0,
+        "seconds": 0.0013,
+        "source_count": 4,
+        "citation_coverage": 1,
+        "failure_type": "NO_TOP1_ERROR",
+        "status": "PROVISIONAL"
+      }
+    },
+    {
+      "case_id": "E-BAT-023",
+      "domain": "battery",
+      "category": "BAT-ROOM",
+      "difficulty": "보통",
+      "truth_cause_id": "BAT-ROOM-A",
+      "baseline": {
+        "ranked_cause_ids": [
+          "BAT-ROOM-A",
+          "BAT-ROOM-B",
+          "BAT-XROOM-C"
+        ],
+        "true_rank": 1,
+        "top1": 1,
+        "top3": 1,
+        "reciprocal_rank": 1.0,
+        "seconds": 0.0007,
+        "source_count": 16,
+        "citation_coverage": 1,
+        "failure_type": "NO_TOP1_ERROR",
+        "status": "PROVISIONAL"
+      },
+      "hybrid": {
+        "ranked_cause_ids": [
+          "BAT-ROOM-A",
+          "BAT-ROOM-B"
+        ],
+        "true_rank": 1,
+        "top1": 1,
+        "top3": 1,
+        "reciprocal_rank": 1.0,
+        "seconds": 0.0014,
+        "source_count": 4,
+        "citation_coverage": 1,
+        "failure_type": "NO_TOP1_ERROR",
+        "status": "PROVISIONAL"
+      }
+    },
+    {
+      "case_id": "E-BAT-024",
+      "domain": "battery",
+      "category": "BAT-ROOM",
+      "difficulty": "상",
+      "truth_cause_id": "BAT-ROOM-B",
+      "baseline": {
+        "ranked_cause_ids": [
+          "BAT-ROOM-A",
+          "BAT-ROOM-B",
+          "BAT-XROOM-C"
+        ],
+        "true_rank": 2,
+        "top1": 0,
+        "top3": 1,
+        "reciprocal_rank": 0.5,
+        "seconds": 0.0007,
+        "source_count": 16,
+        "citation_coverage": 1,
+        "failure_type": "RANKING_ERROR",
+        "status": "PROVISIONAL"
+      },
+      "hybrid": {
+        "ranked_cause_ids": [
+          "BAT-ROOM-B",
+          "BAT-ROOM-A"
+        ],
+        "true_rank": 1,
+        "top1": 1,
+        "top3": 1,
+        "reciprocal_rank": 1.0,
+        "seconds": 0.0013,
+        "source_count": 4,
+        "citation_coverage": 1,
+        "failure_type": "NO_TOP1_ERROR",
+        "status": "PROVISIONAL"
+      }
+    }
+  ],
+  "limitations": [
+    "MOCK 평가와 검색 문서의 ID는 분리했으나 시나리오 템플릿과 생성 규칙은 공유하므로 실제 일반화 성능을 측정하지 않음",
+    "개선 검색과 기준선 검색의 성능은 작업자 수작업 분석 정확도와 다름",
+    "컴퓨터 실행시간에는 설비 확인·근거 검토·작업자 승인 시간이 포함되지 않음",
+    "수작업 및 AI 보조 업무의 종단간 시간을 둘 다 측정해야만 시간 단축률을 계산함",
+    "검색된 문서에 출처가 있다는 것과 실제 근거/점검/조치가 적절한 것은 서로 다름",
+    "가상 자료의 수치, 운전 조건은 승인된 제조사 기준값이 아님",
+    "소수의 모의 사례와 양쪽 사업 도메인에 동일하게 맞춰진 데이터로 실증 결론을 내릴 수 없음"
+  ]
+}

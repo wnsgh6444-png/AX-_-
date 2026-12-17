@@ -1,0 +1,626 @@
+[
+  {
+    "case_id": "E-LUB-001",
+    "input": {
+      "domain": "lubricants",
+      "equipment": "블렌딩 탱크 LB-101",
+      "configuration": "계량기 + 교반기",
+      "process": "원료 계량·혼합",
+      "alarm": "LUB-VISC-01",
+      "conditions": "원료 투입 기록과 기준 투입량에 차이가 있는 배치",
+      "quality": "점도 상한 방향 편차",
+      "observations": "원료 계량 로그의 투입량 불일치",
+      "product_grade": "산업용 기어유 ISO VG 46",
+      "context_tags": [
+        "투입로그이상",
+        "계량불일치"
+      ],
+      "measurements": {
+        "viscosity_40c_cst": 58.2
+      },
+      "symptom": "현장 재발 신고: 혼합 완료 후 점도 검사값 편차 (표현 변형 예시)",
+      "lot_id": "MOCKLOT-001"
+    },
+    "true_cause_id": "LUB-BLEND-A",
+    "category": "LUB-BLEND",
+    "difficulty": "보통"
+  },
+  {
+    "case_id": "E-LUB-002",
+    "input": {
+      "domain": "lubricants",
+      "equipment": "블렌딩 탱크 LB-101",
+      "configuration": "계량기 + 교반기",
+      "process": "원료 계량·혼합",
+      "alarm": "LUB-VISC-01",
+      "conditions": "원료 투입 기록 정상, 시료 온도 보정 누락 의심",
+      "quality": "점도 상한 방향 편차",
+      "observations": "실험실 시료 온도 기록과 결과 환산 조건 불일치",
+      "product_grade": "산업용 기어유 ISO VG 46",
+      "context_tags": [
+        "시험온도불일치",
+        "원료로그정상"
+      ],
+      "measurements": {
+        "viscosity_40c_cst": 50.9
+      },
+      "symptom": "현장 재발 신고: 혼합 완료 후 점도 검사값 편차 (표현 변형 예시)",
+      "lot_id": "MOCKLOT-002"
+    },
+    "true_cause_id": "LUB-BLEND-B",
+    "category": "LUB-BLEND",
+    "difficulty": "보통"
+  },
+  {
+    "case_id": "E-LUB-003",
+    "input": {
+      "domain": "lubricants",
+      "equipment": "윤활유 여과기 LF-201",
+      "configuration": "카트리지 필터",
+      "process": "혼합 후 여과",
+      "alarm": "LUB-DP-02",
+      "conditions": "정상 온도 유지, 누적 생산량 증가",
+      "quality": "",
+      "observations": "필터 압력 차압이 배치 진행과 함께 서서히 증가",
+      "product_grade": "유압유 ISO VG 46",
+      "context_tags": [
+        "장시간운전",
+        "정상온도"
+      ],
+      "measurements": {
+        "filter_dp_kpa": 86.0
+      },
+      "symptom": "현장 재발 신고: 필터 전후 차압 상승과 생산 유량 저하 (표현 변형 예시)",
+      "lot_id": "MOCKLOT-003"
+    },
+    "true_cause_id": "LUB-FILTER-A",
+    "category": "LUB-FILTER",
+    "difficulty": "상"
+  },
+  {
+    "case_id": "E-LUB-004",
+    "input": {
+      "domain": "lubricants",
+      "equipment": "윤활유 여과기 LF-201",
+      "configuration": "카트리지 필터",
+      "process": "혼합 후 여과",
+      "alarm": "LUB-DP-02",
+      "conditions": "저온 기동 직후 차압 상승, 공정 온도가 정상보다 낮음",
+      "quality": "",
+      "observations": "냉각된 원료 이송 때만 차압이 높아짐",
+      "product_grade": "유압유 ISO VG 46",
+      "context_tags": [
+        "저온기동",
+        "원료온도낮음"
+      ],
+      "measurements": {
+        "filter_dp_kpa": 85.0
+      },
+      "symptom": "현장 재발 신고: 필터 전후 차압 상승과 생산 유량 저하 (표현 변형 예시)",
+      "lot_id": "MOCKLOT-004"
+    },
+    "true_cause_id": "LUB-FILTER-B",
+    "category": "LUB-FILTER",
+    "difficulty": "보통"
+  },
+  {
+    "case_id": "E-LUB-005",
+    "input": {
+      "domain": "lubricants",
+      "equipment": "자동 충전기 LP-301",
+      "configuration": "",
+      "process": "완제품 충전",
+      "alarm": "LUB-FILL-03",
+      "conditions": "생산 속도 일정, 계량 보정 이력 누락",
+      "quality": "충전 중량 편차",
+      "observations": "검교정 기준기와 충전기 표시값 사이 편차",
+      "product_grade": "엔진오일 5W-30",
+      "context_tags": [
+        "계량값불일치",
+        "속도정상"
+      ],
+      "measurements": {
+        "fill_mass_g": 978.0
+      },
+      "symptom": "현장 재발 신고: 용기별 충전 중량 편차 (표현 변형 예시)",
+      "lot_id": "MOCKLOT-005"
+    },
+    "true_cause_id": "LUB-FILL-A",
+    "category": "LUB-FILL",
+    "difficulty": "보통"
+  },
+  {
+    "case_id": "E-LUB-006",
+    "input": {
+      "domain": "lubricants",
+      "equipment": "자동 충전기 LP-301",
+      "configuration": "",
+      "process": "완제품 충전",
+      "alarm": "LUB-FILL-03",
+      "conditions": "충전 초기 및 라인 재기동 직후",
+      "quality": "충전 중량 편차",
+      "observations": "충전액에서 기포 흔적 관찰, 중량 표시는 변동",
+      "product_grade": "엔진오일 5W-30",
+      "context_tags": [
+        "재기동직후",
+        "기포관찰"
+      ],
+      "measurements": {
+        "fill_mass_g": 976.0
+      },
+      "symptom": "현장 재발 신고: 용기별 충전 중량 편차 (표현 변형 예시)",
+      "lot_id": "MOCKLOT-006"
+    },
+    "true_cause_id": "LUB-FILL-B",
+    "category": "LUB-FILL",
+    "difficulty": "상"
+  },
+  {
+    "case_id": "E-LUB-007",
+    "input": {
+      "domain": "lubricants",
+      "equipment": "원료 저장탱크 LT-401",
+      "configuration": "",
+      "process": "원료 저장·샘플링",
+      "alarm": "LUB-MOIST-04",
+      "conditions": "장기 저장 및 외부 습도 상승 시기",
+      "quality": "수분 상승",
+      "observations": "탱크 상부 결로 흔적의 모의 점검기록",
+      "product_grade": "기유",
+      "context_tags": [
+        "장기저장",
+        "고습"
+      ],
+      "measurements": {
+        "water_ppm": 380.0
+      },
+      "symptom": "현장 재발 신고: 제품 수분 검사값 증가 (표현 변형 예시)",
+      "lot_id": "MOCKLOT-007"
+    },
+    "true_cause_id": "LUB-TANK-A",
+    "category": "LUB-TANK",
+    "difficulty": "보통"
+  },
+  {
+    "case_id": "E-LUB-008",
+    "input": {
+      "domain": "lubricants",
+      "equipment": "원료 저장탱크 LT-401",
+      "configuration": "",
+      "process": "원료 저장·샘플링",
+      "alarm": "LUB-MOIST-04",
+      "conditions": "세정 작업 종료 후 첫 배치",
+      "quality": "수분 상승",
+      "observations": "세정 완료 기록 이후 시료 수분값 상승",
+      "product_grade": "기유",
+      "context_tags": [
+        "세정직후",
+        "첫배치"
+      ],
+      "measurements": {
+        "water_ppm": 370.0
+      },
+      "symptom": "현장 재발 신고: 제품 수분 검사값 증가 (표현 변형 예시)",
+      "lot_id": "MOCKLOT-008"
+    },
+    "true_cause_id": "LUB-TANK-B",
+    "category": "LUB-TANK",
+    "difficulty": "보통"
+  },
+  {
+    "case_id": "E-LUB-009",
+    "input": {
+      "domain": "lubricants",
+      "equipment": "이송펌프 LT-501",
+      "configuration": "원심펌프 + 흡입 스트레이너",
+      "process": "제품 이송",
+      "alarm": "LUB-PRESS-05",
+      "conditions": "원료탱크 수위 정상, 스트레이너 차압 상승",
+      "quality": "",
+      "observations": "흡입측 스트레이너 모의 차압 상승 추세",
+      "product_grade": "기유",
+      "context_tags": [
+        "스트레이너차압상승",
+        "수위정상"
+      ],
+      "measurements": {
+        "suction_pressure_kpa": 62.0
+      },
+      "symptom": "현장 재발 신고: 펌프 토출압 저하 및 유량 감소 (표현 변형 예시)",
+      "lot_id": "MOCKLOT-009"
+    },
+    "true_cause_id": "LUB-PUMP-A",
+    "category": "LUB-PUMP",
+    "difficulty": "상"
+  },
+  {
+    "case_id": "E-LUB-010",
+    "input": {
+      "domain": "lubricants",
+      "equipment": "이송펌프 LT-501",
+      "configuration": "원심펌프 + 흡입 스트레이너",
+      "process": "제품 이송",
+      "alarm": "LUB-PRESS-05",
+      "conditions": "탱크 수위 급락 직후 재기동",
+      "quality": "",
+      "observations": "흡입측 공기 혼입 의심 소음과 압력 요동",
+      "product_grade": "기유",
+      "context_tags": [
+        "저수위",
+        "재기동직후"
+      ],
+      "measurements": {
+        "suction_pressure_kpa": 56.0
+      },
+      "symptom": "현장 재발 신고: 펌프 토출압 저하 및 유량 감소 (표현 변형 예시)",
+      "lot_id": "MOCKLOT-010"
+    },
+    "true_cause_id": "LUB-PUMP-B",
+    "category": "LUB-PUMP",
+    "difficulty": "보통"
+  },
+  {
+    "case_id": "E-LUB-011",
+    "input": {
+      "domain": "lubricants",
+      "equipment": "혼합·샘플링 설비 LB-601",
+      "configuration": "",
+      "process": "완제품 품질 확인",
+      "alarm": "LUB-COLOR-06",
+      "conditions": "원료 공급 배치 변경 후 첫 생산",
+      "quality": "색상 편차",
+      "observations": "원료 COA 색상 항목이 이전 배치와 다름",
+      "product_grade": "산업용 윤활유",
+      "context_tags": [
+        "원료배치변경",
+        "COA차이"
+      ],
+      "measurements": {
+        "turbidity_ntu": 18.0
+      },
+      "symptom": "현장 재발 신고: 제품 색상 및 탁도 이상 (표현 변형 예시)",
+      "lot_id": "MOCKLOT-011"
+    },
+    "true_cause_id": "LUB-COLOR-A",
+    "category": "LUB-COLOR",
+    "difficulty": "보통"
+  },
+  {
+    "case_id": "E-LUB-012",
+    "input": {
+      "domain": "lubricants",
+      "equipment": "혼합·샘플링 설비 LB-601",
+      "configuration": "",
+      "process": "완제품 품질 확인",
+      "alarm": "LUB-COLOR-06",
+      "conditions": "라인 전환 세정 작업 이후 생산",
+      "quality": "색상 편차",
+      "observations": "이전 제품 잔류 가능성을 시사하는 전환기 로그",
+      "product_grade": "산업용 윤활유",
+      "context_tags": [
+        "라인전환직후",
+        "전환기록"
+      ],
+      "measurements": {
+        "turbidity_ntu": 17.0
+      },
+      "symptom": "현장 재발 신고: 제품 색상 및 탁도 이상 (표현 변형 예시)",
+      "lot_id": "MOCKLOT-012"
+    },
+    "true_cause_id": "LUB-COLOR-B",
+    "category": "LUB-COLOR",
+    "difficulty": "상"
+  },
+  {
+    "case_id": "E-BAT-013",
+    "input": {
+      "domain": "battery",
+      "equipment": "전극 코터 BC-101",
+      "configuration": "",
+      "process": "슬러리 코팅",
+      "alarm": "BAT-COAT-01",
+      "conditions": "슬러리 공급 펌프 유량이 변동하는 구간",
+      "quality": "전극 두께 편차",
+      "observations": "슬롯다이 입구 공급압 요동",
+      "product_grade": "",
+      "context_tags": [
+        "공급압변동",
+        "유량요동"
+      ],
+      "measurements": {
+        "coating_thickness_um": 110.0
+      },
+      "symptom": "현장 재발 신고: 코팅 두께 편차 증가 (표현 변형 예시)",
+      "lot_id": "MOCKLOT-013"
+    },
+    "true_cause_id": "BAT-COAT-A",
+    "category": "BAT-COAT",
+    "difficulty": "보통"
+  },
+  {
+    "case_id": "E-BAT-014",
+    "input": {
+      "domain": "battery",
+      "equipment": "전극 코터 BC-101",
+      "configuration": "",
+      "process": "슬러리 코팅",
+      "alarm": "BAT-COAT-01",
+      "conditions": "슬러리 유량 안정, 웹 텐션 값 변동",
+      "quality": "전극 두께 편차",
+      "observations": "텐션 센서 추세와 도포 폭 편차 동시 관찰",
+      "product_grade": "",
+      "context_tags": [
+        "웹텐션변동",
+        "유량정상"
+      ],
+      "measurements": {
+        "coating_thickness_um": 109.0
+      },
+      "symptom": "현장 재발 신고: 코팅 두께 편차 증가 (표현 변형 예시)",
+      "lot_id": "MOCKLOT-014"
+    },
+    "true_cause_id": "BAT-COAT-B",
+    "category": "BAT-COAT",
+    "difficulty": "보통"
+  },
+  {
+    "case_id": "E-BAT-015",
+    "input": {
+      "domain": "battery",
+      "equipment": "전극 건조로 BD-201",
+      "configuration": "",
+      "process": "전극 건조",
+      "alarm": "BAT-DRY-02",
+      "conditions": "동일 라인 속도, 건조 구간별 온도 기록 편차",
+      "quality": "잔류 용매 증가",
+      "observations": "온도 프로파일의 구역 간 편차",
+      "product_grade": "",
+      "context_tags": [
+        "건조온도편차",
+        "속도정상"
+      ],
+      "measurements": {
+        "residual_solvent_ppm": 720.0
+      },
+      "symptom": "현장 재발 신고: 전극 잔류 용매 검사값 상승 (표현 변형 예시)",
+      "lot_id": "MOCKLOT-015"
+    },
+    "true_cause_id": "BAT-DRY-A",
+    "category": "BAT-DRY",
+    "difficulty": "상"
+  },
+  {
+    "case_id": "E-BAT-016",
+    "input": {
+      "domain": "battery",
+      "equipment": "전극 건조로 BD-201",
+      "configuration": "",
+      "process": "전극 건조",
+      "alarm": "BAT-DRY-02",
+      "conditions": "온도 프로파일 유지, 라인 처리 속도 증가",
+      "quality": "잔류 용매 증가",
+      "observations": "라인 속도 상승 이후 잔류 용매 증가",
+      "product_grade": "",
+      "context_tags": [
+        "라인속도증가",
+        "온도정상"
+      ],
+      "measurements": {
+        "residual_solvent_ppm": 710.0
+      },
+      "symptom": "현장 재발 신고: 전극 잔류 용매 검사값 상승 (표현 변형 예시)",
+      "lot_id": "MOCKLOT-016"
+    },
+    "true_cause_id": "BAT-DRY-B",
+    "category": "BAT-DRY",
+    "difficulty": "보통"
+  },
+  {
+    "case_id": "E-BAT-017",
+    "input": {
+      "domain": "battery",
+      "equipment": "전극 압연기 BR-301",
+      "configuration": "",
+      "process": "캘린더링·압연",
+      "alarm": "BAT-CAL-03",
+      "conditions": "롤 갭 계측 추세 불안정",
+      "quality": "두께 편차",
+      "observations": "갭 센서 값 변동과 두께 맵 패턴 일치",
+      "product_grade": "",
+      "context_tags": [
+        "롤갭변동",
+        "원단두께정상"
+      ],
+      "measurements": {
+        "calender_thickness_um": 83.0
+      },
+      "symptom": "현장 재발 신고: 압연 전극 두께 편차 (표현 변형 예시)",
+      "lot_id": "MOCKLOT-017"
+    },
+    "true_cause_id": "BAT-CAL-A",
+    "category": "BAT-CAL",
+    "difficulty": "보통"
+  },
+  {
+    "case_id": "E-BAT-018",
+    "input": {
+      "domain": "battery",
+      "equipment": "전극 압연기 BR-301",
+      "configuration": "",
+      "process": "캘린더링·압연",
+      "alarm": "BAT-CAL-03",
+      "conditions": "롤 갭 안정, 압연 전 유입 전극 두께 편차",
+      "quality": "두께 편차",
+      "observations": "상류 코팅 두께 맵에서 동일 위치 이상",
+      "product_grade": "",
+      "context_tags": [
+        "유입두께불균일",
+        "롤갭정상"
+      ],
+      "measurements": {
+        "calender_thickness_um": 82.0
+      },
+      "symptom": "현장 재발 신고: 압연 전극 두께 편차 (표현 변형 예시)",
+      "lot_id": "MOCKLOT-018"
+    },
+    "true_cause_id": "BAT-CAL-B",
+    "category": "BAT-CAL",
+    "difficulty": "상"
+  },
+  {
+    "case_id": "E-BAT-019",
+    "input": {
+      "domain": "battery",
+      "equipment": "셀 탭 용접기 BW-401",
+      "configuration": "",
+      "process": "탭 용접",
+      "alarm": "BAT-WELD-04",
+      "conditions": "비전 검사에서 탭 위치 편차 감지",
+      "quality": "접합 저항 편차",
+      "observations": "용접 위치 정렬 알람과 저항 편차 시간 일치",
+      "product_grade": "",
+      "context_tags": [
+        "비전정렬오류",
+        "표면검사정상"
+      ],
+      "measurements": {
+        "weld_resistance_mohm": 1.8
+      },
+      "symptom": "현장 재발 신고: 탭 접합 품질 및 저항 편차 (표현 변형 예시)",
+      "lot_id": "MOCKLOT-019"
+    },
+    "true_cause_id": "BAT-WELD-A",
+    "category": "BAT-WELD",
+    "difficulty": "보통"
+  },
+  {
+    "case_id": "E-BAT-020",
+    "input": {
+      "domain": "battery",
+      "equipment": "셀 탭 용접기 BW-401",
+      "configuration": "",
+      "process": "탭 용접",
+      "alarm": "BAT-WELD-04",
+      "conditions": "위치 정렬 정상, 투입 자재 표면 검사 불량",
+      "quality": "접합 저항 편차",
+      "observations": "표면 오염 표시 배치에서 용접 품질 편차",
+      "product_grade": "",
+      "context_tags": [
+        "표면오염의심",
+        "정렬정상"
+      ],
+      "measurements": {
+        "weld_resistance_mohm": 1.7
+      },
+      "symptom": "현장 재발 신고: 탭 접합 품질 및 저항 편차 (표현 변형 예시)",
+      "lot_id": "MOCKLOT-020"
+    },
+    "true_cause_id": "BAT-WELD-B",
+    "category": "BAT-WELD",
+    "difficulty": "보통"
+  },
+  {
+    "case_id": "E-BAT-021",
+    "input": {
+      "domain": "battery",
+      "equipment": "셀 화성 설비 BF-501",
+      "configuration": "",
+      "process": "화성 검사",
+      "alarm": "BAT-FORM-05",
+      "conditions": "셀 검사 전압 변동과 접점 이상 동시 발생",
+      "quality": "전압 편차",
+      "observations": "채널 접촉저항 경향이 일부 채널에서 상승",
+      "product_grade": "",
+      "context_tags": [
+        "채널접촉저항상승",
+        "특정채널집중"
+      ],
+      "measurements": {
+        "channel_voltage_v": 3.55
+      },
+      "symptom": "현장 재발 신고: 화성 충방전 전압 편차 및 접촉 불량 알람 (표현 변형 예시)",
+      "lot_id": "MOCKLOT-021"
+    },
+    "true_cause_id": "BAT-FORM-A",
+    "category": "BAT-FORM",
+    "difficulty": "상"
+  },
+  {
+    "case_id": "E-BAT-022",
+    "input": {
+      "domain": "battery",
+      "equipment": "셀 화성 설비 BF-501",
+      "configuration": "",
+      "process": "화성 검사",
+      "alarm": "BAT-FORM-05",
+      "conditions": "검사 채널 여러 개에 걸쳐 동일 제품 LOT 이상",
+      "quality": "전압 편차",
+      "observations": "입고/공정 이력으로 특정 셀 LOT의 내저항 상승",
+      "product_grade": "",
+      "context_tags": [
+        "특정LOT집중",
+        "다중채널"
+      ],
+      "measurements": {
+        "channel_voltage_v": 3.54
+      },
+      "symptom": "현장 재발 신고: 화성 충방전 전압 편차 및 접촉 불량 알람 (표현 변형 예시)",
+      "lot_id": "MOCKLOT-022"
+    },
+    "true_cause_id": "BAT-FORM-B",
+    "category": "BAT-FORM",
+    "difficulty": "보통"
+  },
+  {
+    "case_id": "E-BAT-023",
+    "input": {
+      "domain": "battery",
+      "equipment": "건조실 공조 DR-601",
+      "configuration": "",
+      "process": "건조실 환경 관리",
+      "alarm": "BAT-ROOM-06",
+      "conditions": "출입 기록 안정, 제습기 성능 지표 저하",
+      "quality": "환경 노점 이탈",
+      "observations": "모의 제습기 알람 및 토출 공기 지표 이상",
+      "product_grade": "",
+      "context_tags": [
+        "제습성능저하",
+        "출입정상"
+      ],
+      "measurements": {
+        "dew_point_c": -32.0
+      },
+      "symptom": "현장 재발 신고: 건조실 노점 상승 알람 (표현 변형 예시)",
+      "lot_id": "MOCKLOT-023"
+    },
+    "true_cause_id": "BAT-ROOM-A",
+    "category": "BAT-ROOM",
+    "difficulty": "보통"
+  },
+  {
+    "case_id": "E-BAT-024",
+    "input": {
+      "domain": "battery",
+      "equipment": "건조실 공조 DR-601",
+      "configuration": "",
+      "process": "건조실 환경 관리",
+      "alarm": "BAT-ROOM-06",
+      "conditions": "제습 성능 안정, 출입문 개방 빈도 증가",
+      "quality": "환경 노점 이탈",
+      "observations": "노점 이상 시점과 출입문 개방 로그 시간 일치",
+      "product_grade": "",
+      "context_tags": [
+        "출입문개방증가",
+        "제습성능정상"
+      ],
+      "measurements": {
+        "dew_point_c": -31.0
+      },
+      "symptom": "현장 재발 신고: 건조실 노점 상승 알람 (표현 변형 예시)",
+      "lot_id": "MOCKLOT-024"
+    },
+    "true_cause_id": "BAT-ROOM-B",
+    "category": "BAT-ROOM",
+    "difficulty": "상"
+  }
+]

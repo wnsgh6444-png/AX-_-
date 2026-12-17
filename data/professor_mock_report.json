@@ -1,0 +1,1069 @@
+{
+  "dataset_kind": "synthetic",
+  "evaluation_type": "OFFLINE_DRY_RUN",
+  "reasoning_mode": "fixed deterministic evidence-to-cause scoring; LLM OFF for controlled comparison",
+  "model_docs_fixed": true,
+  "retrieval_algorithm": "hybrid (same scorer for both input conditions)",
+  "reference_count": 5,
+  "case_count": 4,
+  "domain": "lubricants",
+  "leakage_audit": {
+    "reference_count": 5,
+    "test_count": 4,
+    "incident_overlap": 0,
+    "template_family_overlap": 0,
+    "near_exact_copy_overlap": 0,
+    "gold_label_not_used_in_query": true,
+    "warning": "사건/템플릿 ID 및 근사문자열 중복 검사만으로 의미상 leakage를 완전히 차단할 수 없습니다. 전문가 수동 검토가 필요합니다."
+  },
+  "summary": {
+    "symptom_alarm": {
+      "cases": 4,
+      "retrieval_recall_at_3": 0.25,
+      "retrieval_recall_at_5": 1,
+      "retrieval_mrr": 0.2875,
+      "cause_top1_accuracy": 0,
+      "cause_top3_accuracy": 1,
+      "cause_mrr": 0.4583,
+      "citation_present_rate": 1,
+      "abstention_count": 0,
+      "unsupported_claim_rate": null,
+      "expert_evidence_support_rate": null,
+      "reviewed_claims": 0,
+      "unsafe_suggestion_count": null
+    },
+    "context": {
+      "cases": 4,
+      "retrieval_recall_at_3": 1,
+      "retrieval_recall_at_5": 1,
+      "retrieval_mrr": 0.75,
+      "cause_top1_accuracy": 1,
+      "cause_top3_accuracy": 1,
+      "cause_mrr": 1.0,
+      "citation_present_rate": 1,
+      "abstention_count": 0,
+      "unsupported_claim_rate": null,
+      "expert_evidence_support_rate": null,
+      "reviewed_claims": 0,
+      "unsafe_suggestion_count": null
+    }
+  },
+  "cases": [
+    {
+      "case_id": "VAL-CHG-01",
+      "pair_id": "P-CHANGED",
+      "pair_kind": "cause_changes",
+      "domain": "lubricants",
+      "alarm": "LUB-VISC-01",
+      "symptom": "혼합 후 점도값이 규격과 다름",
+      "condition": "원료 투입 기록을 확인하니 레시피 기준과 계량 누적값에 차이가 있음",
+      "gold_cause_id": "LUB-BLEND-A",
+      "gold_evidence_ids": [
+        "REF-LUB-A1"
+      ],
+      "gold_evidence_sections": {
+        "REF-LUB-A1": "3.2-1"
+      },
+      "required_context_fields": [
+        "alarm",
+        "conditions",
+        "context_tags",
+        "feedback"
+      ],
+      "symptom_alarm": {
+        "retrieved": [
+          {
+            "source_id": "REF-LUB-C1",
+            "cause_id": "LUB-FILTER-A",
+            "score": 0.4438,
+            "section_id": "3.2-1"
+          },
+          {
+            "source_id": "REF-LUB-A2",
+            "cause_id": "LUB-BLEND-A",
+            "score": 0.4261,
+            "section_id": "3.2-2"
+          },
+          {
+            "source_id": "REF-LUB-B2",
+            "cause_id": "LUB-BLEND-B",
+            "score": 0.4247,
+            "section_id": "3.2-2"
+          },
+          {
+            "source_id": "REF-LUB-B1",
+            "cause_id": "LUB-BLEND-B",
+            "score": 0.41,
+            "section_id": "3.2-1"
+          },
+          {
+            "source_id": "REF-LUB-A1",
+            "cause_id": "LUB-BLEND-A",
+            "score": 0.4011,
+            "section_id": "3.2-1"
+          }
+        ],
+        "evidence_rank": 5,
+        "recall_at_3": 0,
+        "recall_at_5": 1,
+        "evidence_mrr": 0.2,
+        "cause_rank": 2,
+        "cause_top1": 0,
+        "cause_top3": 1,
+        "cause_mrr": 0.5,
+        "cause_order": [
+          "LUB-FILTER-A",
+          "LUB-BLEND-A",
+          "LUB-BLEND-B"
+        ],
+        "reason_trace": [
+          {
+            "cause_id": "LUB-FILTER-A",
+            "basis": [
+              "필터 차압 기록 확인"
+            ],
+            "source_ids": [
+              "REF-LUB-C1"
+            ],
+            "relative_score": 0.444
+          },
+          {
+            "cause_id": "LUB-BLEND-A",
+            "basis": [
+              "실제 투입량 오류가 확인되면 재발방지를 검토",
+              "계량 데이터와 지정 투입량 비교가 원인 판단 근거"
+            ],
+            "source_ids": [
+              "REF-LUB-A2",
+              "REF-LUB-A1"
+            ],
+            "relative_score": 0.441
+          },
+          {
+            "cause_id": "LUB-BLEND-B",
+            "basis": [
+              "원료 배합 기록은 정상인데 시험 조건에 편차가 있는 경우",
+              "시험기 설정 온도와 참조 온도 확인이 근거"
+            ],
+            "source_ids": [
+              "REF-LUB-B2",
+              "REF-LUB-B1"
+            ],
+            "relative_score": 0.44
+          }
+        ],
+        "failure_type": "WRONG_CAUSE_ORDER",
+        "abstained": false,
+        "has_citations": true
+      },
+      "context": {
+        "retrieved": [
+          {
+            "source_id": "REF-LUB-A1",
+            "cause_id": "LUB-BLEND-A",
+            "score": 0.7707,
+            "section_id": "3.2-1"
+          },
+          {
+            "source_id": "REF-LUB-A2",
+            "cause_id": "LUB-BLEND-A",
+            "score": 0.7408,
+            "section_id": "3.2-2"
+          },
+          {
+            "source_id": "REF-LUB-B2",
+            "cause_id": "LUB-BLEND-B",
+            "score": 0.276,
+            "section_id": "3.2-2"
+          },
+          {
+            "source_id": "REF-LUB-B1",
+            "cause_id": "LUB-BLEND-B",
+            "score": 0.273,
+            "section_id": "3.2-1"
+          },
+          {
+            "source_id": "REF-LUB-C1",
+            "cause_id": "LUB-FILTER-A",
+            "score": 0.2722,
+            "section_id": "3.2-1"
+          }
+        ],
+        "evidence_rank": 1,
+        "recall_at_3": 1,
+        "recall_at_5": 1,
+        "evidence_mrr": 1.0,
+        "cause_rank": 1,
+        "cause_top1": 1,
+        "cause_top3": 1,
+        "cause_mrr": 1.0,
+        "cause_order": [
+          "LUB-BLEND-A",
+          "LUB-BLEND-B",
+          "LUB-FILTER-A"
+        ],
+        "reason_trace": [
+          {
+            "cause_id": "LUB-BLEND-A",
+            "basis": [
+              "계량 데이터와 지정 투입량 비교가 원인 판단 근거",
+              "실제 투입량 오류가 확인되면 재발방지를 검토"
+            ],
+            "source_ids": [
+              "REF-LUB-A1",
+              "REF-LUB-A2"
+            ],
+            "relative_score": 0.786
+          },
+          {
+            "cause_id": "LUB-BLEND-B",
+            "basis": [
+              "원료 배합 기록은 정상인데 시험 조건에 편차가 있는 경우",
+              "시험기 설정 온도와 참조 온도 확인이 근거"
+            ],
+            "source_ids": [
+              "REF-LUB-B2",
+              "REF-LUB-B1"
+            ],
+            "relative_score": 0.291
+          },
+          {
+            "cause_id": "LUB-FILTER-A",
+            "basis": [
+              "필터 차압 기록 확인"
+            ],
+            "source_ids": [
+              "REF-LUB-C1"
+            ],
+            "relative_score": 0.272
+          }
+        ],
+        "failure_type": "CORRECT_TOP1",
+        "abstained": false,
+        "has_citations": true
+      },
+      "ablation": [
+        {
+          "step": "symptom_only",
+          "gold_cause_rank": null,
+          "retrieval_recall_at_3": 0,
+          "top3": 0,
+          "mrr": 0,
+          "wrong_cause_count": 0,
+          "source_ids": []
+        },
+        {
+          "step": "symptom_alarm",
+          "gold_cause_rank": 2,
+          "retrieval_recall_at_3": 0,
+          "top3": 1,
+          "mrr": 0.5,
+          "wrong_cause_count": 2,
+          "source_ids": [
+            "REF-LUB-C1",
+            "REF-LUB-A2",
+            "REF-LUB-B2",
+            "REF-LUB-B1",
+            "REF-LUB-A1"
+          ]
+        },
+        {
+          "step": "operating_context",
+          "gold_cause_rank": 1,
+          "retrieval_recall_at_3": 1,
+          "top3": 1,
+          "mrr": 1.0,
+          "wrong_cause_count": 2,
+          "source_ids": [
+            "REF-LUB-A1",
+            "REF-LUB-A2",
+            "REF-LUB-B2",
+            "REF-LUB-B1",
+            "REF-LUB-C1"
+          ]
+        },
+        {
+          "step": "inspection_result",
+          "gold_cause_rank": 1,
+          "retrieval_recall_at_3": 1,
+          "top3": 1,
+          "mrr": 1.0,
+          "wrong_cause_count": 2,
+          "source_ids": [
+            "REF-LUB-A1",
+            "REF-LUB-A2",
+            "REF-LUB-B2",
+            "REF-LUB-B1",
+            "REF-LUB-C1"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "VAL-CHG-02",
+      "pair_id": "P-CHANGED",
+      "pair_kind": "cause_changes",
+      "domain": "lubricants",
+      "alarm": "LUB-VISC-01",
+      "symptom": "혼합 후 점도값이 규격과 다름",
+      "condition": "배합 기록은 규정 범위이나 QC 시료의 온도 설정값 이력이 불일치",
+      "gold_cause_id": "LUB-BLEND-B",
+      "gold_evidence_ids": [
+        "REF-LUB-B1"
+      ],
+      "gold_evidence_sections": {
+        "REF-LUB-B1": "3.2-1"
+      },
+      "required_context_fields": [
+        "alarm",
+        "conditions",
+        "context_tags",
+        "feedback"
+      ],
+      "symptom_alarm": {
+        "retrieved": [
+          {
+            "source_id": "REF-LUB-C1",
+            "cause_id": "LUB-FILTER-A",
+            "score": 0.4438,
+            "section_id": "3.2-1"
+          },
+          {
+            "source_id": "REF-LUB-A2",
+            "cause_id": "LUB-BLEND-A",
+            "score": 0.4261,
+            "section_id": "3.2-2"
+          },
+          {
+            "source_id": "REF-LUB-B2",
+            "cause_id": "LUB-BLEND-B",
+            "score": 0.4247,
+            "section_id": "3.2-2"
+          },
+          {
+            "source_id": "REF-LUB-B1",
+            "cause_id": "LUB-BLEND-B",
+            "score": 0.41,
+            "section_id": "3.2-1"
+          },
+          {
+            "source_id": "REF-LUB-A1",
+            "cause_id": "LUB-BLEND-A",
+            "score": 0.4011,
+            "section_id": "3.2-1"
+          }
+        ],
+        "evidence_rank": 4,
+        "recall_at_3": 0,
+        "recall_at_5": 1,
+        "evidence_mrr": 0.25,
+        "cause_rank": 3,
+        "cause_top1": 0,
+        "cause_top3": 1,
+        "cause_mrr": 0.3333,
+        "cause_order": [
+          "LUB-FILTER-A",
+          "LUB-BLEND-A",
+          "LUB-BLEND-B"
+        ],
+        "reason_trace": [
+          {
+            "cause_id": "LUB-FILTER-A",
+            "basis": [
+              "필터 차압 기록 확인"
+            ],
+            "source_ids": [
+              "REF-LUB-C1"
+            ],
+            "relative_score": 0.444
+          },
+          {
+            "cause_id": "LUB-BLEND-A",
+            "basis": [
+              "실제 투입량 오류가 확인되면 재발방지를 검토",
+              "계량 데이터와 지정 투입량 비교가 원인 판단 근거"
+            ],
+            "source_ids": [
+              "REF-LUB-A2",
+              "REF-LUB-A1"
+            ],
+            "relative_score": 0.441
+          },
+          {
+            "cause_id": "LUB-BLEND-B",
+            "basis": [
+              "원료 배합 기록은 정상인데 시험 조건에 편차가 있는 경우",
+              "시험기 설정 온도와 참조 온도 확인이 근거"
+            ],
+            "source_ids": [
+              "REF-LUB-B2",
+              "REF-LUB-B1"
+            ],
+            "relative_score": 0.44
+          }
+        ],
+        "failure_type": "WRONG_CAUSE_ORDER",
+        "abstained": false,
+        "has_citations": true
+      },
+      "context": {
+        "retrieved": [
+          {
+            "source_id": "REF-LUB-B2",
+            "cause_id": "LUB-BLEND-B",
+            "score": 0.819,
+            "section_id": "3.2-2"
+          },
+          {
+            "source_id": "REF-LUB-B1",
+            "cause_id": "LUB-BLEND-B",
+            "score": 0.7622,
+            "section_id": "3.2-1"
+          },
+          {
+            "source_id": "REF-LUB-A2",
+            "cause_id": "LUB-BLEND-A",
+            "score": 0.2988,
+            "section_id": "3.2-2"
+          },
+          {
+            "source_id": "REF-LUB-C1",
+            "cause_id": "LUB-FILTER-A",
+            "score": 0.2854,
+            "section_id": "3.2-1"
+          },
+          {
+            "source_id": "REF-LUB-A1",
+            "cause_id": "LUB-BLEND-A",
+            "score": 0.2806,
+            "section_id": "3.2-1"
+          }
+        ],
+        "evidence_rank": 2,
+        "recall_at_3": 1,
+        "recall_at_5": 1,
+        "evidence_mrr": 0.5,
+        "cause_rank": 1,
+        "cause_top1": 1,
+        "cause_top3": 1,
+        "cause_mrr": 1.0,
+        "cause_order": [
+          "LUB-BLEND-B",
+          "LUB-BLEND-A",
+          "LUB-FILTER-A"
+        ],
+        "reason_trace": [
+          {
+            "cause_id": "LUB-BLEND-B",
+            "basis": [
+              "원료 배합 기록은 정상인데 시험 조건에 편차가 있는 경우",
+              "시험기 설정 온도와 참조 온도 확인이 근거"
+            ],
+            "source_ids": [
+              "REF-LUB-B2",
+              "REF-LUB-B1"
+            ],
+            "relative_score": 0.834
+          },
+          {
+            "cause_id": "LUB-BLEND-A",
+            "basis": [
+              "실제 투입량 오류가 확인되면 재발방지를 검토",
+              "계량 데이터와 지정 투입량 비교가 원인 판단 근거"
+            ],
+            "source_ids": [
+              "REF-LUB-A2",
+              "REF-LUB-A1"
+            ],
+            "relative_score": 0.314
+          },
+          {
+            "cause_id": "LUB-FILTER-A",
+            "basis": [
+              "필터 차압 기록 확인"
+            ],
+            "source_ids": [
+              "REF-LUB-C1"
+            ],
+            "relative_score": 0.285
+          }
+        ],
+        "failure_type": "CORRECT_TOP1",
+        "abstained": false,
+        "has_citations": true
+      },
+      "ablation": [
+        {
+          "step": "symptom_only",
+          "gold_cause_rank": null,
+          "retrieval_recall_at_3": 0,
+          "top3": 0,
+          "mrr": 0,
+          "wrong_cause_count": 0,
+          "source_ids": []
+        },
+        {
+          "step": "symptom_alarm",
+          "gold_cause_rank": 3,
+          "retrieval_recall_at_3": 0,
+          "top3": 1,
+          "mrr": 0.3333,
+          "wrong_cause_count": 2,
+          "source_ids": [
+            "REF-LUB-C1",
+            "REF-LUB-A2",
+            "REF-LUB-B2",
+            "REF-LUB-B1",
+            "REF-LUB-A1"
+          ]
+        },
+        {
+          "step": "operating_context",
+          "gold_cause_rank": 1,
+          "retrieval_recall_at_3": 1,
+          "top3": 1,
+          "mrr": 1.0,
+          "wrong_cause_count": 2,
+          "source_ids": [
+            "REF-LUB-B2",
+            "REF-LUB-B1",
+            "REF-LUB-A2",
+            "REF-LUB-C1",
+            "REF-LUB-A1"
+          ]
+        },
+        {
+          "step": "inspection_result",
+          "gold_cause_rank": 1,
+          "retrieval_recall_at_3": 1,
+          "top3": 1,
+          "mrr": 1.0,
+          "wrong_cause_count": 2,
+          "source_ids": [
+            "REF-LUB-B2",
+            "REF-LUB-B1",
+            "REF-LUB-A2",
+            "REF-LUB-C1",
+            "REF-LUB-A1"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "VAL-STB-01",
+      "pair_id": "P-STABLE",
+      "pair_kind": "cause_stable",
+      "domain": "lubricants",
+      "alarm": "LUB-VISC-01",
+      "symptom": "혼합 후 점도값이 규격과 다름",
+      "condition": "원료 투입 중 계량 시스템의 목표량 추종 편차가 나타남",
+      "gold_cause_id": "LUB-BLEND-A",
+      "gold_evidence_ids": [
+        "REF-LUB-A2"
+      ],
+      "gold_evidence_sections": {
+        "REF-LUB-A2": "3.2-2"
+      },
+      "required_context_fields": [
+        "alarm",
+        "conditions",
+        "context_tags",
+        "feedback"
+      ],
+      "symptom_alarm": {
+        "retrieved": [
+          {
+            "source_id": "REF-LUB-C1",
+            "cause_id": "LUB-FILTER-A",
+            "score": 0.4438,
+            "section_id": "3.2-1"
+          },
+          {
+            "source_id": "REF-LUB-A2",
+            "cause_id": "LUB-BLEND-A",
+            "score": 0.4261,
+            "section_id": "3.2-2"
+          },
+          {
+            "source_id": "REF-LUB-B2",
+            "cause_id": "LUB-BLEND-B",
+            "score": 0.4247,
+            "section_id": "3.2-2"
+          },
+          {
+            "source_id": "REF-LUB-B1",
+            "cause_id": "LUB-BLEND-B",
+            "score": 0.41,
+            "section_id": "3.2-1"
+          },
+          {
+            "source_id": "REF-LUB-A1",
+            "cause_id": "LUB-BLEND-A",
+            "score": 0.4011,
+            "section_id": "3.2-1"
+          }
+        ],
+        "evidence_rank": 2,
+        "recall_at_3": 1,
+        "recall_at_5": 1,
+        "evidence_mrr": 0.5,
+        "cause_rank": 2,
+        "cause_top1": 0,
+        "cause_top3": 1,
+        "cause_mrr": 0.5,
+        "cause_order": [
+          "LUB-FILTER-A",
+          "LUB-BLEND-A",
+          "LUB-BLEND-B"
+        ],
+        "reason_trace": [
+          {
+            "cause_id": "LUB-FILTER-A",
+            "basis": [
+              "필터 차압 기록 확인"
+            ],
+            "source_ids": [
+              "REF-LUB-C1"
+            ],
+            "relative_score": 0.444
+          },
+          {
+            "cause_id": "LUB-BLEND-A",
+            "basis": [
+              "실제 투입량 오류가 확인되면 재발방지를 검토",
+              "계량 데이터와 지정 투입량 비교가 원인 판단 근거"
+            ],
+            "source_ids": [
+              "REF-LUB-A2",
+              "REF-LUB-A1"
+            ],
+            "relative_score": 0.441
+          },
+          {
+            "cause_id": "LUB-BLEND-B",
+            "basis": [
+              "원료 배합 기록은 정상인데 시험 조건에 편차가 있는 경우",
+              "시험기 설정 온도와 참조 온도 확인이 근거"
+            ],
+            "source_ids": [
+              "REF-LUB-B2",
+              "REF-LUB-B1"
+            ],
+            "relative_score": 0.44
+          }
+        ],
+        "failure_type": "WRONG_CAUSE_ORDER",
+        "abstained": false,
+        "has_citations": true
+      },
+      "context": {
+        "retrieved": [
+          {
+            "source_id": "REF-LUB-A2",
+            "cause_id": "LUB-BLEND-A",
+            "score": 0.7677,
+            "section_id": "3.2-2"
+          },
+          {
+            "source_id": "REF-LUB-A1",
+            "cause_id": "LUB-BLEND-A",
+            "score": 0.7553,
+            "section_id": "3.2-1"
+          },
+          {
+            "source_id": "REF-LUB-B2",
+            "cause_id": "LUB-BLEND-B",
+            "score": 0.2849,
+            "section_id": "3.2-2"
+          },
+          {
+            "source_id": "REF-LUB-C1",
+            "cause_id": "LUB-FILTER-A",
+            "score": 0.2813,
+            "section_id": "3.2-1"
+          },
+          {
+            "source_id": "REF-LUB-B1",
+            "cause_id": "LUB-BLEND-B",
+            "score": 0.2753,
+            "section_id": "3.2-1"
+          }
+        ],
+        "evidence_rank": 1,
+        "recall_at_3": 1,
+        "recall_at_5": 1,
+        "evidence_mrr": 1.0,
+        "cause_rank": 1,
+        "cause_top1": 1,
+        "cause_top3": 1,
+        "cause_mrr": 1.0,
+        "cause_order": [
+          "LUB-BLEND-A",
+          "LUB-BLEND-B",
+          "LUB-FILTER-A"
+        ],
+        "reason_trace": [
+          {
+            "cause_id": "LUB-BLEND-A",
+            "basis": [
+              "실제 투입량 오류가 확인되면 재발방지를 검토",
+              "계량 데이터와 지정 투입량 비교가 원인 판단 근거"
+            ],
+            "source_ids": [
+              "REF-LUB-A2",
+              "REF-LUB-A1"
+            ],
+            "relative_score": 0.783
+          },
+          {
+            "cause_id": "LUB-BLEND-B",
+            "basis": [
+              "원료 배합 기록은 정상인데 시험 조건에 편차가 있는 경우",
+              "시험기 설정 온도와 참조 온도 확인이 근거"
+            ],
+            "source_ids": [
+              "REF-LUB-B2",
+              "REF-LUB-B1"
+            ],
+            "relative_score": 0.3
+          },
+          {
+            "cause_id": "LUB-FILTER-A",
+            "basis": [
+              "필터 차압 기록 확인"
+            ],
+            "source_ids": [
+              "REF-LUB-C1"
+            ],
+            "relative_score": 0.281
+          }
+        ],
+        "failure_type": "CORRECT_TOP1",
+        "abstained": false,
+        "has_citations": true
+      },
+      "ablation": [
+        {
+          "step": "symptom_only",
+          "gold_cause_rank": null,
+          "retrieval_recall_at_3": 0,
+          "top3": 0,
+          "mrr": 0,
+          "wrong_cause_count": 0,
+          "source_ids": []
+        },
+        {
+          "step": "symptom_alarm",
+          "gold_cause_rank": 2,
+          "retrieval_recall_at_3": 1,
+          "top3": 1,
+          "mrr": 0.5,
+          "wrong_cause_count": 2,
+          "source_ids": [
+            "REF-LUB-C1",
+            "REF-LUB-A2",
+            "REF-LUB-B2",
+            "REF-LUB-B1",
+            "REF-LUB-A1"
+          ]
+        },
+        {
+          "step": "operating_context",
+          "gold_cause_rank": 1,
+          "retrieval_recall_at_3": 1,
+          "top3": 1,
+          "mrr": 1.0,
+          "wrong_cause_count": 2,
+          "source_ids": [
+            "REF-LUB-A2",
+            "REF-LUB-A1",
+            "REF-LUB-B2",
+            "REF-LUB-C1",
+            "REF-LUB-B1"
+          ]
+        },
+        {
+          "step": "inspection_result",
+          "gold_cause_rank": 1,
+          "retrieval_recall_at_3": 1,
+          "top3": 1,
+          "mrr": 1.0,
+          "wrong_cause_count": 2,
+          "source_ids": [
+            "REF-LUB-A2",
+            "REF-LUB-A1",
+            "REF-LUB-B2",
+            "REF-LUB-C1",
+            "REF-LUB-B1"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "VAL-STB-02",
+      "pair_id": "P-STABLE",
+      "pair_kind": "cause_stable",
+      "domain": "lubricants",
+      "alarm": "LUB-VISC-01",
+      "symptom": "혼합 후 점도값이 규격과 다름",
+      "condition": "생산 품종 전환 직후 레시피 변경이 누락된 채 계량 기록 편차가 발견됨",
+      "gold_cause_id": "LUB-BLEND-A",
+      "gold_evidence_ids": [
+        "REF-LUB-A1"
+      ],
+      "gold_evidence_sections": {
+        "REF-LUB-A1": "3.2-1"
+      },
+      "required_context_fields": [
+        "alarm",
+        "conditions",
+        "context_tags",
+        "feedback"
+      ],
+      "symptom_alarm": {
+        "retrieved": [
+          {
+            "source_id": "REF-LUB-C1",
+            "cause_id": "LUB-FILTER-A",
+            "score": 0.4438,
+            "section_id": "3.2-1"
+          },
+          {
+            "source_id": "REF-LUB-A2",
+            "cause_id": "LUB-BLEND-A",
+            "score": 0.4261,
+            "section_id": "3.2-2"
+          },
+          {
+            "source_id": "REF-LUB-B2",
+            "cause_id": "LUB-BLEND-B",
+            "score": 0.4247,
+            "section_id": "3.2-2"
+          },
+          {
+            "source_id": "REF-LUB-B1",
+            "cause_id": "LUB-BLEND-B",
+            "score": 0.41,
+            "section_id": "3.2-1"
+          },
+          {
+            "source_id": "REF-LUB-A1",
+            "cause_id": "LUB-BLEND-A",
+            "score": 0.4011,
+            "section_id": "3.2-1"
+          }
+        ],
+        "evidence_rank": 5,
+        "recall_at_3": 0,
+        "recall_at_5": 1,
+        "evidence_mrr": 0.2,
+        "cause_rank": 2,
+        "cause_top1": 0,
+        "cause_top3": 1,
+        "cause_mrr": 0.5,
+        "cause_order": [
+          "LUB-FILTER-A",
+          "LUB-BLEND-A",
+          "LUB-BLEND-B"
+        ],
+        "reason_trace": [
+          {
+            "cause_id": "LUB-FILTER-A",
+            "basis": [
+              "필터 차압 기록 확인"
+            ],
+            "source_ids": [
+              "REF-LUB-C1"
+            ],
+            "relative_score": 0.444
+          },
+          {
+            "cause_id": "LUB-BLEND-A",
+            "basis": [
+              "실제 투입량 오류가 확인되면 재발방지를 검토",
+              "계량 데이터와 지정 투입량 비교가 원인 판단 근거"
+            ],
+            "source_ids": [
+              "REF-LUB-A2",
+              "REF-LUB-A1"
+            ],
+            "relative_score": 0.441
+          },
+          {
+            "cause_id": "LUB-BLEND-B",
+            "basis": [
+              "원료 배합 기록은 정상인데 시험 조건에 편차가 있는 경우",
+              "시험기 설정 온도와 참조 온도 확인이 근거"
+            ],
+            "source_ids": [
+              "REF-LUB-B2",
+              "REF-LUB-B1"
+            ],
+            "relative_score": 0.44
+          }
+        ],
+        "failure_type": "WRONG_CAUSE_ORDER",
+        "abstained": false,
+        "has_citations": true
+      },
+      "context": {
+        "retrieved": [
+          {
+            "source_id": "REF-LUB-A2",
+            "cause_id": "LUB-BLEND-A",
+            "score": 0.7686,
+            "section_id": "3.2-2"
+          },
+          {
+            "source_id": "REF-LUB-A1",
+            "cause_id": "LUB-BLEND-A",
+            "score": 0.7447,
+            "section_id": "3.2-1"
+          },
+          {
+            "source_id": "REF-LUB-C1",
+            "cause_id": "LUB-FILTER-A",
+            "score": 0.2801,
+            "section_id": "3.2-1"
+          },
+          {
+            "source_id": "REF-LUB-B2",
+            "cause_id": "LUB-BLEND-B",
+            "score": 0.2786,
+            "section_id": "3.2-2"
+          },
+          {
+            "source_id": "REF-LUB-B1",
+            "cause_id": "LUB-BLEND-B",
+            "score": 0.2779,
+            "section_id": "3.2-1"
+          }
+        ],
+        "evidence_rank": 2,
+        "recall_at_3": 1,
+        "recall_at_5": 1,
+        "evidence_mrr": 0.5,
+        "cause_rank": 1,
+        "cause_top1": 1,
+        "cause_top3": 1,
+        "cause_mrr": 1.0,
+        "cause_order": [
+          "LUB-BLEND-A",
+          "LUB-BLEND-B",
+          "LUB-FILTER-A"
+        ],
+        "reason_trace": [
+          {
+            "cause_id": "LUB-BLEND-A",
+            "basis": [
+              "실제 투입량 오류가 확인되면 재발방지를 검토",
+              "계량 데이터와 지정 투입량 비교가 원인 판단 근거"
+            ],
+            "source_ids": [
+              "REF-LUB-A2",
+              "REF-LUB-A1"
+            ],
+            "relative_score": 0.784
+          },
+          {
+            "cause_id": "LUB-BLEND-B",
+            "basis": [
+              "원료 배합 기록은 정상인데 시험 조건에 편차가 있는 경우",
+              "시험기 설정 온도와 참조 온도 확인이 근거"
+            ],
+            "source_ids": [
+              "REF-LUB-B2",
+              "REF-LUB-B1"
+            ],
+            "relative_score": 0.294
+          },
+          {
+            "cause_id": "LUB-FILTER-A",
+            "basis": [
+              "필터 차압 기록 확인"
+            ],
+            "source_ids": [
+              "REF-LUB-C1"
+            ],
+            "relative_score": 0.28
+          }
+        ],
+        "failure_type": "CORRECT_TOP1",
+        "abstained": false,
+        "has_citations": true
+      },
+      "ablation": [
+        {
+          "step": "symptom_only",
+          "gold_cause_rank": null,
+          "retrieval_recall_at_3": 0,
+          "top3": 0,
+          "mrr": 0,
+          "wrong_cause_count": 0,
+          "source_ids": []
+        },
+        {
+          "step": "symptom_alarm",
+          "gold_cause_rank": 2,
+          "retrieval_recall_at_3": 0,
+          "top3": 1,
+          "mrr": 0.5,
+          "wrong_cause_count": 2,
+          "source_ids": [
+            "REF-LUB-C1",
+            "REF-LUB-A2",
+            "REF-LUB-B2",
+            "REF-LUB-B1",
+            "REF-LUB-A1"
+          ]
+        },
+        {
+          "step": "operating_context",
+          "gold_cause_rank": 1,
+          "retrieval_recall_at_3": 1,
+          "top3": 1,
+          "mrr": 1.0,
+          "wrong_cause_count": 2,
+          "source_ids": [
+            "REF-LUB-A2",
+            "REF-LUB-A1",
+            "REF-LUB-C1",
+            "REF-LUB-B2",
+            "REF-LUB-B1"
+          ]
+        },
+        {
+          "step": "inspection_result",
+          "gold_cause_rank": 1,
+          "retrieval_recall_at_3": 1,
+          "top3": 1,
+          "mrr": 1.0,
+          "wrong_cause_count": 2,
+          "source_ids": [
+            "REF-LUB-A2",
+            "REF-LUB-A1",
+            "REF-LUB-B2",
+            "REF-LUB-C1",
+            "REF-LUB-B1"
+          ]
+        }
+      ]
+    }
+  ],
+  "operator_comparison": {
+    "paired_cases": 0,
+    "diagnosis_seconds_manual": null,
+    "diagnosis_seconds_assisted": null,
+    "diagnosis_time_reduction_pct": null,
+    "recovery_seconds_manual": null,
+    "recovery_seconds_assisted": null,
+    "note": "실제 수작업과 AI 지원의 짝지어진 실측 기록이 없습니다."
+  },
+  "evaluation_limits": [
+    "40개 기존 Mock는 별도의 기능검증 데이터이며 이 비교실험에는 사용하지 않습니다.",
+    "독립 reference는 사람이 작성한 가상 매뉴얼입니다. 통계적 일반화 근거가 아닙니다.",
+    "근거 문서 검색과 주장 내용의 정확한 뒷받침 여부는 별도 전문가 검토가 필요합니다.",
+    "LLM 추론 효과는 현재 이 고정 비교에서 검증하지 않습니다.",
+    "가동율 what-if 시뮬레이션은 실제 설비 효과 측정과 별도입니다."
+  ]
+}

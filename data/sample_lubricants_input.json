@@ -1,0 +1,21 @@
+{
+  "domain": "lubricants",
+  "equipment": "블렌딩 탱크 LB-101",
+  "configuration": "계량기 + 교반기",
+  "process": "원료 계량·혼합",
+  "alarm": "LUB-VISC-01",
+  "symptom": "현장 재발 신고: 혼합 완료 후 점도 검사값 편차 (표현 변형 예시)",
+  "conditions": "원료 투입 기록과 기준 투입량에 차이가 있는 배치",
+  "quality": "점도 상한 방향 편차",
+  "observations": "원료 계량 로그의 투입량 불일치",
+  "feedback": "",
+  "product_grade": "산업용 기어유 ISO VG 46",
+  "lot_id": "MOCKLOT-001",
+  "context_tags": [
+    "투입로그이상",
+    "계량불일치"
+  ],
+  "measurements": {
+    "viscosity_40c_cst": 58.2
+  }
+}

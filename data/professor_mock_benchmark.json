@@ -1,0 +1,378 @@
+{
+  "domain": "lubricants",
+  "dataset_kind": "synthetic",
+  "references": [
+    {
+      "domain": "lubricants",
+      "document_type": "MANUAL",
+      "verification": "synthetic",
+      "source": "연구용 독립 가상 매뉴얼(현장 승인 문서 아님)",
+      "revision": "SYN-1",
+      "configuration": "배합 계량기 + QC 시험기",
+      "equipment": "윤활유 배합라인 LB-101",
+      "process": "블렌딩",
+      "alarm": "LUB-VISC-01",
+      "measurements": {},
+      "quality": "점도 측정 편차",
+      "observations": "",
+      "product_grade": "ISO VG 46",
+      "risk_level": "normal",
+      "research_approved": false,
+      "post_resolution": false,
+      "id": "REF-LUB-A1",
+      "title": "Mock 배합/QC 진단 근거 절 REF-LUB-A1",
+      "incident_group_id": "",
+      "template_family_id": "KB-GUIDE-REF-LUB-A1",
+      "section_id": "3.2-1",
+      "cause_id": "LUB-BLEND-A",
+      "cause": "계량 투입비율 오류",
+      "conditions": "투입량 기록이 레시피 목표와 맞지 않음",
+      "context_tags": [
+        "투입로그이상",
+        "계량불일치"
+      ],
+      "symptom": "배합 완료물의 유동 특성이 기준을 벗어나는 사례",
+      "evidence": [
+        "계량 데이터와 지정 투입량 비교가 원인 판단 근거"
+      ],
+      "checks": [
+        "기록 조회 및 승인 문서 확인"
+      ],
+      "actions": [
+        "담당자 승인 후 원인 검증 절차 검토"
+      ],
+      "safety": [
+        "운전 중 조정 금지"
+      ]
+    },
+    {
+      "domain": "lubricants",
+      "document_type": "MANUAL",
+      "verification": "synthetic",
+      "source": "연구용 독립 가상 매뉴얼(현장 승인 문서 아님)",
+      "revision": "SYN-1",
+      "configuration": "배합 계량기 + QC 시험기",
+      "equipment": "윤활유 배합라인 LB-101",
+      "process": "블렌딩",
+      "alarm": "LUB-VISC-01",
+      "measurements": {},
+      "quality": "점도 측정 편차",
+      "observations": "",
+      "product_grade": "ISO VG 46",
+      "risk_level": "normal",
+      "research_approved": false,
+      "post_resolution": false,
+      "id": "REF-LUB-A2",
+      "title": "Mock 배합/QC 진단 근거 절 REF-LUB-A2",
+      "incident_group_id": "",
+      "template_family_id": "KB-GUIDE-REF-LUB-A2",
+      "section_id": "3.2-2",
+      "cause_id": "LUB-BLEND-A",
+      "cause": "계량 투입비율 오류",
+      "conditions": "원료 계량 전송값 드리프트",
+      "context_tags": [
+        "계량불일치",
+        "투입로그이상"
+      ],
+      "symptom": "배합비 이탈 시 품질규격 불일치",
+      "evidence": [
+        "실제 투입량 오류가 확인되면 재발방지를 검토"
+      ],
+      "checks": [
+        "기록 조회 및 승인 문서 확인"
+      ],
+      "actions": [
+        "담당자 승인 후 원인 검증 절차 검토"
+      ],
+      "safety": [
+        "운전 중 조정 금지"
+      ]
+    },
+    {
+      "domain": "lubricants",
+      "document_type": "MANUAL",
+      "verification": "synthetic",
+      "source": "연구용 독립 가상 매뉴얼(현장 승인 문서 아님)",
+      "revision": "SYN-1",
+      "configuration": "배합 계량기 + QC 시험기",
+      "equipment": "윤활유 배합라인 LB-101",
+      "process": "블렌딩",
+      "alarm": "LUB-VISC-01",
+      "measurements": {},
+      "quality": "점도 측정 편차",
+      "observations": "",
+      "product_grade": "ISO VG 46",
+      "risk_level": "normal",
+      "research_approved": false,
+      "post_resolution": false,
+      "id": "REF-LUB-B1",
+      "title": "Mock 배합/QC 진단 근거 절 REF-LUB-B1",
+      "incident_group_id": "",
+      "template_family_id": "KB-GUIDE-REF-LUB-B1",
+      "section_id": "3.2-1",
+      "cause_id": "LUB-BLEND-B",
+      "cause": "점도 시험온도 관리 오류",
+      "conditions": "점도 측정 직전 시료 온도 관리 누락",
+      "context_tags": [
+        "시험온도불일치",
+        "원료로그정상"
+      ],
+      "symptom": "배치 측정법 온도 교정 문제로 시험값 차이",
+      "evidence": [
+        "시험기 설정 온도와 참조 온도 확인이 근거"
+      ],
+      "checks": [
+        "기록 조회 및 승인 문서 확인"
+      ],
+      "actions": [
+        "담당자 승인 후 원인 검증 절차 검토"
+      ],
+      "safety": [
+        "운전 중 조정 금지"
+      ]
+    },
+    {
+      "domain": "lubricants",
+      "document_type": "MANUAL",
+      "verification": "synthetic",
+      "source": "연구용 독립 가상 매뉴얼(현장 승인 문서 아님)",
+      "revision": "SYN-1",
+      "configuration": "배합 계량기 + QC 시험기",
+      "equipment": "윤활유 배합라인 LB-101",
+      "process": "블렌딩",
+      "alarm": "LUB-VISC-01",
+      "measurements": {},
+      "quality": "점도 측정 편차",
+      "observations": "",
+      "product_grade": "ISO VG 46",
+      "risk_level": "normal",
+      "research_approved": false,
+      "post_resolution": false,
+      "id": "REF-LUB-B2",
+      "title": "Mock 배합/QC 진단 근거 절 REF-LUB-B2",
+      "incident_group_id": "",
+      "template_family_id": "KB-GUIDE-REF-LUB-B2",
+      "section_id": "3.2-2",
+      "cause_id": "LUB-BLEND-B",
+      "cause": "점도 시험온도 관리 오류",
+      "conditions": "시험 온도 보정 상태 이탈",
+      "context_tags": [
+        "원료로그정상",
+        "시험온도불일치"
+      ],
+      "symptom": "점도 QC 결과 불일치 현상",
+      "evidence": [
+        "원료 배합 기록은 정상인데 시험 조건에 편차가 있는 경우"
+      ],
+      "checks": [
+        "기록 조회 및 승인 문서 확인"
+      ],
+      "actions": [
+        "담당자 승인 후 원인 검증 절차 검토"
+      ],
+      "safety": [
+        "운전 중 조정 금지"
+      ]
+    },
+    {
+      "domain": "lubricants",
+      "document_type": "MANUAL",
+      "verification": "synthetic",
+      "source": "연구용 독립 가상 매뉴얼(현장 승인 문서 아님)",
+      "revision": "SYN-1",
+      "configuration": "배합 계량기 + QC 시험기",
+      "equipment": "윤활유 배합라인 LB-101",
+      "process": "블렌딩",
+      "alarm": "LUB-VISC-01",
+      "measurements": {},
+      "quality": "점도 측정 편차",
+      "observations": "",
+      "product_grade": "ISO VG 46",
+      "risk_level": "normal",
+      "research_approved": false,
+      "post_resolution": false,
+      "id": "REF-LUB-C1",
+      "title": "Mock 배합/QC 진단 근거 절 REF-LUB-C1",
+      "incident_group_id": "",
+      "template_family_id": "KB-GUIDE-REF-LUB-C1",
+      "section_id": "3.2-1",
+      "cause_id": "LUB-FILTER-A",
+      "cause": "여과 차압 이상",
+      "conditions": "필터 전후 압력차 비정상",
+      "context_tags": [
+        "여과차압상승"
+      ],
+      "symptom": "유체 이송 유량과 품질 편차",
+      "evidence": [
+        "필터 차압 기록 확인"
+      ],
+      "checks": [
+        "기록 조회 및 승인 문서 확인"
+      ],
+      "actions": [
+        "담당자 승인 후 원인 검증 절차 검토"
+      ],
+      "safety": [
+        "운전 중 조정 금지"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "VAL-CHG-01",
+      "incident_group_id": "VAL-INC-VAL-CHG-01",
+      "template_family_id": "VAL-INDEPENDENT-VAL-CHG-01",
+      "input": {
+        "domain": "lubricants",
+        "equipment": "윤활유 배합라인 LB-101",
+        "configuration": "배합탱크 + 계량기",
+        "process": "블렌딩",
+        "alarm": "LUB-VISC-01",
+        "symptom": "혼합 후 점도값이 규격과 다름",
+        "product_grade": "ISO VG 46",
+        "conditions": "원료 투입 기록을 확인하니 레시피 기준과 계량 누적값에 차이가 있음",
+        "context_tags": [
+          "투입로그이상",
+          "계량불일치"
+        ],
+        "feedback": "확인 결과 시험 온도 설정값은 정상 범위",
+        "observations": "재검토 필요",
+        "quality": "QC에서 점도 편차 관찰"
+      },
+      "gold_cause_id": "LUB-BLEND-A",
+      "gold_evidence_ids": [
+        "REF-LUB-A1"
+      ],
+      "required_context_fields": [
+        "alarm",
+        "conditions",
+        "context_tags",
+        "feedback"
+      ],
+      "pair_id": "P-CHANGED",
+      "pair_kind": "cause_changes",
+      "research_approved": false,
+      "sealed_resolution_note": "실제 분석 입력에는 제공하지 않는 합성 정답",
+      "gold_evidence_sections": {
+        "REF-LUB-A1": "3.2-1"
+      }
+    },
+    {
+      "case_id": "VAL-CHG-02",
+      "incident_group_id": "VAL-INC-VAL-CHG-02",
+      "template_family_id": "VAL-INDEPENDENT-VAL-CHG-02",
+      "input": {
+        "domain": "lubricants",
+        "equipment": "윤활유 배합라인 LB-101",
+        "configuration": "배합탱크 + 계량기",
+        "process": "블렌딩",
+        "alarm": "LUB-VISC-01",
+        "symptom": "혼합 후 점도값이 규격과 다름",
+        "product_grade": "ISO VG 46",
+        "conditions": "배합 기록은 규정 범위이나 QC 시료의 온도 설정값 이력이 불일치",
+        "context_tags": [
+          "원료로그정상",
+          "시험온도불일치"
+        ],
+        "feedback": "확인 결과 QC 점도계 온도 보정 설정이 누락됨",
+        "observations": "재검토 필요",
+        "quality": "QC에서 점도 편차 관찰"
+      },
+      "gold_cause_id": "LUB-BLEND-B",
+      "gold_evidence_ids": [
+        "REF-LUB-B1"
+      ],
+      "required_context_fields": [
+        "alarm",
+        "conditions",
+        "context_tags",
+        "feedback"
+      ],
+      "pair_id": "P-CHANGED",
+      "pair_kind": "cause_changes",
+      "research_approved": false,
+      "sealed_resolution_note": "실제 분석 입력에는 제공하지 않는 합성 정답",
+      "gold_evidence_sections": {
+        "REF-LUB-B1": "3.2-1"
+      }
+    },
+    {
+      "case_id": "VAL-STB-01",
+      "incident_group_id": "VAL-INC-VAL-STB-01",
+      "template_family_id": "VAL-INDEPENDENT-VAL-STB-01",
+      "input": {
+        "domain": "lubricants",
+        "equipment": "윤활유 배합라인 LB-101",
+        "configuration": "배합탱크 + 계량기",
+        "process": "블렌딩",
+        "alarm": "LUB-VISC-01",
+        "symptom": "혼합 후 점도값이 규격과 다름",
+        "product_grade": "ISO VG 46",
+        "conditions": "원료 투입 중 계량 시스템의 목표량 추종 편차가 나타남",
+        "context_tags": [
+          "투입로그이상",
+          "계량불일치"
+        ],
+        "feedback": "설정된 배합비와 투입 로그 불일치 확인",
+        "observations": "재검토 필요",
+        "quality": "QC에서 점도 편차 관찰"
+      },
+      "gold_cause_id": "LUB-BLEND-A",
+      "gold_evidence_ids": [
+        "REF-LUB-A2"
+      ],
+      "required_context_fields": [
+        "alarm",
+        "conditions",
+        "context_tags",
+        "feedback"
+      ],
+      "pair_id": "P-STABLE",
+      "pair_kind": "cause_stable",
+      "research_approved": false,
+      "sealed_resolution_note": "실제 분석 입력에는 제공하지 않는 합성 정답",
+      "gold_evidence_sections": {
+        "REF-LUB-A2": "3.2-2"
+      }
+    },
+    {
+      "case_id": "VAL-STB-02",
+      "incident_group_id": "VAL-INC-VAL-STB-02",
+      "template_family_id": "VAL-INDEPENDENT-VAL-STB-02",
+      "input": {
+        "domain": "lubricants",
+        "equipment": "윤활유 배합라인 LB-101",
+        "configuration": "배합탱크 + 계량기",
+        "process": "블렌딩",
+        "alarm": "LUB-VISC-01",
+        "symptom": "혼합 후 점도값이 규격과 다름",
+        "product_grade": "ISO VG 46",
+        "conditions": "생산 품종 전환 직후 레시피 변경이 누락된 채 계량 기록 편차가 발견됨",
+        "context_tags": [
+          "계량불일치",
+          "투입로그이상"
+        ],
+        "feedback": "품종 변경 로그와 현재 투입비율 대조 후 불일치 확인",
+        "observations": "재검토 필요",
+        "quality": "QC에서 점도 편차 관찰"
+      },
+      "gold_cause_id": "LUB-BLEND-A",
+      "gold_evidence_ids": [
+        "REF-LUB-A1"
+      ],
+      "required_context_fields": [
+        "alarm",
+        "conditions",
+        "context_tags",
+        "feedback"
+      ],
+      "pair_id": "P-STABLE",
+      "pair_kind": "cause_stable",
+      "research_approved": false,
+      "sealed_resolution_note": "실제 분석 입력에는 제공하지 않는 합성 정답",
+      "gold_evidence_sections": {
+        "REF-LUB-A1": "3.2-1"
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+﻿domain,measurement_key,description,provenance
+lubricants,viscosity_40c_cst,"동점도 40°C, cSt",교육용 모의 판독값
+lubricants,filter_dp_kpa,"여과기 차압, kPa",교육용 모의 판독값
+lubricants,fill_mass_g,"충전 질량, g",교육용 모의 판독값
+lubricants,water_ppm,"수분 농도, ppm",교육용 모의 판독값
+lubricants,suction_pressure_kpa,"펌프 흡입압, kPa",교육용 모의 판독값
+lubricants,turbidity_ntu,"탁도, NTU",교육용 모의 판독값
+battery,coating_thickness_um,"도포 두께, µm",교육용 모의 판독값
+battery,residual_solvent_ppm,"잔류 용매, ppm",교육용 모의 판독값
+battery,calender_thickness_um,"압연 후 두께, µm",교육용 모의 판독값
+battery,weld_resistance_mohm,"접합 저항, mΩ",교육용 모의 판독값
+battery,channel_voltage_v,"화성 채널 전압, V",교육용 모의 판독값
+battery,dew_point_c,"건조실 노점, °C",교육용 모의 판독값

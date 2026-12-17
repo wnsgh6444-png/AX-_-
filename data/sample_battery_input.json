@@ -1,0 +1,21 @@
+{
+  "domain": "battery",
+  "equipment": "전극 코터 BC-101",
+  "configuration": "",
+  "process": "슬러리 코팅",
+  "alarm": "BAT-COAT-01",
+  "symptom": "현장 재발 신고: 코팅 두께 편차 증가 (표현 변형 예시)",
+  "conditions": "슬러리 공급 펌프 유량이 변동하는 구간",
+  "quality": "전극 두께 편차",
+  "observations": "슬롯다이 입구 공급압 요동",
+  "feedback": "",
+  "product_grade": "",
+  "lot_id": "MOCKLOT-013",
+  "context_tags": [
+    "공급압변동",
+    "유량요동"
+  ],
+  "measurements": {
+    "coating_thickness_um": 110.0
+  }
+}

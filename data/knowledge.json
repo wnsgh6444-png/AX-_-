@@ -1,0 +1,3282 @@
+[
+  {
+    "id": "MOCK-LUB-001-T",
+    "document_type": "TROUBLE",
+    "verification": "synthetic",
+    "title": "[MOCK] LUB-BLEND A 가상 이력",
+    "source": "MOCK/lubricants/MOCK-LUB-001-T (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "LUB-BLEND-A",
+    "cause": "원료 계량·투입비율 오류",
+    "evidence": [
+      "모의 투입 로그와 점도 변동 시점이 겹침"
+    ],
+    "checks": [
+      "배치 기록과 계량기 로그를 승인 화면에서 대조"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "lubricants",
+    "equipment": "블렌딩 탱크 LB-101",
+    "configuration": "계량기 + 교반기",
+    "process": "원료 계량·혼합",
+    "alarm": "LUB-VISC-01",
+    "symptom": "혼합 완료 후 점도 검사값 편차",
+    "conditions": "원료 투입 기록과 기준 투입량에 차이가 있는 배치",
+    "quality": "점도 상한 방향 편차",
+    "observations": "원료 계량 로그의 투입량 불일치",
+    "product_grade": "산업용 기어유 ISO VG 46",
+    "context_tags": [
+      "투입로그이상",
+      "계량불일치"
+    ],
+    "measurements": {
+      "viscosity_40c_cst": 58.2
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-LUB-001-M",
+    "document_type": "MANUAL",
+    "verification": "synthetic",
+    "title": "[MOCK] LUB-BLEND A 가상 점검 안내",
+    "source": "MOCK/lubricants/MOCK-LUB-001-M (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "LUB-BLEND-A",
+    "cause": "원료 계량·투입비율 오류",
+    "evidence": [
+      "모의 투입 로그와 점도 변동 시점이 겹침"
+    ],
+    "checks": [
+      "배치 기록과 계량기 로그를 승인 화면에서 대조"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "lubricants",
+    "equipment": "블렌딩 탱크 LB-101",
+    "configuration": "계량기 + 교반기",
+    "process": "원료 계량·혼합",
+    "alarm": "LUB-VISC-01",
+    "symptom": "혼합 완료 후 점도 검사값 편차",
+    "conditions": "원료 투입 기록과 기준 투입량에 차이가 있는 배치",
+    "quality": "점도 상한 방향 편차",
+    "observations": "원료 계량 로그의 투입량 불일치",
+    "product_grade": "산업용 기어유 ISO VG 46",
+    "context_tags": [
+      "투입로그이상",
+      "계량불일치"
+    ],
+    "measurements": {
+      "viscosity_40c_cst": 58.2
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-LUB-002-T",
+    "document_type": "TROUBLE",
+    "verification": "synthetic",
+    "title": "[MOCK] LUB-BLEND B 가상 이력",
+    "source": "MOCK/lubricants/MOCK-LUB-002-T (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "LUB-BLEND-B",
+    "cause": "점도 시험 온도 보정·시험 절차 오류",
+    "evidence": [
+      "원료 투입은 일치하지만 시료 측정 조건이 다름"
+    ],
+    "checks": [
+      "시료 시험 온도·교정 상태·재시험 승인 기록 확인"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "lubricants",
+    "equipment": "블렌딩 탱크 LB-101",
+    "configuration": "계량기 + 교반기",
+    "process": "원료 계량·혼합",
+    "alarm": "LUB-VISC-01",
+    "symptom": "혼합 완료 후 점도 검사값 편차",
+    "conditions": "원료 투입 기록 정상, 시료 온도 보정 누락 의심",
+    "quality": "점도 상한 방향 편차",
+    "observations": "실험실 시료 온도 기록과 결과 환산 조건 불일치",
+    "product_grade": "산업용 기어유 ISO VG 46",
+    "context_tags": [
+      "시험온도불일치",
+      "원료로그정상"
+    ],
+    "measurements": {
+      "viscosity_40c_cst": 50.9
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-LUB-002-M",
+    "document_type": "MANUAL",
+    "verification": "synthetic",
+    "title": "[MOCK] LUB-BLEND B 가상 점검 안내",
+    "source": "MOCK/lubricants/MOCK-LUB-002-M (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "LUB-BLEND-B",
+    "cause": "점도 시험 온도 보정·시험 절차 오류",
+    "evidence": [
+      "원료 투입은 일치하지만 시료 측정 조건이 다름"
+    ],
+    "checks": [
+      "시료 시험 온도·교정 상태·재시험 승인 기록 확인"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "lubricants",
+    "equipment": "블렌딩 탱크 LB-101",
+    "configuration": "계량기 + 교반기",
+    "process": "원료 계량·혼합",
+    "alarm": "LUB-VISC-01",
+    "symptom": "혼합 완료 후 점도 검사값 편차",
+    "conditions": "원료 투입 기록 정상, 시료 온도 보정 누락 의심",
+    "quality": "점도 상한 방향 편차",
+    "observations": "실험실 시료 온도 기록과 결과 환산 조건 불일치",
+    "product_grade": "산업용 기어유 ISO VG 46",
+    "context_tags": [
+      "시험온도불일치",
+      "원료로그정상"
+    ],
+    "measurements": {
+      "viscosity_40c_cst": 50.9
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-LUB-003-T",
+    "document_type": "TROUBLE",
+    "verification": "synthetic",
+    "title": "[MOCK] LUB-FILTER A 가상 이력",
+    "source": "MOCK/lubricants/MOCK-LUB-003-T (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "LUB-FILTER-A",
+    "cause": "필터 포집물 누적",
+    "evidence": [
+      "생산량 누적과 차압 상승이 동행"
+    ],
+    "checks": [
+      "필터 차압·유량·교체 이력을 HMI에서 비교"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "lubricants",
+    "equipment": "윤활유 여과기 LF-201",
+    "configuration": "카트리지 필터",
+    "process": "혼합 후 여과",
+    "alarm": "LUB-DP-02",
+    "symptom": "필터 전후 차압 상승과 생산 유량 저하",
+    "conditions": "정상 온도 유지, 누적 생산량 증가",
+    "quality": "",
+    "observations": "필터 압력 차압이 배치 진행과 함께 서서히 증가",
+    "product_grade": "유압유 ISO VG 46",
+    "context_tags": [
+      "장시간운전",
+      "정상온도"
+    ],
+    "measurements": {
+      "filter_dp_kpa": 86.0
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-LUB-003-M",
+    "document_type": "MANUAL",
+    "verification": "synthetic",
+    "title": "[MOCK] LUB-FILTER A 가상 점검 안내",
+    "source": "MOCK/lubricants/MOCK-LUB-003-M (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "LUB-FILTER-A",
+    "cause": "필터 포집물 누적",
+    "evidence": [
+      "생산량 누적과 차압 상승이 동행"
+    ],
+    "checks": [
+      "필터 차압·유량·교체 이력을 HMI에서 비교"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "lubricants",
+    "equipment": "윤활유 여과기 LF-201",
+    "configuration": "카트리지 필터",
+    "process": "혼합 후 여과",
+    "alarm": "LUB-DP-02",
+    "symptom": "필터 전후 차압 상승과 생산 유량 저하",
+    "conditions": "정상 온도 유지, 누적 생산량 증가",
+    "quality": "",
+    "observations": "필터 압력 차압이 배치 진행과 함께 서서히 증가",
+    "product_grade": "유압유 ISO VG 46",
+    "context_tags": [
+      "장시간운전",
+      "정상온도"
+    ],
+    "measurements": {
+      "filter_dp_kpa": 86.0
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-LUB-004-T",
+    "document_type": "TROUBLE",
+    "verification": "synthetic",
+    "title": "[MOCK] LUB-FILTER B 가상 이력",
+    "source": "MOCK/lubricants/MOCK-LUB-004-T (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "LUB-FILTER-B",
+    "cause": "저온에 따른 유동성 저하",
+    "evidence": [
+      "저온 기동과 차압 상승 시점 일치"
+    ],
+    "checks": [
+      "공정 온도·차압 이력과 승인된 제품 유동성 자료 대조"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "lubricants",
+    "equipment": "윤활유 여과기 LF-201",
+    "configuration": "카트리지 필터",
+    "process": "혼합 후 여과",
+    "alarm": "LUB-DP-02",
+    "symptom": "필터 전후 차압 상승과 생산 유량 저하",
+    "conditions": "저온 기동 직후 차압 상승, 공정 온도가 정상보다 낮음",
+    "quality": "",
+    "observations": "냉각된 원료 이송 때만 차압이 높아짐",
+    "product_grade": "유압유 ISO VG 46",
+    "context_tags": [
+      "저온기동",
+      "원료온도낮음"
+    ],
+    "measurements": {
+      "filter_dp_kpa": 85.0
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-LUB-004-M",
+    "document_type": "MANUAL",
+    "verification": "synthetic",
+    "title": "[MOCK] LUB-FILTER B 가상 점검 안내",
+    "source": "MOCK/lubricants/MOCK-LUB-004-M (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "LUB-FILTER-B",
+    "cause": "저온에 따른 유동성 저하",
+    "evidence": [
+      "저온 기동과 차압 상승 시점 일치"
+    ],
+    "checks": [
+      "공정 온도·차압 이력과 승인된 제품 유동성 자료 대조"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "lubricants",
+    "equipment": "윤활유 여과기 LF-201",
+    "configuration": "카트리지 필터",
+    "process": "혼합 후 여과",
+    "alarm": "LUB-DP-02",
+    "symptom": "필터 전후 차압 상승과 생산 유량 저하",
+    "conditions": "저온 기동 직후 차압 상승, 공정 온도가 정상보다 낮음",
+    "quality": "",
+    "observations": "냉각된 원료 이송 때만 차압이 높아짐",
+    "product_grade": "유압유 ISO VG 46",
+    "context_tags": [
+      "저온기동",
+      "원료온도낮음"
+    ],
+    "measurements": {
+      "filter_dp_kpa": 85.0
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-LUB-005-T",
+    "document_type": "TROUBLE",
+    "verification": "synthetic",
+    "title": "[MOCK] LUB-FILL A 가상 이력",
+    "source": "MOCK/lubricants/MOCK-LUB-005-T (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "LUB-FILL-A",
+    "cause": "충전 계량기 보정 드리프트",
+    "evidence": [
+      "계량 값과 독립 기준기 기록 불일치"
+    ],
+    "checks": [
+      "검교정 이력과 검증된 계량 결과 대조"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "lubricants",
+    "equipment": "자동 충전기 LP-301",
+    "configuration": "",
+    "process": "완제품 충전",
+    "alarm": "LUB-FILL-03",
+    "symptom": "용기별 충전 중량 편차",
+    "conditions": "생산 속도 일정, 계량 보정 이력 누락",
+    "quality": "충전 중량 편차",
+    "observations": "검교정 기준기와 충전기 표시값 사이 편차",
+    "product_grade": "엔진오일 5W-30",
+    "context_tags": [
+      "계량값불일치",
+      "속도정상"
+    ],
+    "measurements": {
+      "fill_mass_g": 978.0
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-LUB-005-M",
+    "document_type": "MANUAL",
+    "verification": "synthetic",
+    "title": "[MOCK] LUB-FILL A 가상 점검 안내",
+    "source": "MOCK/lubricants/MOCK-LUB-005-M (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "LUB-FILL-A",
+    "cause": "충전 계량기 보정 드리프트",
+    "evidence": [
+      "계량 값과 독립 기준기 기록 불일치"
+    ],
+    "checks": [
+      "검교정 이력과 검증된 계량 결과 대조"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "lubricants",
+    "equipment": "자동 충전기 LP-301",
+    "configuration": "",
+    "process": "완제품 충전",
+    "alarm": "LUB-FILL-03",
+    "symptom": "용기별 충전 중량 편차",
+    "conditions": "생산 속도 일정, 계량 보정 이력 누락",
+    "quality": "충전 중량 편차",
+    "observations": "검교정 기준기와 충전기 표시값 사이 편차",
+    "product_grade": "엔진오일 5W-30",
+    "context_tags": [
+      "계량값불일치",
+      "속도정상"
+    ],
+    "measurements": {
+      "fill_mass_g": 978.0
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-LUB-006-T",
+    "document_type": "TROUBLE",
+    "verification": "synthetic",
+    "title": "[MOCK] LUB-FILL B 가상 이력",
+    "source": "MOCK/lubricants/MOCK-LUB-006-T (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "LUB-FILL-B",
+    "cause": "충전 유로 내 기포 혼입 가능성",
+    "evidence": [
+      "기포 관찰과 중량 편차가 같은 시점"
+    ],
+    "checks": [
+      "승인된 관찰창 기록 및 재기동 시 로그 확인"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "lubricants",
+    "equipment": "자동 충전기 LP-301",
+    "configuration": "",
+    "process": "완제품 충전",
+    "alarm": "LUB-FILL-03",
+    "symptom": "용기별 충전 중량 편차",
+    "conditions": "충전 초기 및 라인 재기동 직후",
+    "quality": "충전 중량 편차",
+    "observations": "충전액에서 기포 흔적 관찰, 중량 표시는 변동",
+    "product_grade": "엔진오일 5W-30",
+    "context_tags": [
+      "재기동직후",
+      "기포관찰"
+    ],
+    "measurements": {
+      "fill_mass_g": 976.0
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-LUB-006-M",
+    "document_type": "MANUAL",
+    "verification": "synthetic",
+    "title": "[MOCK] LUB-FILL B 가상 점검 안내",
+    "source": "MOCK/lubricants/MOCK-LUB-006-M (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "LUB-FILL-B",
+    "cause": "충전 유로 내 기포 혼입 가능성",
+    "evidence": [
+      "기포 관찰과 중량 편차가 같은 시점"
+    ],
+    "checks": [
+      "승인된 관찰창 기록 및 재기동 시 로그 확인"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "lubricants",
+    "equipment": "자동 충전기 LP-301",
+    "configuration": "",
+    "process": "완제품 충전",
+    "alarm": "LUB-FILL-03",
+    "symptom": "용기별 충전 중량 편차",
+    "conditions": "충전 초기 및 라인 재기동 직후",
+    "quality": "충전 중량 편차",
+    "observations": "충전액에서 기포 흔적 관찰, 중량 표시는 변동",
+    "product_grade": "엔진오일 5W-30",
+    "context_tags": [
+      "재기동직후",
+      "기포관찰"
+    ],
+    "measurements": {
+      "fill_mass_g": 976.0
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-LUB-007-T",
+    "document_type": "TROUBLE",
+    "verification": "synthetic",
+    "title": "[MOCK] LUB-TANK A 가상 이력",
+    "source": "MOCK/lubricants/MOCK-LUB-007-T (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "LUB-TANK-A",
+    "cause": "보관 중 결로·외기 수분 유입 가능성",
+    "evidence": [
+      "보관 조건 변동과 수분 상승이 동시 기록"
+    ],
+    "checks": [
+      "탱크 외관·호흡부 점검 이력과 시료 결과 비교"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "lubricants",
+    "equipment": "원료 저장탱크 LT-401",
+    "configuration": "",
+    "process": "원료 저장·샘플링",
+    "alarm": "LUB-MOIST-04",
+    "symptom": "제품 수분 검사값 증가",
+    "conditions": "장기 저장 및 외부 습도 상승 시기",
+    "quality": "수분 상승",
+    "observations": "탱크 상부 결로 흔적의 모의 점검기록",
+    "product_grade": "기유",
+    "context_tags": [
+      "장기저장",
+      "고습"
+    ],
+    "measurements": {
+      "water_ppm": 380.0
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-LUB-007-M",
+    "document_type": "MANUAL",
+    "verification": "synthetic",
+    "title": "[MOCK] LUB-TANK A 가상 점검 안내",
+    "source": "MOCK/lubricants/MOCK-LUB-007-M (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "LUB-TANK-A",
+    "cause": "보관 중 결로·외기 수분 유입 가능성",
+    "evidence": [
+      "보관 조건 변동과 수분 상승이 동시 기록"
+    ],
+    "checks": [
+      "탱크 외관·호흡부 점검 이력과 시료 결과 비교"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "lubricants",
+    "equipment": "원료 저장탱크 LT-401",
+    "configuration": "",
+    "process": "원료 저장·샘플링",
+    "alarm": "LUB-MOIST-04",
+    "symptom": "제품 수분 검사값 증가",
+    "conditions": "장기 저장 및 외부 습도 상승 시기",
+    "quality": "수분 상승",
+    "observations": "탱크 상부 결로 흔적의 모의 점검기록",
+    "product_grade": "기유",
+    "context_tags": [
+      "장기저장",
+      "고습"
+    ],
+    "measurements": {
+      "water_ppm": 380.0
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-LUB-008-T",
+    "document_type": "TROUBLE",
+    "verification": "synthetic",
+    "title": "[MOCK] LUB-TANK B 가상 이력",
+    "source": "MOCK/lubricants/MOCK-LUB-008-T (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "LUB-TANK-B",
+    "cause": "세정 작업 후 잔류 수분 가능성",
+    "evidence": [
+      "세정 기록과 수분 이상 시점이 가까움"
+    ],
+    "checks": [
+      "세정 작업의 검수·건조 확인 기록 조회"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "lubricants",
+    "equipment": "원료 저장탱크 LT-401",
+    "configuration": "",
+    "process": "원료 저장·샘플링",
+    "alarm": "LUB-MOIST-04",
+    "symptom": "제품 수분 검사값 증가",
+    "conditions": "세정 작업 종료 후 첫 배치",
+    "quality": "수분 상승",
+    "observations": "세정 완료 기록 이후 시료 수분값 상승",
+    "product_grade": "기유",
+    "context_tags": [
+      "세정직후",
+      "첫배치"
+    ],
+    "measurements": {
+      "water_ppm": 370.0
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-LUB-008-M",
+    "document_type": "MANUAL",
+    "verification": "synthetic",
+    "title": "[MOCK] LUB-TANK B 가상 점검 안내",
+    "source": "MOCK/lubricants/MOCK-LUB-008-M (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "LUB-TANK-B",
+    "cause": "세정 작업 후 잔류 수분 가능성",
+    "evidence": [
+      "세정 기록과 수분 이상 시점이 가까움"
+    ],
+    "checks": [
+      "세정 작업의 검수·건조 확인 기록 조회"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "lubricants",
+    "equipment": "원료 저장탱크 LT-401",
+    "configuration": "",
+    "process": "원료 저장·샘플링",
+    "alarm": "LUB-MOIST-04",
+    "symptom": "제품 수분 검사값 증가",
+    "conditions": "세정 작업 종료 후 첫 배치",
+    "quality": "수분 상승",
+    "observations": "세정 완료 기록 이후 시료 수분값 상승",
+    "product_grade": "기유",
+    "context_tags": [
+      "세정직후",
+      "첫배치"
+    ],
+    "measurements": {
+      "water_ppm": 370.0
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-LUB-009-T",
+    "document_type": "TROUBLE",
+    "verification": "synthetic",
+    "title": "[MOCK] LUB-PUMP A 가상 이력",
+    "source": "MOCK/lubricants/MOCK-LUB-009-T (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "LUB-PUMP-A",
+    "cause": "흡입 스트레이너 포집량 증가",
+    "evidence": [
+      "수위 정상인 상태에서 스트레이너 차압 증가"
+    ],
+    "checks": [
+      "승인 HMI에서 스트레이너 차압·흡입압 추세 확인"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "lubricants",
+    "equipment": "이송펌프 LT-501",
+    "configuration": "원심펌프 + 흡입 스트레이너",
+    "process": "제품 이송",
+    "alarm": "LUB-PRESS-05",
+    "symptom": "펌프 토출압 저하 및 유량 감소",
+    "conditions": "원료탱크 수위 정상, 스트레이너 차압 상승",
+    "quality": "",
+    "observations": "흡입측 스트레이너 모의 차압 상승 추세",
+    "product_grade": "기유",
+    "context_tags": [
+      "스트레이너차압상승",
+      "수위정상"
+    ],
+    "measurements": {
+      "suction_pressure_kpa": 62.0
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-LUB-009-M",
+    "document_type": "MANUAL",
+    "verification": "synthetic",
+    "title": "[MOCK] LUB-PUMP A 가상 점검 안내",
+    "source": "MOCK/lubricants/MOCK-LUB-009-M (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "LUB-PUMP-A",
+    "cause": "흡입 스트레이너 포집량 증가",
+    "evidence": [
+      "수위 정상인 상태에서 스트레이너 차압 증가"
+    ],
+    "checks": [
+      "승인 HMI에서 스트레이너 차압·흡입압 추세 확인"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "lubricants",
+    "equipment": "이송펌프 LT-501",
+    "configuration": "원심펌프 + 흡입 스트레이너",
+    "process": "제품 이송",
+    "alarm": "LUB-PRESS-05",
+    "symptom": "펌프 토출압 저하 및 유량 감소",
+    "conditions": "원료탱크 수위 정상, 스트레이너 차압 상승",
+    "quality": "",
+    "observations": "흡입측 스트레이너 모의 차압 상승 추세",
+    "product_grade": "기유",
+    "context_tags": [
+      "스트레이너차압상승",
+      "수위정상"
+    ],
+    "measurements": {
+      "suction_pressure_kpa": 62.0
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-LUB-010-T",
+    "document_type": "TROUBLE",
+    "verification": "synthetic",
+    "title": "[MOCK] LUB-PUMP B 가상 이력",
+    "source": "MOCK/lubricants/MOCK-LUB-010-T (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "LUB-PUMP-B",
+    "cause": "저수위에 따른 흡입 공기 혼입 가능성",
+    "evidence": [
+      "탱크 수위 저하가 압력 변동보다 먼저 발생"
+    ],
+    "checks": [
+      "수위 로그와 흡입압 이상 시점 비교"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "lubricants",
+    "equipment": "이송펌프 LT-501",
+    "configuration": "원심펌프 + 흡입 스트레이너",
+    "process": "제품 이송",
+    "alarm": "LUB-PRESS-05",
+    "symptom": "펌프 토출압 저하 및 유량 감소",
+    "conditions": "탱크 수위 급락 직후 재기동",
+    "quality": "",
+    "observations": "흡입측 공기 혼입 의심 소음과 압력 요동",
+    "product_grade": "기유",
+    "context_tags": [
+      "저수위",
+      "재기동직후"
+    ],
+    "measurements": {
+      "suction_pressure_kpa": 56.0
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-LUB-010-M",
+    "document_type": "MANUAL",
+    "verification": "synthetic",
+    "title": "[MOCK] LUB-PUMP B 가상 점검 안내",
+    "source": "MOCK/lubricants/MOCK-LUB-010-M (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "LUB-PUMP-B",
+    "cause": "저수위에 따른 흡입 공기 혼입 가능성",
+    "evidence": [
+      "탱크 수위 저하가 압력 변동보다 먼저 발생"
+    ],
+    "checks": [
+      "수위 로그와 흡입압 이상 시점 비교"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "lubricants",
+    "equipment": "이송펌프 LT-501",
+    "configuration": "원심펌프 + 흡입 스트레이너",
+    "process": "제품 이송",
+    "alarm": "LUB-PRESS-05",
+    "symptom": "펌프 토출압 저하 및 유량 감소",
+    "conditions": "탱크 수위 급락 직후 재기동",
+    "quality": "",
+    "observations": "흡입측 공기 혼입 의심 소음과 압력 요동",
+    "product_grade": "기유",
+    "context_tags": [
+      "저수위",
+      "재기동직후"
+    ],
+    "measurements": {
+      "suction_pressure_kpa": 56.0
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-LUB-011-T",
+    "document_type": "TROUBLE",
+    "verification": "synthetic",
+    "title": "[MOCK] LUB-COLOR A 가상 이력",
+    "source": "MOCK/lubricants/MOCK-LUB-011-T (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "LUB-COLOR-A",
+    "cause": "원료 배치 특성 차이 가능성",
+    "evidence": [
+      "배치 변경과 색상 편차가 동시에 확인됨"
+    ],
+    "checks": [
+      "원료 COA·제품 품질 기록을 품질팀과 비교"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "lubricants",
+    "equipment": "혼합·샘플링 설비 LB-601",
+    "configuration": "",
+    "process": "완제품 품질 확인",
+    "alarm": "LUB-COLOR-06",
+    "symptom": "제품 색상 및 탁도 이상",
+    "conditions": "원료 공급 배치 변경 후 첫 생산",
+    "quality": "색상 편차",
+    "observations": "원료 COA 색상 항목이 이전 배치와 다름",
+    "product_grade": "산업용 윤활유",
+    "context_tags": [
+      "원료배치변경",
+      "COA차이"
+    ],
+    "measurements": {
+      "turbidity_ntu": 18.0
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-LUB-011-M",
+    "document_type": "MANUAL",
+    "verification": "synthetic",
+    "title": "[MOCK] LUB-COLOR A 가상 점검 안내",
+    "source": "MOCK/lubricants/MOCK-LUB-011-M (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "LUB-COLOR-A",
+    "cause": "원료 배치 특성 차이 가능성",
+    "evidence": [
+      "배치 변경과 색상 편차가 동시에 확인됨"
+    ],
+    "checks": [
+      "원료 COA·제품 품질 기록을 품질팀과 비교"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "lubricants",
+    "equipment": "혼합·샘플링 설비 LB-601",
+    "configuration": "",
+    "process": "완제품 품질 확인",
+    "alarm": "LUB-COLOR-06",
+    "symptom": "제품 색상 및 탁도 이상",
+    "conditions": "원료 공급 배치 변경 후 첫 생산",
+    "quality": "색상 편차",
+    "observations": "원료 COA 색상 항목이 이전 배치와 다름",
+    "product_grade": "산업용 윤활유",
+    "context_tags": [
+      "원료배치변경",
+      "COA차이"
+    ],
+    "measurements": {
+      "turbidity_ntu": 18.0
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-LUB-012-T",
+    "document_type": "TROUBLE",
+    "verification": "synthetic",
+    "title": "[MOCK] LUB-COLOR B 가상 이력",
+    "source": "MOCK/lubricants/MOCK-LUB-012-T (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "LUB-COLOR-B",
+    "cause": "라인 전환 후 잔류물 혼입 가능성",
+    "evidence": [
+      "라인 전환 직후부터 외관 검사 변동 기록"
+    ],
+    "checks": [
+      "라인 전환 체크리스트와 샘플 추적 기록 검토"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "lubricants",
+    "equipment": "혼합·샘플링 설비 LB-601",
+    "configuration": "",
+    "process": "완제품 품질 확인",
+    "alarm": "LUB-COLOR-06",
+    "symptom": "제품 색상 및 탁도 이상",
+    "conditions": "라인 전환 세정 작업 이후 생산",
+    "quality": "색상 편차",
+    "observations": "이전 제품 잔류 가능성을 시사하는 전환기 로그",
+    "product_grade": "산업용 윤활유",
+    "context_tags": [
+      "라인전환직후",
+      "전환기록"
+    ],
+    "measurements": {
+      "turbidity_ntu": 17.0
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-LUB-012-M",
+    "document_type": "MANUAL",
+    "verification": "synthetic",
+    "title": "[MOCK] LUB-COLOR B 가상 점검 안내",
+    "source": "MOCK/lubricants/MOCK-LUB-012-M (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "LUB-COLOR-B",
+    "cause": "라인 전환 후 잔류물 혼입 가능성",
+    "evidence": [
+      "라인 전환 직후부터 외관 검사 변동 기록"
+    ],
+    "checks": [
+      "라인 전환 체크리스트와 샘플 추적 기록 검토"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "lubricants",
+    "equipment": "혼합·샘플링 설비 LB-601",
+    "configuration": "",
+    "process": "완제품 품질 확인",
+    "alarm": "LUB-COLOR-06",
+    "symptom": "제품 색상 및 탁도 이상",
+    "conditions": "라인 전환 세정 작업 이후 생산",
+    "quality": "색상 편차",
+    "observations": "이전 제품 잔류 가능성을 시사하는 전환기 로그",
+    "product_grade": "산업용 윤활유",
+    "context_tags": [
+      "라인전환직후",
+      "전환기록"
+    ],
+    "measurements": {
+      "turbidity_ntu": 17.0
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-BAT-013-T",
+    "document_type": "TROUBLE",
+    "verification": "synthetic",
+    "title": "[MOCK] BAT-COAT A 가상 이력",
+    "source": "MOCK/battery/MOCK-BAT-013-T (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "BAT-COAT-A",
+    "cause": "슬롯다이 공급 유량 불안정 가능성",
+    "evidence": [
+      "코팅 두께 변화와 공급압 기록의 시간축이 일치"
+    ],
+    "checks": [
+      "승인 HMI의 펌프 유량·공급압·두께 추세 비교"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "battery",
+    "equipment": "전극 코터 BC-101",
+    "configuration": "",
+    "process": "슬러리 코팅",
+    "alarm": "BAT-COAT-01",
+    "symptom": "코팅 두께 편차 증가",
+    "conditions": "슬러리 공급 펌프 유량이 변동하는 구간",
+    "quality": "전극 두께 편차",
+    "observations": "슬롯다이 입구 공급압 요동",
+    "product_grade": "",
+    "context_tags": [
+      "공급압변동",
+      "유량요동"
+    ],
+    "measurements": {
+      "coating_thickness_um": 110.0
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-BAT-013-M",
+    "document_type": "MANUAL",
+    "verification": "synthetic",
+    "title": "[MOCK] BAT-COAT A 가상 점검 안내",
+    "source": "MOCK/battery/MOCK-BAT-013-M (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "BAT-COAT-A",
+    "cause": "슬롯다이 공급 유량 불안정 가능성",
+    "evidence": [
+      "코팅 두께 변화와 공급압 기록의 시간축이 일치"
+    ],
+    "checks": [
+      "승인 HMI의 펌프 유량·공급압·두께 추세 비교"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "battery",
+    "equipment": "전극 코터 BC-101",
+    "configuration": "",
+    "process": "슬러리 코팅",
+    "alarm": "BAT-COAT-01",
+    "symptom": "코팅 두께 편차 증가",
+    "conditions": "슬러리 공급 펌프 유량이 변동하는 구간",
+    "quality": "전극 두께 편차",
+    "observations": "슬롯다이 입구 공급압 요동",
+    "product_grade": "",
+    "context_tags": [
+      "공급압변동",
+      "유량요동"
+    ],
+    "measurements": {
+      "coating_thickness_um": 110.0
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-BAT-014-T",
+    "document_type": "TROUBLE",
+    "verification": "synthetic",
+    "title": "[MOCK] BAT-COAT B 가상 이력",
+    "source": "MOCK/battery/MOCK-BAT-014-T (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "BAT-COAT-B",
+    "cause": "웹 장력 제어 이상 가능성",
+    "evidence": [
+      "유량 일정한데 텐션 변화와 폭 편차 발생"
+    ],
+    "checks": [
+      "텐션 트렌드·두께 맵을 승인 데이터에서 비교"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "battery",
+    "equipment": "전극 코터 BC-101",
+    "configuration": "",
+    "process": "슬러리 코팅",
+    "alarm": "BAT-COAT-01",
+    "symptom": "코팅 두께 편차 증가",
+    "conditions": "슬러리 유량 안정, 웹 텐션 값 변동",
+    "quality": "전극 두께 편차",
+    "observations": "텐션 센서 추세와 도포 폭 편차 동시 관찰",
+    "product_grade": "",
+    "context_tags": [
+      "웹텐션변동",
+      "유량정상"
+    ],
+    "measurements": {
+      "coating_thickness_um": 109.0
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-BAT-014-M",
+    "document_type": "MANUAL",
+    "verification": "synthetic",
+    "title": "[MOCK] BAT-COAT B 가상 점검 안내",
+    "source": "MOCK/battery/MOCK-BAT-014-M (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "BAT-COAT-B",
+    "cause": "웹 장력 제어 이상 가능성",
+    "evidence": [
+      "유량 일정한데 텐션 변화와 폭 편차 발생"
+    ],
+    "checks": [
+      "텐션 트렌드·두께 맵을 승인 데이터에서 비교"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "battery",
+    "equipment": "전극 코터 BC-101",
+    "configuration": "",
+    "process": "슬러리 코팅",
+    "alarm": "BAT-COAT-01",
+    "symptom": "코팅 두께 편차 증가",
+    "conditions": "슬러리 유량 안정, 웹 텐션 값 변동",
+    "quality": "전극 두께 편차",
+    "observations": "텐션 센서 추세와 도포 폭 편차 동시 관찰",
+    "product_grade": "",
+    "context_tags": [
+      "웹텐션변동",
+      "유량정상"
+    ],
+    "measurements": {
+      "coating_thickness_um": 109.0
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-BAT-015-T",
+    "document_type": "TROUBLE",
+    "verification": "synthetic",
+    "title": "[MOCK] BAT-DRY A 가상 이력",
+    "source": "MOCK/battery/MOCK-BAT-015-T (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "BAT-DRY-A",
+    "cause": "건조로 온도 분포 불균일 가능성",
+    "evidence": [
+      "구역별 온도 차이와 잔류 용매 상승이 동시 관찰"
+    ],
+    "checks": [
+      "승인 온도 기록과 구간별 점검·교정 이력 비교"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "battery",
+    "equipment": "전극 건조로 BD-201",
+    "configuration": "",
+    "process": "전극 건조",
+    "alarm": "BAT-DRY-02",
+    "symptom": "전극 잔류 용매 검사값 상승",
+    "conditions": "동일 라인 속도, 건조 구간별 온도 기록 편차",
+    "quality": "잔류 용매 증가",
+    "observations": "온도 프로파일의 구역 간 편차",
+    "product_grade": "",
+    "context_tags": [
+      "건조온도편차",
+      "속도정상"
+    ],
+    "measurements": {
+      "residual_solvent_ppm": 720.0
+    },
+    "risk_level": "high"
+  },
+  {
+    "id": "MOCK-BAT-015-M",
+    "document_type": "MANUAL",
+    "verification": "synthetic",
+    "title": "[MOCK] BAT-DRY A 가상 점검 안내",
+    "source": "MOCK/battery/MOCK-BAT-015-M (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "BAT-DRY-A",
+    "cause": "건조로 온도 분포 불균일 가능성",
+    "evidence": [
+      "구역별 온도 차이와 잔류 용매 상승이 동시 관찰"
+    ],
+    "checks": [
+      "승인 온도 기록과 구간별 점검·교정 이력 비교"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "battery",
+    "equipment": "전극 건조로 BD-201",
+    "configuration": "",
+    "process": "전극 건조",
+    "alarm": "BAT-DRY-02",
+    "symptom": "전극 잔류 용매 검사값 상승",
+    "conditions": "동일 라인 속도, 건조 구간별 온도 기록 편차",
+    "quality": "잔류 용매 증가",
+    "observations": "온도 프로파일의 구역 간 편차",
+    "product_grade": "",
+    "context_tags": [
+      "건조온도편차",
+      "속도정상"
+    ],
+    "measurements": {
+      "residual_solvent_ppm": 720.0
+    },
+    "risk_level": "high"
+  },
+  {
+    "id": "MOCK-BAT-016-T",
+    "document_type": "TROUBLE",
+    "verification": "synthetic",
+    "title": "[MOCK] BAT-DRY B 가상 이력",
+    "source": "MOCK/battery/MOCK-BAT-016-T (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "BAT-DRY-B",
+    "cause": "라인 속도 변경에 따른 체류시간 변화 가능성",
+    "evidence": [
+      "라인 속도 변경 시점과 품질 변동 동시 기록"
+    ],
+    "checks": [
+      "품질팀이 승인된 속도/체류 이력과 검사값 비교"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "battery",
+    "equipment": "전극 건조로 BD-201",
+    "configuration": "",
+    "process": "전극 건조",
+    "alarm": "BAT-DRY-02",
+    "symptom": "전극 잔류 용매 검사값 상승",
+    "conditions": "온도 프로파일 유지, 라인 처리 속도 증가",
+    "quality": "잔류 용매 증가",
+    "observations": "라인 속도 상승 이후 잔류 용매 증가",
+    "product_grade": "",
+    "context_tags": [
+      "라인속도증가",
+      "온도정상"
+    ],
+    "measurements": {
+      "residual_solvent_ppm": 710.0
+    },
+    "risk_level": "high"
+  },
+  {
+    "id": "MOCK-BAT-016-M",
+    "document_type": "MANUAL",
+    "verification": "synthetic",
+    "title": "[MOCK] BAT-DRY B 가상 점검 안내",
+    "source": "MOCK/battery/MOCK-BAT-016-M (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "BAT-DRY-B",
+    "cause": "라인 속도 변경에 따른 체류시간 변화 가능성",
+    "evidence": [
+      "라인 속도 변경 시점과 품질 변동 동시 기록"
+    ],
+    "checks": [
+      "품질팀이 승인된 속도/체류 이력과 검사값 비교"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "battery",
+    "equipment": "전극 건조로 BD-201",
+    "configuration": "",
+    "process": "전극 건조",
+    "alarm": "BAT-DRY-02",
+    "symptom": "전극 잔류 용매 검사값 상승",
+    "conditions": "온도 프로파일 유지, 라인 처리 속도 증가",
+    "quality": "잔류 용매 증가",
+    "observations": "라인 속도 상승 이후 잔류 용매 증가",
+    "product_grade": "",
+    "context_tags": [
+      "라인속도증가",
+      "온도정상"
+    ],
+    "measurements": {
+      "residual_solvent_ppm": 710.0
+    },
+    "risk_level": "high"
+  },
+  {
+    "id": "MOCK-BAT-017-T",
+    "document_type": "TROUBLE",
+    "verification": "synthetic",
+    "title": "[MOCK] BAT-CAL A 가상 이력",
+    "source": "MOCK/battery/MOCK-BAT-017-T (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "BAT-CAL-A",
+    "cause": "롤 간격 제어 불안정 가능성",
+    "evidence": [
+      "갭 기록의 편차가 제품 두께 변동과 동행"
+    ],
+    "checks": [
+      "승인된 롤 갭·두께 센서 기록 대조"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "battery",
+    "equipment": "전극 압연기 BR-301",
+    "configuration": "",
+    "process": "캘린더링·압연",
+    "alarm": "BAT-CAL-03",
+    "symptom": "압연 전극 두께 편차",
+    "conditions": "롤 갭 계측 추세 불안정",
+    "quality": "두께 편차",
+    "observations": "갭 센서 값 변동과 두께 맵 패턴 일치",
+    "product_grade": "",
+    "context_tags": [
+      "롤갭변동",
+      "원단두께정상"
+    ],
+    "measurements": {
+      "calender_thickness_um": 83.0
+    },
+    "risk_level": "high"
+  },
+  {
+    "id": "MOCK-BAT-017-M",
+    "document_type": "MANUAL",
+    "verification": "synthetic",
+    "title": "[MOCK] BAT-CAL A 가상 점검 안내",
+    "source": "MOCK/battery/MOCK-BAT-017-M (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "BAT-CAL-A",
+    "cause": "롤 간격 제어 불안정 가능성",
+    "evidence": [
+      "갭 기록의 편차가 제품 두께 변동과 동행"
+    ],
+    "checks": [
+      "승인된 롤 갭·두께 센서 기록 대조"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "battery",
+    "equipment": "전극 압연기 BR-301",
+    "configuration": "",
+    "process": "캘린더링·압연",
+    "alarm": "BAT-CAL-03",
+    "symptom": "압연 전극 두께 편차",
+    "conditions": "롤 갭 계측 추세 불안정",
+    "quality": "두께 편차",
+    "observations": "갭 센서 값 변동과 두께 맵 패턴 일치",
+    "product_grade": "",
+    "context_tags": [
+      "롤갭변동",
+      "원단두께정상"
+    ],
+    "measurements": {
+      "calender_thickness_um": 83.0
+    },
+    "risk_level": "high"
+  },
+  {
+    "id": "MOCK-BAT-018-T",
+    "document_type": "TROUBLE",
+    "verification": "synthetic",
+    "title": "[MOCK] BAT-CAL B 가상 이력",
+    "source": "MOCK/battery/MOCK-BAT-018-T (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "BAT-CAL-B",
+    "cause": "유입 코팅 두께 편차 전이 가능성",
+    "evidence": [
+      "압연 전 두께 패턴과 압연 후 편차 위치 일치"
+    ],
+    "checks": [
+      "상류 코팅 두께 맵과 압연 후 결과 비교"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "battery",
+    "equipment": "전극 압연기 BR-301",
+    "configuration": "",
+    "process": "캘린더링·압연",
+    "alarm": "BAT-CAL-03",
+    "symptom": "압연 전극 두께 편차",
+    "conditions": "롤 갭 안정, 압연 전 유입 전극 두께 편차",
+    "quality": "두께 편차",
+    "observations": "상류 코팅 두께 맵에서 동일 위치 이상",
+    "product_grade": "",
+    "context_tags": [
+      "유입두께불균일",
+      "롤갭정상"
+    ],
+    "measurements": {
+      "calender_thickness_um": 82.0
+    },
+    "risk_level": "high"
+  },
+  {
+    "id": "MOCK-BAT-018-M",
+    "document_type": "MANUAL",
+    "verification": "synthetic",
+    "title": "[MOCK] BAT-CAL B 가상 점검 안내",
+    "source": "MOCK/battery/MOCK-BAT-018-M (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "BAT-CAL-B",
+    "cause": "유입 코팅 두께 편차 전이 가능성",
+    "evidence": [
+      "압연 전 두께 패턴과 압연 후 편차 위치 일치"
+    ],
+    "checks": [
+      "상류 코팅 두께 맵과 압연 후 결과 비교"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "battery",
+    "equipment": "전극 압연기 BR-301",
+    "configuration": "",
+    "process": "캘린더링·압연",
+    "alarm": "BAT-CAL-03",
+    "symptom": "압연 전극 두께 편차",
+    "conditions": "롤 갭 안정, 압연 전 유입 전극 두께 편차",
+    "quality": "두께 편차",
+    "observations": "상류 코팅 두께 맵에서 동일 위치 이상",
+    "product_grade": "",
+    "context_tags": [
+      "유입두께불균일",
+      "롤갭정상"
+    ],
+    "measurements": {
+      "calender_thickness_um": 82.0
+    },
+    "risk_level": "high"
+  },
+  {
+    "id": "MOCK-BAT-019-T",
+    "document_type": "TROUBLE",
+    "verification": "synthetic",
+    "title": "[MOCK] BAT-WELD A 가상 이력",
+    "source": "MOCK/battery/MOCK-BAT-019-T (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "BAT-WELD-A",
+    "cause": "용접 위치 정렬 편차 가능성",
+    "evidence": [
+      "정렬 검사 이상과 접합 품질 변동이 동시 발생"
+    ],
+    "checks": [
+      "승인된 비전 로그·품질 기록 검토, 현장 조작 금지"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "battery",
+    "equipment": "셀 탭 용접기 BW-401",
+    "configuration": "",
+    "process": "탭 용접",
+    "alarm": "BAT-WELD-04",
+    "symptom": "탭 접합 품질 및 저항 편차",
+    "conditions": "비전 검사에서 탭 위치 편차 감지",
+    "quality": "접합 저항 편차",
+    "observations": "용접 위치 정렬 알람과 저항 편차 시간 일치",
+    "product_grade": "",
+    "context_tags": [
+      "비전정렬오류",
+      "표면검사정상"
+    ],
+    "measurements": {
+      "weld_resistance_mohm": 1.8
+    },
+    "risk_level": "high"
+  },
+  {
+    "id": "MOCK-BAT-019-M",
+    "document_type": "MANUAL",
+    "verification": "synthetic",
+    "title": "[MOCK] BAT-WELD A 가상 점검 안내",
+    "source": "MOCK/battery/MOCK-BAT-019-M (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "BAT-WELD-A",
+    "cause": "용접 위치 정렬 편차 가능성",
+    "evidence": [
+      "정렬 검사 이상과 접합 품질 변동이 동시 발생"
+    ],
+    "checks": [
+      "승인된 비전 로그·품질 기록 검토, 현장 조작 금지"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "battery",
+    "equipment": "셀 탭 용접기 BW-401",
+    "configuration": "",
+    "process": "탭 용접",
+    "alarm": "BAT-WELD-04",
+    "symptom": "탭 접합 품질 및 저항 편차",
+    "conditions": "비전 검사에서 탭 위치 편차 감지",
+    "quality": "접합 저항 편차",
+    "observations": "용접 위치 정렬 알람과 저항 편차 시간 일치",
+    "product_grade": "",
+    "context_tags": [
+      "비전정렬오류",
+      "표면검사정상"
+    ],
+    "measurements": {
+      "weld_resistance_mohm": 1.8
+    },
+    "risk_level": "high"
+  },
+  {
+    "id": "MOCK-BAT-020-T",
+    "document_type": "TROUBLE",
+    "verification": "synthetic",
+    "title": "[MOCK] BAT-WELD B 가상 이력",
+    "source": "MOCK/battery/MOCK-BAT-020-T (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "BAT-WELD-B",
+    "cause": "탭 표면 상태 이상 가능성",
+    "evidence": [
+      "정렬 로그 정상인데 표면 검수 이력에 이상"
+    ],
+    "checks": [
+      "입고·표면 검수 기록과 배치 품질 검사 대조"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "battery",
+    "equipment": "셀 탭 용접기 BW-401",
+    "configuration": "",
+    "process": "탭 용접",
+    "alarm": "BAT-WELD-04",
+    "symptom": "탭 접합 품질 및 저항 편차",
+    "conditions": "위치 정렬 정상, 투입 자재 표면 검사 불량",
+    "quality": "접합 저항 편차",
+    "observations": "표면 오염 표시 배치에서 용접 품질 편차",
+    "product_grade": "",
+    "context_tags": [
+      "표면오염의심",
+      "정렬정상"
+    ],
+    "measurements": {
+      "weld_resistance_mohm": 1.7
+    },
+    "risk_level": "high"
+  },
+  {
+    "id": "MOCK-BAT-020-M",
+    "document_type": "MANUAL",
+    "verification": "synthetic",
+    "title": "[MOCK] BAT-WELD B 가상 점검 안내",
+    "source": "MOCK/battery/MOCK-BAT-020-M (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "BAT-WELD-B",
+    "cause": "탭 표면 상태 이상 가능성",
+    "evidence": [
+      "정렬 로그 정상인데 표면 검수 이력에 이상"
+    ],
+    "checks": [
+      "입고·표면 검수 기록과 배치 품질 검사 대조"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "battery",
+    "equipment": "셀 탭 용접기 BW-401",
+    "configuration": "",
+    "process": "탭 용접",
+    "alarm": "BAT-WELD-04",
+    "symptom": "탭 접합 품질 및 저항 편차",
+    "conditions": "위치 정렬 정상, 투입 자재 표면 검사 불량",
+    "quality": "접합 저항 편차",
+    "observations": "표면 오염 표시 배치에서 용접 품질 편차",
+    "product_grade": "",
+    "context_tags": [
+      "표면오염의심",
+      "정렬정상"
+    ],
+    "measurements": {
+      "weld_resistance_mohm": 1.7
+    },
+    "risk_level": "high"
+  },
+  {
+    "id": "MOCK-BAT-021-T",
+    "document_type": "TROUBLE",
+    "verification": "synthetic",
+    "title": "[MOCK] BAT-FORM A 가상 이력",
+    "source": "MOCK/battery/MOCK-BAT-021-T (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "BAT-FORM-A",
+    "cause": "검사 채널 접점 접촉 상태 이상 가능성",
+    "evidence": [
+      "일부 채널에만 전압 변동과 접점 저항 변화 집중"
+    ],
+    "checks": [
+      "자격자가 안전 승인된 채널 진단 로그를 검토"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "battery",
+    "equipment": "셀 화성 설비 BF-501",
+    "configuration": "",
+    "process": "화성 검사",
+    "alarm": "BAT-FORM-05",
+    "symptom": "화성 충방전 전압 편차 및 접촉 불량 알람",
+    "conditions": "셀 검사 전압 변동과 접점 이상 동시 발생",
+    "quality": "전압 편차",
+    "observations": "채널 접촉저항 경향이 일부 채널에서 상승",
+    "product_grade": "",
+    "context_tags": [
+      "채널접촉저항상승",
+      "특정채널집중"
+    ],
+    "measurements": {
+      "channel_voltage_v": 3.55
+    },
+    "risk_level": "high"
+  },
+  {
+    "id": "MOCK-BAT-021-M",
+    "document_type": "MANUAL",
+    "verification": "synthetic",
+    "title": "[MOCK] BAT-FORM A 가상 점검 안내",
+    "source": "MOCK/battery/MOCK-BAT-021-M (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "BAT-FORM-A",
+    "cause": "검사 채널 접점 접촉 상태 이상 가능성",
+    "evidence": [
+      "일부 채널에만 전압 변동과 접점 저항 변화 집중"
+    ],
+    "checks": [
+      "자격자가 안전 승인된 채널 진단 로그를 검토"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "battery",
+    "equipment": "셀 화성 설비 BF-501",
+    "configuration": "",
+    "process": "화성 검사",
+    "alarm": "BAT-FORM-05",
+    "symptom": "화성 충방전 전압 편차 및 접촉 불량 알람",
+    "conditions": "셀 검사 전압 변동과 접점 이상 동시 발생",
+    "quality": "전압 편차",
+    "observations": "채널 접촉저항 경향이 일부 채널에서 상승",
+    "product_grade": "",
+    "context_tags": [
+      "채널접촉저항상승",
+      "특정채널집중"
+    ],
+    "measurements": {
+      "channel_voltage_v": 3.55
+    },
+    "risk_level": "high"
+  },
+  {
+    "id": "MOCK-BAT-022-T",
+    "document_type": "TROUBLE",
+    "verification": "synthetic",
+    "title": "[MOCK] BAT-FORM B 가상 이력",
+    "source": "MOCK/battery/MOCK-BAT-022-T (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "BAT-FORM-B",
+    "cause": "셀 LOT 자체의 내부저항 이상 가능성",
+    "evidence": [
+      "동일 셀 LOT에서 여러 검사 채널에 같은 품질 이상"
+    ],
+    "checks": [
+      "승인된 셀 수입 검사·LOT 품질 자료 대조"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "battery",
+    "equipment": "셀 화성 설비 BF-501",
+    "configuration": "",
+    "process": "화성 검사",
+    "alarm": "BAT-FORM-05",
+    "symptom": "화성 충방전 전압 편차 및 접촉 불량 알람",
+    "conditions": "검사 채널 여러 개에 걸쳐 동일 제품 LOT 이상",
+    "quality": "전압 편차",
+    "observations": "입고/공정 이력으로 특정 셀 LOT의 내저항 상승",
+    "product_grade": "",
+    "context_tags": [
+      "특정LOT집중",
+      "다중채널"
+    ],
+    "measurements": {
+      "channel_voltage_v": 3.54
+    },
+    "risk_level": "high"
+  },
+  {
+    "id": "MOCK-BAT-022-M",
+    "document_type": "MANUAL",
+    "verification": "synthetic",
+    "title": "[MOCK] BAT-FORM B 가상 점검 안내",
+    "source": "MOCK/battery/MOCK-BAT-022-M (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "BAT-FORM-B",
+    "cause": "셀 LOT 자체의 내부저항 이상 가능성",
+    "evidence": [
+      "동일 셀 LOT에서 여러 검사 채널에 같은 품질 이상"
+    ],
+    "checks": [
+      "승인된 셀 수입 검사·LOT 품질 자료 대조"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "battery",
+    "equipment": "셀 화성 설비 BF-501",
+    "configuration": "",
+    "process": "화성 검사",
+    "alarm": "BAT-FORM-05",
+    "symptom": "화성 충방전 전압 편차 및 접촉 불량 알람",
+    "conditions": "검사 채널 여러 개에 걸쳐 동일 제품 LOT 이상",
+    "quality": "전압 편차",
+    "observations": "입고/공정 이력으로 특정 셀 LOT의 내저항 상승",
+    "product_grade": "",
+    "context_tags": [
+      "특정LOT집중",
+      "다중채널"
+    ],
+    "measurements": {
+      "channel_voltage_v": 3.54
+    },
+    "risk_level": "high"
+  },
+  {
+    "id": "MOCK-BAT-023-T",
+    "document_type": "TROUBLE",
+    "verification": "synthetic",
+    "title": "[MOCK] BAT-ROOM A 가상 이력",
+    "source": "MOCK/battery/MOCK-BAT-023-T (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "BAT-ROOM-A",
+    "cause": "제습 장치 성능 저하 가능성",
+    "evidence": [
+      "출입 기록 정상인데 제습 지표가 지속 하락"
+    ],
+    "checks": [
+      "공조 설비 담당자가 승인된 이력 화면에서 제습기 성능 기록 검토"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "battery",
+    "equipment": "건조실 공조 DR-601",
+    "configuration": "",
+    "process": "건조실 환경 관리",
+    "alarm": "BAT-ROOM-06",
+    "symptom": "건조실 노점 상승 알람",
+    "conditions": "출입 기록 안정, 제습기 성능 지표 저하",
+    "quality": "환경 노점 이탈",
+    "observations": "모의 제습기 알람 및 토출 공기 지표 이상",
+    "product_grade": "",
+    "context_tags": [
+      "제습성능저하",
+      "출입정상"
+    ],
+    "measurements": {
+      "dew_point_c": -32.0
+    },
+    "risk_level": "high"
+  },
+  {
+    "id": "MOCK-BAT-023-M",
+    "document_type": "MANUAL",
+    "verification": "synthetic",
+    "title": "[MOCK] BAT-ROOM A 가상 점검 안내",
+    "source": "MOCK/battery/MOCK-BAT-023-M (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "BAT-ROOM-A",
+    "cause": "제습 장치 성능 저하 가능성",
+    "evidence": [
+      "출입 기록 정상인데 제습 지표가 지속 하락"
+    ],
+    "checks": [
+      "공조 설비 담당자가 승인된 이력 화면에서 제습기 성능 기록 검토"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "battery",
+    "equipment": "건조실 공조 DR-601",
+    "configuration": "",
+    "process": "건조실 환경 관리",
+    "alarm": "BAT-ROOM-06",
+    "symptom": "건조실 노점 상승 알람",
+    "conditions": "출입 기록 안정, 제습기 성능 지표 저하",
+    "quality": "환경 노점 이탈",
+    "observations": "모의 제습기 알람 및 토출 공기 지표 이상",
+    "product_grade": "",
+    "context_tags": [
+      "제습성능저하",
+      "출입정상"
+    ],
+    "measurements": {
+      "dew_point_c": -32.0
+    },
+    "risk_level": "high"
+  },
+  {
+    "id": "MOCK-BAT-024-T",
+    "document_type": "TROUBLE",
+    "verification": "synthetic",
+    "title": "[MOCK] BAT-ROOM B 가상 이력",
+    "source": "MOCK/battery/MOCK-BAT-024-T (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "BAT-ROOM-B",
+    "cause": "출입문 개방에 따른 외기 유입 가능성",
+    "evidence": [
+      "제습기 성능 지표 정상이며 출입문 로그가 증가"
+    ],
+    "checks": [
+      "출입 기록과 제습기 트렌드를 승인 화면에서 비교"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "battery",
+    "equipment": "건조실 공조 DR-601",
+    "configuration": "",
+    "process": "건조실 환경 관리",
+    "alarm": "BAT-ROOM-06",
+    "symptom": "건조실 노점 상승 알람",
+    "conditions": "제습 성능 안정, 출입문 개방 빈도 증가",
+    "quality": "환경 노점 이탈",
+    "observations": "노점 이상 시점과 출입문 개방 로그 시간 일치",
+    "product_grade": "",
+    "context_tags": [
+      "출입문개방증가",
+      "제습성능정상"
+    ],
+    "measurements": {
+      "dew_point_c": -31.0
+    },
+    "risk_level": "high"
+  },
+  {
+    "id": "MOCK-BAT-024-M",
+    "document_type": "MANUAL",
+    "verification": "synthetic",
+    "title": "[MOCK] BAT-ROOM B 가상 점검 안내",
+    "source": "MOCK/battery/MOCK-BAT-024-M (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "BAT-ROOM-B",
+    "cause": "출입문 개방에 따른 외기 유입 가능성",
+    "evidence": [
+      "제습기 성능 지표 정상이며 출입문 로그가 증가"
+    ],
+    "checks": [
+      "출입 기록과 제습기 트렌드를 승인 화면에서 비교"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "battery",
+    "equipment": "건조실 공조 DR-601",
+    "configuration": "",
+    "process": "건조실 환경 관리",
+    "alarm": "BAT-ROOM-06",
+    "symptom": "건조실 노점 상승 알람",
+    "conditions": "제습 성능 안정, 출입문 개방 빈도 증가",
+    "quality": "환경 노점 이탈",
+    "observations": "노점 이상 시점과 출입문 개방 로그 시간 일치",
+    "product_grade": "",
+    "context_tags": [
+      "출입문개방증가",
+      "제습성능정상"
+    ],
+    "measurements": {
+      "dew_point_c": -31.0
+    },
+    "risk_level": "high"
+  },
+  {
+    "id": "MOCK-LUB-025-T",
+    "document_type": "TROUBLE",
+    "verification": "synthetic",
+    "title": "[MOCK] LUB-XMIX C 가상 이력",
+    "source": "MOCK/lubricants/MOCK-LUB-025-T (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "LUB-XMIX-C",
+    "cause": "교반기 축계 상태 이상 가능성",
+    "evidence": [
+      "모의 진동 증가와 혼합 품질 편차가 함께 관찰됨"
+    ],
+    "checks": [
+      "승인된 진동·정비이력·혼합 품질 기록 비교"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "lubricants",
+    "equipment": "혼합탱크 MX-702",
+    "configuration": "",
+    "process": "가열·혼합",
+    "alarm": "LUB-MIX-VIB-07",
+    "symptom": "교반기 진동 증가와 혼합 균일도 저하",
+    "conditions": "장시간 가동 후 교반기 진동 트렌드 상승",
+    "quality": "균일도 편차",
+    "observations": "진동 경향과 배치 불균일 발생 시점 일치",
+    "product_grade": "",
+    "context_tags": [
+      "교반기진동증가",
+      "장시간운전"
+    ],
+    "measurements": {
+      "agitator_vibration_mm_s": 5.8
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-LUB-025-M",
+    "document_type": "MANUAL",
+    "verification": "synthetic",
+    "title": "[MOCK] LUB-XMIX C 가상 점검 안내",
+    "source": "MOCK/lubricants/MOCK-LUB-025-M (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "LUB-XMIX-C",
+    "cause": "교반기 축계 상태 이상 가능성",
+    "evidence": [
+      "모의 진동 증가와 혼합 품질 편차가 함께 관찰됨"
+    ],
+    "checks": [
+      "승인된 진동·정비이력·혼합 품질 기록 비교"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "lubricants",
+    "equipment": "혼합탱크 MX-702",
+    "configuration": "",
+    "process": "가열·혼합",
+    "alarm": "LUB-MIX-VIB-07",
+    "symptom": "교반기 진동 증가와 혼합 균일도 저하",
+    "conditions": "장시간 가동 후 교반기 진동 트렌드 상승",
+    "quality": "균일도 편차",
+    "observations": "진동 경향과 배치 불균일 발생 시점 일치",
+    "product_grade": "",
+    "context_tags": [
+      "교반기진동증가",
+      "장시간운전"
+    ],
+    "measurements": {
+      "agitator_vibration_mm_s": 5.8
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-LUB-026-T",
+    "document_type": "TROUBLE",
+    "verification": "synthetic",
+    "title": "[MOCK] LUB-XHEAT C 가상 이력",
+    "source": "MOCK/lubricants/MOCK-LUB-026-T (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "LUB-XHEAT-C",
+    "cause": "가열 계통 열전달 성능 저하 가능성",
+    "evidence": [
+      "배치 가열시간과 온도 차 트렌드가 동시에 변화"
+    ],
+    "checks": [
+      "HMI 온도센서·열교환 기록·교정이력 확인"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "lubricants",
+    "equipment": "혼합탱크 열교환기 HT-703",
+    "configuration": "",
+    "process": "가열·혼합",
+    "alarm": "LUB-HEAT-08",
+    "symptom": "혼합 완료시간 지연과 온도편차",
+    "conditions": "열교환기 입출구 온도 차 감소",
+    "quality": "혼합시간 초과",
+    "observations": "가열 구간 트렌드가 목표 조건에 도달하지 못함",
+    "product_grade": "",
+    "context_tags": [
+      "열전달저하",
+      "가열시간증가"
+    ],
+    "measurements": {
+      "heat_delta_c": 8.5
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-LUB-026-M",
+    "document_type": "MANUAL",
+    "verification": "synthetic",
+    "title": "[MOCK] LUB-XHEAT C 가상 점검 안내",
+    "source": "MOCK/lubricants/MOCK-LUB-026-M (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "LUB-XHEAT-C",
+    "cause": "가열 계통 열전달 성능 저하 가능성",
+    "evidence": [
+      "배치 가열시간과 온도 차 트렌드가 동시에 변화"
+    ],
+    "checks": [
+      "HMI 온도센서·열교환 기록·교정이력 확인"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "lubricants",
+    "equipment": "혼합탱크 열교환기 HT-703",
+    "configuration": "",
+    "process": "가열·혼합",
+    "alarm": "LUB-HEAT-08",
+    "symptom": "혼합 완료시간 지연과 온도편차",
+    "conditions": "열교환기 입출구 온도 차 감소",
+    "quality": "혼합시간 초과",
+    "observations": "가열 구간 트렌드가 목표 조건에 도달하지 못함",
+    "product_grade": "",
+    "context_tags": [
+      "열전달저하",
+      "가열시간증가"
+    ],
+    "measurements": {
+      "heat_delta_c": 8.5
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-LUB-027-T",
+    "document_type": "TROUBLE",
+    "verification": "synthetic",
+    "title": "[MOCK] LUB-XSTORE C 가상 이력",
+    "source": "MOCK/lubricants/MOCK-LUB-027-T (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "LUB-XSTORE-C",
+    "cause": "입고·이송 과정의 이물 유입 가능성",
+    "evidence": [
+      "입고 시점과 오염도 증가 시점이 겹침"
+    ],
+    "checks": [
+      "입고 품질 성적서·이송라인 점검 기록 검토"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "lubricants",
+    "equipment": "원료 탱크 TK-704",
+    "configuration": "",
+    "process": "원료 저장",
+    "alarm": "LUB-PARTICLE-09",
+    "symptom": "원료 입자 오염도 증가",
+    "conditions": "입고 원료 이송 후 첫 배치 입자 증가",
+    "quality": "입자수 증가",
+    "observations": "입고 샘플과 탱크 샘플에서 유사한 입자 패턴",
+    "product_grade": "",
+    "context_tags": [
+      "입고직후",
+      "입자오염"
+    ],
+    "measurements": {
+      "particle_count_mock": 340.0
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-LUB-027-M",
+    "document_type": "MANUAL",
+    "verification": "synthetic",
+    "title": "[MOCK] LUB-XSTORE C 가상 점검 안내",
+    "source": "MOCK/lubricants/MOCK-LUB-027-M (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "LUB-XSTORE-C",
+    "cause": "입고·이송 과정의 이물 유입 가능성",
+    "evidence": [
+      "입고 시점과 오염도 증가 시점이 겹침"
+    ],
+    "checks": [
+      "입고 품질 성적서·이송라인 점검 기록 검토"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "lubricants",
+    "equipment": "원료 탱크 TK-704",
+    "configuration": "",
+    "process": "원료 저장",
+    "alarm": "LUB-PARTICLE-09",
+    "symptom": "원료 입자 오염도 증가",
+    "conditions": "입고 원료 이송 후 첫 배치 입자 증가",
+    "quality": "입자수 증가",
+    "observations": "입고 샘플과 탱크 샘플에서 유사한 입자 패턴",
+    "product_grade": "",
+    "context_tags": [
+      "입고직후",
+      "입자오염"
+    ],
+    "measurements": {
+      "particle_count_mock": 340.0
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-LUB-028-T",
+    "document_type": "TROUBLE",
+    "verification": "synthetic",
+    "title": "[MOCK] LUB-XTRANS C 가상 이력",
+    "source": "MOCK/lubricants/MOCK-LUB-028-T (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "LUB-XTRANS-C",
+    "cause": "흡입측 공기 유입 또는 공동현상 가능성",
+    "evidence": [
+      "흡입압 요동과 유량 변화가 동행"
+    ],
+    "checks": [
+      "흡입압/유량 이력과 배관 점검 로그를 안전하게 대조"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "lubricants",
+    "equipment": "이송펌프 PU-705",
+    "configuration": "",
+    "process": "원료 이송",
+    "alarm": "LUB-SUCTION-10",
+    "symptom": "이송유량 맥동과 펌프 흡입 이상 소음",
+    "conditions": "수위는 정상이나 흡입압 주기적 변동",
+    "quality": "유량 불안정",
+    "observations": "흡입 구간 압력 요동이 재현되는 모의 추세",
+    "product_grade": "",
+    "context_tags": [
+      "흡입압요동",
+      "수위정상"
+    ],
+    "measurements": {
+      "suction_pressure_kpa": 53.0
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-LUB-028-M",
+    "document_type": "MANUAL",
+    "verification": "synthetic",
+    "title": "[MOCK] LUB-XTRANS C 가상 점검 안내",
+    "source": "MOCK/lubricants/MOCK-LUB-028-M (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "LUB-XTRANS-C",
+    "cause": "흡입측 공기 유입 또는 공동현상 가능성",
+    "evidence": [
+      "흡입압 요동과 유량 변화가 동행"
+    ],
+    "checks": [
+      "흡입압/유량 이력과 배관 점검 로그를 안전하게 대조"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "lubricants",
+    "equipment": "이송펌프 PU-705",
+    "configuration": "",
+    "process": "원료 이송",
+    "alarm": "LUB-SUCTION-10",
+    "symptom": "이송유량 맥동과 펌프 흡입 이상 소음",
+    "conditions": "수위는 정상이나 흡입압 주기적 변동",
+    "quality": "유량 불안정",
+    "observations": "흡입 구간 압력 요동이 재현되는 모의 추세",
+    "product_grade": "",
+    "context_tags": [
+      "흡입압요동",
+      "수위정상"
+    ],
+    "measurements": {
+      "suction_pressure_kpa": 53.0
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-LUB-029-T",
+    "document_type": "TROUBLE",
+    "verification": "synthetic",
+    "title": "[MOCK] LUB-XDOSE C 가상 이력",
+    "source": "MOCK/lubricants/MOCK-LUB-029-T (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "LUB-XDOSE-C",
+    "cause": "계량 센서 장기 드리프트 가능성",
+    "evidence": [
+      "동일 계량설비에 한정된 편차 반복"
+    ],
+    "checks": [
+      "검교정 기록과 독립 중량 검증자료를 품질팀에 요청"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "lubricants",
+    "equipment": "첨가제 계량기 DS-706",
+    "configuration": "",
+    "process": "원료 계량",
+    "alarm": "LUB-DOSE-11",
+    "symptom": "첨가제 투입량 반복 편차",
+    "conditions": "여러 배치에서 동일 방향의 계량 오차",
+    "quality": "레시피 편차",
+    "observations": "검교정 이력과 배치별 투입 기록 간 편차 증가",
+    "product_grade": "",
+    "context_tags": [
+      "반복계량편차",
+      "센서교정만료"
+    ],
+    "measurements": {
+      "dosing_deviation_pct": 2.3
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-LUB-029-M",
+    "document_type": "MANUAL",
+    "verification": "synthetic",
+    "title": "[MOCK] LUB-XDOSE C 가상 점검 안내",
+    "source": "MOCK/lubricants/MOCK-LUB-029-M (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "LUB-XDOSE-C",
+    "cause": "계량 센서 장기 드리프트 가능성",
+    "evidence": [
+      "동일 계량설비에 한정된 편차 반복"
+    ],
+    "checks": [
+      "검교정 기록과 독립 중량 검증자료를 품질팀에 요청"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "lubricants",
+    "equipment": "첨가제 계량기 DS-706",
+    "configuration": "",
+    "process": "원료 계량",
+    "alarm": "LUB-DOSE-11",
+    "symptom": "첨가제 투입량 반복 편차",
+    "conditions": "여러 배치에서 동일 방향의 계량 오차",
+    "quality": "레시피 편차",
+    "observations": "검교정 이력과 배치별 투입 기록 간 편차 증가",
+    "product_grade": "",
+    "context_tags": [
+      "반복계량편차",
+      "센서교정만료"
+    ],
+    "measurements": {
+      "dosing_deviation_pct": 2.3
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-LUB-030-T",
+    "document_type": "TROUBLE",
+    "verification": "synthetic",
+    "title": "[MOCK] LUB-XFILT C 가상 이력",
+    "source": "MOCK/lubricants/MOCK-LUB-030-T (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "LUB-XFILT-C",
+    "cause": "차압 센서 계측 드리프트 가능성",
+    "evidence": [
+      "공정 유량·온도 정상에서 계측값만 변동"
+    ],
+    "checks": [
+      "승인 HMI에서 이중센서 트렌드·교정이력 검토"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "lubricants",
+    "equipment": "정밀 필터 PF-707",
+    "configuration": "",
+    "process": "정밀 여과",
+    "alarm": "LUB-FILTER-SENSOR-12",
+    "symptom": "필터 차압 알람 증가",
+    "conditions": "유량 정상인데 단일 차압 센서 값만 급변",
+    "quality": "차압 감지 불일치",
+    "observations": "예비 센서와 주 센서 값이 불일치",
+    "product_grade": "",
+    "context_tags": [
+      "차압센서불일치",
+      "유량정상"
+    ],
+    "measurements": {
+      "filter_dp_kpa": 102.0
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-LUB-030-M",
+    "document_type": "MANUAL",
+    "verification": "synthetic",
+    "title": "[MOCK] LUB-XFILT C 가상 점검 안내",
+    "source": "MOCK/lubricants/MOCK-LUB-030-M (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "LUB-XFILT-C",
+    "cause": "차압 센서 계측 드리프트 가능성",
+    "evidence": [
+      "공정 유량·온도 정상에서 계측값만 변동"
+    ],
+    "checks": [
+      "승인 HMI에서 이중센서 트렌드·교정이력 검토"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "lubricants",
+    "equipment": "정밀 필터 PF-707",
+    "configuration": "",
+    "process": "정밀 여과",
+    "alarm": "LUB-FILTER-SENSOR-12",
+    "symptom": "필터 차압 알람 증가",
+    "conditions": "유량 정상인데 단일 차압 센서 값만 급변",
+    "quality": "차압 감지 불일치",
+    "observations": "예비 센서와 주 센서 값이 불일치",
+    "product_grade": "",
+    "context_tags": [
+      "차압센서불일치",
+      "유량정상"
+    ],
+    "measurements": {
+      "filter_dp_kpa": 102.0
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-LUB-031-T",
+    "document_type": "TROUBLE",
+    "verification": "synthetic",
+    "title": "[MOCK] LUB-XFILL C 가상 이력",
+    "source": "MOCK/lubricants/MOCK-LUB-031-T (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "LUB-XFILL-C",
+    "cause": "컨베이어 이송 불균일 가능성",
+    "evidence": [
+      "병목 발생 위치가 포장 이송부에 집중"
+    ],
+    "checks": [
+      "안전한 설비 상태 화면·이송 알람·보전 기록 대조"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "lubricants",
+    "equipment": "충전 컨베이어 PK-708",
+    "configuration": "",
+    "process": "충전·포장",
+    "alarm": "LUB-PACK-13",
+    "symptom": "충전라인 정체와 간헐 정지",
+    "conditions": "충전량은 정상인데 컨베이어 대기량 누적",
+    "quality": "처리량 저하",
+    "observations": "컨베이어 이송 경고와 대기량 증가가 동시 발생",
+    "product_grade": "",
+    "context_tags": [
+      "포장정체",
+      "이송알람"
+    ],
+    "measurements": {
+      "conveyor_queue_units": 37.0
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-LUB-031-M",
+    "document_type": "MANUAL",
+    "verification": "synthetic",
+    "title": "[MOCK] LUB-XFILL C 가상 점검 안내",
+    "source": "MOCK/lubricants/MOCK-LUB-031-M (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "LUB-XFILL-C",
+    "cause": "컨베이어 이송 불균일 가능성",
+    "evidence": [
+      "병목 발생 위치가 포장 이송부에 집중"
+    ],
+    "checks": [
+      "안전한 설비 상태 화면·이송 알람·보전 기록 대조"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "lubricants",
+    "equipment": "충전 컨베이어 PK-708",
+    "configuration": "",
+    "process": "충전·포장",
+    "alarm": "LUB-PACK-13",
+    "symptom": "충전라인 정체와 간헐 정지",
+    "conditions": "충전량은 정상인데 컨베이어 대기량 누적",
+    "quality": "처리량 저하",
+    "observations": "컨베이어 이송 경고와 대기량 증가가 동시 발생",
+    "product_grade": "",
+    "context_tags": [
+      "포장정체",
+      "이송알람"
+    ],
+    "measurements": {
+      "conveyor_queue_units": 37.0
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-LUB-032-T",
+    "document_type": "TROUBLE",
+    "verification": "synthetic",
+    "title": "[MOCK] LUB-XQC C 가상 이력",
+    "source": "MOCK/lubricants/MOCK-LUB-032-T (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "LUB-XQC-C",
+    "cause": "시료 채취·용기 오염에 따른 변동 가능성",
+    "evidence": [
+      "동일 배치 상이한 시료에서 반복 편차"
+    ],
+    "checks": [
+      "시료 추적표·용기 세정·시험 장비 기록 확인"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "lubricants",
+    "equipment": "완제품 QC 분석기 QC-709",
+    "configuration": "",
+    "process": "품질 시험",
+    "alarm": "LUB-QC-SAMPLE-14",
+    "symptom": "품질 시험 결과 간 불일치",
+    "conditions": "동일 배치 재채취 시 결과 편차가 커짐",
+    "quality": "시험 재현성 저하",
+    "observations": "샘플 채취 절차 변경 뒤 편차 증가",
+    "product_grade": "",
+    "context_tags": [
+      "시료재현성불량",
+      "채취절차변경"
+    ],
+    "measurements": {
+      "qc_repeatability_pct": 3.6
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-LUB-032-M",
+    "document_type": "MANUAL",
+    "verification": "synthetic",
+    "title": "[MOCK] LUB-XQC C 가상 점검 안내",
+    "source": "MOCK/lubricants/MOCK-LUB-032-M (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "LUB-XQC-C",
+    "cause": "시료 채취·용기 오염에 따른 변동 가능성",
+    "evidence": [
+      "동일 배치 상이한 시료에서 반복 편차"
+    ],
+    "checks": [
+      "시료 추적표·용기 세정·시험 장비 기록 확인"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "lubricants",
+    "equipment": "완제품 QC 분석기 QC-709",
+    "configuration": "",
+    "process": "품질 시험",
+    "alarm": "LUB-QC-SAMPLE-14",
+    "symptom": "품질 시험 결과 간 불일치",
+    "conditions": "동일 배치 재채취 시 결과 편차가 커짐",
+    "quality": "시험 재현성 저하",
+    "observations": "샘플 채취 절차 변경 뒤 편차 증가",
+    "product_grade": "",
+    "context_tags": [
+      "시료재현성불량",
+      "채취절차변경"
+    ],
+    "measurements": {
+      "qc_repeatability_pct": 3.6
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-BAT-033-T",
+    "document_type": "TROUBLE",
+    "verification": "synthetic",
+    "title": "[MOCK] BAT-XMIX C 가상 이력",
+    "source": "MOCK/battery/MOCK-BAT-033-T (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "BAT-XMIX-C",
+    "cause": "슬러리 응집 및 분산 불균일 가능성",
+    "evidence": [
+      "혼합 로그와 입자 분포 경향이 함께 변화"
+    ],
+    "checks": [
+      "승인 검사 데이터·혼합 이력·분산 검사 결과 검토"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "battery",
+    "equipment": "전극 슬러리 믹서 SM-702",
+    "configuration": "",
+    "process": "슬러리 혼합",
+    "alarm": "BAT-AGG-07",
+    "symptom": "슬러리 분산 균일도 저하",
+    "conditions": "슬러리 점도 분포 변화와 입자 응집 지표 상승",
+    "quality": "분산 균일도 감소",
+    "observations": "모의 검사에서 분산 불균일이 반복됨",
+    "product_grade": "",
+    "context_tags": [
+      "응집증가",
+      "분산불균일"
+    ],
+    "measurements": {
+      "slurry_dispersion_index": 68.0
+    },
+    "risk_level": "high"
+  },
+  {
+    "id": "MOCK-BAT-033-M",
+    "document_type": "MANUAL",
+    "verification": "synthetic",
+    "title": "[MOCK] BAT-XMIX C 가상 점검 안내",
+    "source": "MOCK/battery/MOCK-BAT-033-M (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "BAT-XMIX-C",
+    "cause": "슬러리 응집 및 분산 불균일 가능성",
+    "evidence": [
+      "혼합 로그와 입자 분포 경향이 함께 변화"
+    ],
+    "checks": [
+      "승인 검사 데이터·혼합 이력·분산 검사 결과 검토"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "battery",
+    "equipment": "전극 슬러리 믹서 SM-702",
+    "configuration": "",
+    "process": "슬러리 혼합",
+    "alarm": "BAT-AGG-07",
+    "symptom": "슬러리 분산 균일도 저하",
+    "conditions": "슬러리 점도 분포 변화와 입자 응집 지표 상승",
+    "quality": "분산 균일도 감소",
+    "observations": "모의 검사에서 분산 불균일이 반복됨",
+    "product_grade": "",
+    "context_tags": [
+      "응집증가",
+      "분산불균일"
+    ],
+    "measurements": {
+      "slurry_dispersion_index": 68.0
+    },
+    "risk_level": "high"
+  },
+  {
+    "id": "MOCK-BAT-034-T",
+    "document_type": "TROUBLE",
+    "verification": "synthetic",
+    "title": "[MOCK] BAT-XCOAT C 가상 이력",
+    "source": "MOCK/battery/MOCK-BAT-034-T (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "BAT-XCOAT-C",
+    "cause": "코팅액 기포/탈포 불충분 가능성",
+    "evidence": [
+      "기포 흔적과 광학검사 핀홀 위치가 겹침"
+    ],
+    "checks": [
+      "AOI 이미지·슬러리 탈포 기록을 승인 화면에서 비교"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "battery",
+    "equipment": "전극 코터 CT-703",
+    "configuration": "",
+    "process": "전극 코팅",
+    "alarm": "BAT-PINHOLE-08",
+    "symptom": "코팅 핀홀 결함 증가",
+    "conditions": "유량 안정이나 가스 포획 징후 확인",
+    "quality": "표면 결함",
+    "observations": "광학검사에 작은 핀홀 군집 발생",
+    "product_grade": "",
+    "context_tags": [
+      "코팅핀홀",
+      "탈포이력변동"
+    ],
+    "measurements": {
+      "coating_pinholes_per_m2": 11.0
+    },
+    "risk_level": "high"
+  },
+  {
+    "id": "MOCK-BAT-034-M",
+    "document_type": "MANUAL",
+    "verification": "synthetic",
+    "title": "[MOCK] BAT-XCOAT C 가상 점검 안내",
+    "source": "MOCK/battery/MOCK-BAT-034-M (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "BAT-XCOAT-C",
+    "cause": "코팅액 기포/탈포 불충분 가능성",
+    "evidence": [
+      "기포 흔적과 광학검사 핀홀 위치가 겹침"
+    ],
+    "checks": [
+      "AOI 이미지·슬러리 탈포 기록을 승인 화면에서 비교"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "battery",
+    "equipment": "전극 코터 CT-703",
+    "configuration": "",
+    "process": "전극 코팅",
+    "alarm": "BAT-PINHOLE-08",
+    "symptom": "코팅 핀홀 결함 증가",
+    "conditions": "유량 안정이나 가스 포획 징후 확인",
+    "quality": "표면 결함",
+    "observations": "광학검사에 작은 핀홀 군집 발생",
+    "product_grade": "",
+    "context_tags": [
+      "코팅핀홀",
+      "탈포이력변동"
+    ],
+    "measurements": {
+      "coating_pinholes_per_m2": 11.0
+    },
+    "risk_level": "high"
+  },
+  {
+    "id": "MOCK-BAT-035-T",
+    "document_type": "TROUBLE",
+    "verification": "synthetic",
+    "title": "[MOCK] BAT-XDRY C 가상 이력",
+    "source": "MOCK/battery/MOCK-BAT-035-T (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "BAT-XDRY-C",
+    "cause": "건조 스트레스/바인더 이동 가능성",
+    "evidence": [
+      "균열 발생 시점과 존별 건조 추세가 동행"
+    ],
+    "checks": [
+      "건조 프로파일·광학검사 이력 검토, 조작 금지"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "battery",
+    "equipment": "전극 건조로 OV-704",
+    "configuration": "",
+    "process": "전극 건조",
+    "alarm": "BAT-CRACK-09",
+    "symptom": "전극 건조 표면 미세 균열 증가",
+    "conditions": "건조 온도 프로파일 편차가 큰 구간 발생",
+    "quality": "코팅 표면 균열",
+    "observations": "코팅면 미세 균열과 건조 존 이력이 함께 변화",
+    "product_grade": "",
+    "context_tags": [
+      "미세균열",
+      "건조온도변동"
+    ],
+    "measurements": {
+      "oven_zone_delta_c": 14.0
+    },
+    "risk_level": "high"
+  },
+  {
+    "id": "MOCK-BAT-035-M",
+    "document_type": "MANUAL",
+    "verification": "synthetic",
+    "title": "[MOCK] BAT-XDRY C 가상 점검 안내",
+    "source": "MOCK/battery/MOCK-BAT-035-M (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "BAT-XDRY-C",
+    "cause": "건조 스트레스/바인더 이동 가능성",
+    "evidence": [
+      "균열 발생 시점과 존별 건조 추세가 동행"
+    ],
+    "checks": [
+      "건조 프로파일·광학검사 이력 검토, 조작 금지"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "battery",
+    "equipment": "전극 건조로 OV-704",
+    "configuration": "",
+    "process": "전극 건조",
+    "alarm": "BAT-CRACK-09",
+    "symptom": "전극 건조 표면 미세 균열 증가",
+    "conditions": "건조 온도 프로파일 편차가 큰 구간 발생",
+    "quality": "코팅 표면 균열",
+    "observations": "코팅면 미세 균열과 건조 존 이력이 함께 변화",
+    "product_grade": "",
+    "context_tags": [
+      "미세균열",
+      "건조온도변동"
+    ],
+    "measurements": {
+      "oven_zone_delta_c": 14.0
+    },
+    "risk_level": "high"
+  },
+  {
+    "id": "MOCK-BAT-036-T",
+    "document_type": "TROUBLE",
+    "verification": "synthetic",
+    "title": "[MOCK] BAT-XCAL C 가상 이력",
+    "source": "MOCK/battery/MOCK-BAT-036-T (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "BAT-XCAL-C",
+    "cause": "롤 정렬·표면 상태 이상 가능성",
+    "evidence": [
+      "특정 폭 위치에 두께 불균형 패턴 반복"
+    ],
+    "checks": [
+      "롤 갭 트렌드·폭별 두께 맵·보전 기록 비교"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "battery",
+    "equipment": "전극 압연기 CL-705",
+    "configuration": "",
+    "process": "압연",
+    "alarm": "BAT-ROLL-10",
+    "symptom": "압연 폭 방향 두께 편차",
+    "conditions": "좌·우 측정 갭 추세에 차이 발생",
+    "quality": "두께 불균일",
+    "observations": "폭 방향 두께맵 편차가 일정 위치에서 반복",
+    "product_grade": "",
+    "context_tags": [
+      "폭방향편차",
+      "롤갭좌우차"
+    ],
+    "measurements": {
+      "width_thickness_delta_um": 11.0
+    },
+    "risk_level": "high"
+  },
+  {
+    "id": "MOCK-BAT-036-M",
+    "document_type": "MANUAL",
+    "verification": "synthetic",
+    "title": "[MOCK] BAT-XCAL C 가상 점검 안내",
+    "source": "MOCK/battery/MOCK-BAT-036-M (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "BAT-XCAL-C",
+    "cause": "롤 정렬·표면 상태 이상 가능성",
+    "evidence": [
+      "특정 폭 위치에 두께 불균형 패턴 반복"
+    ],
+    "checks": [
+      "롤 갭 트렌드·폭별 두께 맵·보전 기록 비교"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "battery",
+    "equipment": "전극 압연기 CL-705",
+    "configuration": "",
+    "process": "압연",
+    "alarm": "BAT-ROLL-10",
+    "symptom": "압연 폭 방향 두께 편차",
+    "conditions": "좌·우 측정 갭 추세에 차이 발생",
+    "quality": "두께 불균일",
+    "observations": "폭 방향 두께맵 편차가 일정 위치에서 반복",
+    "product_grade": "",
+    "context_tags": [
+      "폭방향편차",
+      "롤갭좌우차"
+    ],
+    "measurements": {
+      "width_thickness_delta_um": 11.0
+    },
+    "risk_level": "high"
+  },
+  {
+    "id": "MOCK-BAT-037-T",
+    "document_type": "TROUBLE",
+    "verification": "synthetic",
+    "title": "[MOCK] BAT-XSLIT C 가상 이력",
+    "source": "MOCK/battery/MOCK-BAT-037-T (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "BAT-XSLIT-C",
+    "cause": "슬리팅 블레이드 마모 가능성",
+    "evidence": [
+      "칼날 누적 사용량과 절단면 결함이 동행"
+    ],
+    "checks": [
+      "절단면 검사·블레이드 교체 이력 확인, 설비 접근 금지"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "battery",
+    "equipment": "슬리팅 장비 SL-706",
+    "configuration": "",
+    "process": "슬리팅",
+    "alarm": "BAT-BURR-11",
+    "symptom": "전극 절단 버 증가",
+    "conditions": "절단 길이 누적에 따라 버 발생률 증가",
+    "quality": "절단면 품질 이상",
+    "observations": "AOI 절단면 이미지에서 가장자리 결함 확대",
+    "product_grade": "",
+    "context_tags": [
+      "슬리팅버증가",
+      "절단길이누적"
+    ],
+    "measurements": {
+      "edge_burr_mock_um": 9.4
+    },
+    "risk_level": "high"
+  },
+  {
+    "id": "MOCK-BAT-037-M",
+    "document_type": "MANUAL",
+    "verification": "synthetic",
+    "title": "[MOCK] BAT-XSLIT C 가상 점검 안내",
+    "source": "MOCK/battery/MOCK-BAT-037-M (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "BAT-XSLIT-C",
+    "cause": "슬리팅 블레이드 마모 가능성",
+    "evidence": [
+      "칼날 누적 사용량과 절단면 결함이 동행"
+    ],
+    "checks": [
+      "절단면 검사·블레이드 교체 이력 확인, 설비 접근 금지"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "battery",
+    "equipment": "슬리팅 장비 SL-706",
+    "configuration": "",
+    "process": "슬리팅",
+    "alarm": "BAT-BURR-11",
+    "symptom": "전극 절단 버 증가",
+    "conditions": "절단 길이 누적에 따라 버 발생률 증가",
+    "quality": "절단면 품질 이상",
+    "observations": "AOI 절단면 이미지에서 가장자리 결함 확대",
+    "product_grade": "",
+    "context_tags": [
+      "슬리팅버증가",
+      "절단길이누적"
+    ],
+    "measurements": {
+      "edge_burr_mock_um": 9.4
+    },
+    "risk_level": "high"
+  },
+  {
+    "id": "MOCK-BAT-038-T",
+    "document_type": "TROUBLE",
+    "verification": "synthetic",
+    "title": "[MOCK] BAT-XROOM C 가상 이력",
+    "source": "MOCK/battery/MOCK-BAT-038-T (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "BAT-XROOM-C",
+    "cause": "공조 제습 공급 계통 성능 저하 가능성",
+    "evidence": [
+      "출입 로그가 안정된 상황에서 제습계통 이상"
+    ],
+    "checks": [
+      "승인 공조 로그·필터 이력·노점 추세 검토"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "battery",
+    "equipment": "건조실 제습 공조 DR-707",
+    "configuration": "",
+    "process": "건조실·조립",
+    "alarm": "BAT-DEW-12",
+    "symptom": "건조실 노점 상승과 배치 보류",
+    "conditions": "공조 필터 차압 증가와 노점 회복 지연",
+    "quality": "환경 수분 관리 이탈",
+    "observations": "제습 성능 지표 및 여과 차압 동시 변동",
+    "product_grade": "",
+    "context_tags": [
+      "노점상승",
+      "공조차압상승"
+    ],
+    "measurements": {
+      "dew_point_c": -31.0
+    },
+    "risk_level": "high"
+  },
+  {
+    "id": "MOCK-BAT-038-M",
+    "document_type": "MANUAL",
+    "verification": "synthetic",
+    "title": "[MOCK] BAT-XROOM C 가상 점검 안내",
+    "source": "MOCK/battery/MOCK-BAT-038-M (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "BAT-XROOM-C",
+    "cause": "공조 제습 공급 계통 성능 저하 가능성",
+    "evidence": [
+      "출입 로그가 안정된 상황에서 제습계통 이상"
+    ],
+    "checks": [
+      "승인 공조 로그·필터 이력·노점 추세 검토"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "battery",
+    "equipment": "건조실 제습 공조 DR-707",
+    "configuration": "",
+    "process": "건조실·조립",
+    "alarm": "BAT-DEW-12",
+    "symptom": "건조실 노점 상승과 배치 보류",
+    "conditions": "공조 필터 차압 증가와 노점 회복 지연",
+    "quality": "환경 수분 관리 이탈",
+    "observations": "제습 성능 지표 및 여과 차압 동시 변동",
+    "product_grade": "",
+    "context_tags": [
+      "노점상승",
+      "공조차압상승"
+    ],
+    "measurements": {
+      "dew_point_c": -31.0
+    },
+    "risk_level": "high"
+  },
+  {
+    "id": "MOCK-BAT-039-T",
+    "document_type": "TROUBLE",
+    "verification": "synthetic",
+    "title": "[MOCK] BAT-XELEC C 가상 이력",
+    "source": "MOCK/battery/MOCK-BAT-039-T (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "BAT-XELEC-C",
+    "cause": "주입 계량계 성능 이상 가능성",
+    "evidence": [
+      "주입 이력과 QC 질량 편차가 동행"
+    ],
+    "checks": [
+      "승인된 계량·LOT 품질 기록만 비교, 현장 작업 금지"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "battery",
+    "equipment": "전해액 주입기 EL-708",
+    "configuration": "",
+    "process": "전해액 주입",
+    "alarm": "BAT-ELFILL-13",
+    "symptom": "셀별 전해액 주입 질량 편차",
+    "conditions": "주입기 질량 계측 변동과 동일 LOT에서 편차",
+    "quality": "주입 중량 편차",
+    "observations": "검증된 기록상 주입 질량의 반복 오차",
+    "product_grade": "",
+    "context_tags": [
+      "주입질량편차",
+      "계량이력변동"
+    ],
+    "measurements": {
+      "electrolyte_fill_deviation_g": 0.5
+    },
+    "risk_level": "high"
+  },
+  {
+    "id": "MOCK-BAT-039-M",
+    "document_type": "MANUAL",
+    "verification": "synthetic",
+    "title": "[MOCK] BAT-XELEC C 가상 점검 안내",
+    "source": "MOCK/battery/MOCK-BAT-039-M (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "BAT-XELEC-C",
+    "cause": "주입 계량계 성능 이상 가능성",
+    "evidence": [
+      "주입 이력과 QC 질량 편차가 동행"
+    ],
+    "checks": [
+      "승인된 계량·LOT 품질 기록만 비교, 현장 작업 금지"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "battery",
+    "equipment": "전해액 주입기 EL-708",
+    "configuration": "",
+    "process": "전해액 주입",
+    "alarm": "BAT-ELFILL-13",
+    "symptom": "셀별 전해액 주입 질량 편차",
+    "conditions": "주입기 질량 계측 변동과 동일 LOT에서 편차",
+    "quality": "주입 중량 편차",
+    "observations": "검증된 기록상 주입 질량의 반복 오차",
+    "product_grade": "",
+    "context_tags": [
+      "주입질량편차",
+      "계량이력변동"
+    ],
+    "measurements": {
+      "electrolyte_fill_deviation_g": 0.5
+    },
+    "risk_level": "high"
+  },
+  {
+    "id": "MOCK-BAT-040-T",
+    "document_type": "TROUBLE",
+    "verification": "synthetic",
+    "title": "[MOCK] BAT-XINSP C 가상 이력",
+    "source": "MOCK/battery/MOCK-BAT-040-T (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "BAT-XINSP-C",
+    "cause": "영상 조명·광학계 상태 이상 가능성",
+    "evidence": [
+      "조명 기록과 오검출 빈도가 연동됨"
+    ],
+    "checks": [
+      "승인 AOI 로그·이미지·교정 기록 확인"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "battery",
+    "equipment": "최종 AOI 설비 AO-709",
+    "configuration": "",
+    "process": "최종 검사",
+    "alarm": "BAT-AOI-14",
+    "symptom": "양품의 광학검사 오검출 증가",
+    "conditions": "AOI 영상 밝기 변화와 오검출률 증가",
+    "quality": "오검출 증가",
+    "observations": "렌즈 오염 알람과 이미지 대비가 동시에 저하",
+    "product_grade": "",
+    "context_tags": [
+      "AOI오검출",
+      "이미지대비저하"
+    ],
+    "measurements": {
+      "aoi_false_reject_pct": 7.1
+    },
+    "risk_level": "normal"
+  },
+  {
+    "id": "MOCK-BAT-040-M",
+    "document_type": "MANUAL",
+    "verification": "synthetic",
+    "title": "[MOCK] BAT-XINSP C 가상 점검 안내",
+    "source": "MOCK/battery/MOCK-BAT-040-M (가상 자료·실제 제조사 SOP 아님)",
+    "revision": "MOCK-v7.0",
+    "cause_id": "BAT-XINSP-C",
+    "cause": "영상 조명·광학계 상태 이상 가능성",
+    "evidence": [
+      "조명 기록과 오검출 빈도가 연동됨"
+    ],
+    "checks": [
+      "승인 AOI 로그·이미지·교정 기록 확인"
+    ],
+    "actions": [
+      "담당자가 해당 설비의 승인된 SOP와 안전조치 조건을 검토한 뒤 작업 여부 판단"
+    ],
+    "safety": [
+      "기록·로그 기반으로 우선 검토하며 설비 조작을 자동 수행하지 않음",
+      "격리·전원·고전압·가연성 물질 등 위험 요소는 자격자와 승인 절차로만 평가"
+    ],
+    "domain": "battery",
+    "equipment": "최종 AOI 설비 AO-709",
+    "configuration": "",
+    "process": "최종 검사",
+    "alarm": "BAT-AOI-14",
+    "symptom": "양품의 광학검사 오검출 증가",
+    "conditions": "AOI 영상 밝기 변화와 오검출률 증가",
+    "quality": "오검출 증가",
+    "observations": "렌즈 오염 알람과 이미지 대비가 동시에 저하",
+    "product_grade": "",
+    "context_tags": [
+      "AOI오검출",
+      "이미지대비저하"
+    ],
+    "measurements": {
+      "aoi_false_reject_pct": 7.1
+    },
+    "risk_level": "normal"
+  }
+]
